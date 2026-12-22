@@ -1,0 +1,10 @@
+- **Papyrus Tweaks NG and Recursion Monitor**: obsolete according to their own pages, and Open Papyrus replaces them. Thanks to their authors for all these years!
+- **NVIDIA Reflex Support, Shadow Boost and the original Survival Mode Improved**: hidden on Nexus.
+- **Sky Sync, as a separate download**: now part of Community Shaders.
+- **Hearthfires Houses Building Fix**: a good fix, but it has nothing to do with crashes or performance.
+- **iLoadMode in skee64.ini**: RaceMenu no longer has this setting.
+- **XRAYY Vulkan and its frame drops knowledge base, FSR for Skyrim Now and Sharpening Oversampling Shader**: they date from 2021 to 2023, and the guide has newer mods for upscaling and draw calls.
+- **openvr_fsr**: the project is archived.
+- **BSA Optimization Project**: it was made for the 2011 Skyrim.
+- **AMD PB2**: earlier versions of the guide confused it with Resizable BAR. It raises the CPU frequency. AMD's name for Resizable BAR is Smart Access Memory.
+- **Simply Optimized Textures and Optimized SSE Textures**: not updated since 2016 and 2018.

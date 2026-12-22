@@ -1,1 +1,29 @@
-Welcome to the FreeFPS wiki!
+**Version 2.0**, by DaydreamingDay. The PDF and the settings files are in the [download](https://github.com/DaymareOn/FreeFPS/releases/latest), also on [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/51229).
+
+Skyrim can run a lot faster with the right mods and settings. This guide lists them for SE, AE and VR. You don't need them all. Find your problem in the quick start, and choose the mods that match it and your computer.
+
+Go carefully. A mod that helps on one computer can do nothing on another, or cost FPS. Read its page, back up your saves, add it alone, and compare your FPS in the same spot before and after. If you add several mods at once, you can't tell which one helped and which one caused a problem.
+
+The numbers come from the authors of the mods, unless another source is given. Yours will depend on your computer and your other mods. The information about VR comes from the pages of the mods and wasn't tested with a headset. If you find an error, please report it in the comments on Nexus :)
+
+## Start here
+
+- [Quick start](https://github.com/DaymareOn/FreeFPS/wiki/Quick-start): find your problem, and the mods for it.
+- [What doesn't go together](https://github.com/DaymareOn/FreeFPS/wiki/What-doesn't-go-together): read it before you install anything.
+
+## All the mods and settings
+
+- [Measure](https://github.com/DaymareOn/FreeFPS/wiki/Measure): Find out what's slow before you try to fix it.
+- [System](https://github.com/DaymareOn/FreeFPS/wiki/System): Your BIOS, Windows, CPU and disk.
+- [Engine](https://github.com/DaymareOn/FreeFPS/wiki/Engine): Plugins that fix, speed up or replace parts of the engine, physics included.
+- [Rendering](https://github.com/DaymareOn/FreeFPS/wiki/Rendering): Community Shaders or ENB, upscaling, frame generation and shadows.
+- [Loading and saving](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving): Shorter startup, loading screens and saves.
+- [Scripts](https://github.com/DaymareOn/FreeFPS/wiki/Scripts): Papyrus is the script engine of the game. When it has too much to do, scripts run late.
+- [World, textures and grass](https://github.com/DaymareOn/FreeFPS/wiki/World,-textures-and-grass): Give the game less to draw.
+- [Stability](https://github.com/DaymareOn/FreeFPS/wiki/Stability): Crashes, freezes, and bugs that waste your CPU and GPU.
+
+## What the labels mean
+
+- *established*: Released before 2026, or a normal setting of your PC.
+- *recent*: Released in 2026, so read its bug reports first.
+- *experimental*: Replaces or rewrites a big part of the game or of Windows, or was released in December 2026. Make a backup first.

@@ -1,0 +1,174 @@
+Crashes, freezes, and bugs that waste your CPU and GPU.
+
+A crash fix only helps if you have the crash it fixes, and your crash log helps you find which one that is. Each SKSE plugin may also need an update when Bethesda updates the game, so the ones you don't need have a cost too.
+
+<a id="crash-logger"></a>
+### [Crash Logger SSE AE VR](https://www.nexusmods.com/skyrimspecialedition/mods/59818)
+*established*
+
+Writes a log when the game crashes, which helps to find the cause. It has to be installed before the crash, and people who help you will ask for this log.
+
+
+<a id="dump-diver"></a>
+### [Dump Diver](https://www.nexusmods.com/skyrimspecialedition/mods/199309)
+*recent*
+
+For when the game freezes or a loading screen never ends, and there's no crash log. It writes a report, and tries to name the mod that caused the problem.
+
+
+<a id="ussep"></a>
+### [Unofficial Skyrim Special Edition Patch (USSEP)](https://www.nexusmods.com/skyrimspecialedition/mods/266)
+*established*
+
+Fixes many bugs of the game, its quests and its items. Many mods require it.
+
+- **Versions:** 1.7.99 or newer
+
+<a id="usmp"></a>
+### [Unofficial Skyrim Modder's Patch (USMP)](https://www.nexusmods.com/skyrimspecialedition/mods/49616)
+*established*
+
+More fixes, gathered by the community. It already has SCROTE in it, and UOSC goes before it in your load order. Its author recommends a new game. If you update it mid-playthrough, go inside a house or an inn first.
+
+- **Versions:** you need BEES on older versions of the game
+
+<a id="memory-leak"></a>
+### [GOG and 1.7 Memory Leak Fix](https://www.nexusmods.com/skyrimspecialedition/mods/169302)
+*recent*
+
+On these versions, the game doesn't free its textures when you leave a place, and your VRAM fills up. Other versions don't have the problem.
+
+- **Versions:** for 1.6.1179 (GOG), 1.7.99 and 1.7.104
+
+<a id="bug-fixes"></a>
+### [Bug Fixes SSE](https://www.nexusmods.com/skyrimspecialedition/mods/33261)
+*established*
+
+Fixes four bugs of the engine: spells and effects that stop updating after days of play, movement speed that changes too late, and two mistakes in the Speech experience you get when you sell things.
+
+
+<a id="actor-limit"></a>
+### [Actor Limit Fix](https://www.nexusmods.com/skyrimspecialedition/mods/32349)
+*established*
+
+Lets more actors move, change expression and move their lips at the same time.
+
+
+<a id="scrambled-bugs"></a>
+### [Scrambled Bugs](https://www.nexusmods.com/skyrimspecialedition/mods/43532)
+*established*
+
+Fixes and patches for the engine, which you can turn on or off one by one in its settings.
+
+
+<a id="crash-compendium"></a>
+### [Crash Fix Compendium](https://www.nexusmods.com/skyrimspecialedition/mods/198155)
+*recent*
+
+Many crash fixes in a single plugin. Its page shows what each crash looks like in your log, so you can check if yours is there. It replaces the single fixes that its author released before.
+
+
+<a id="cell-freeze"></a>
+### [Skyrim Cell load Freeze fix NG](https://www.nexusmods.com/skyrimspecialedition/mods/160704)
+*established*
+
+Fixes one cause of freezes that never end. If your game doesn't freeze, you don't need it.
+
+
+<a id="remove-items"></a>
+### [RemoveAllItems Freeze Fix](https://www.nexusmods.com/skyrimspecialedition/mods/90734)
+*established*
+
+Jail and some quests take all your items, and this can leave the game in a bad state that freezes it at random. This fix is meant to prevent it.
+
+- **Versions:** not for VR
+
+<a id="pathing-freeze"></a>
+### [AI Pathing Freeze Fix](https://www.nexusmods.com/skyrimspecialedition/mods/190049)
+*recent*
+
+One kind of error in the movement of an NPC can freeze the whole game. This prevents that one.
+
+- **Versions:** not for VR
+
+<a id="block-condition"></a>
+### [Block Condition Freeze CTD Fix](https://www.nexusmods.com/skyrimspecialedition/mods/193168)
+*recent*
+
+Some mods check whether someone is blocking, and according to the author of this fix, that check can cause freezes, FPS drops or crashes. This is meant to prevent them.
+
+
+<a id="havok-solver"></a>
+### [Havok Solver Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/194392)
+*recent*
+
+For the crashes that come with big fights and lots of ragdolls. Two people on Reddit say that it solved theirs.
+
+
+<a id="shadow-scene"></a>
+### [Shadow Scene Node Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/193863)
+*recent*
+
+For crashes when you change cells, with ShadowSceneNode in the crash log.
+
+- **Versions:** tested on 1.6.1170
+
+<a id="water-collision"></a>
+### [Water Collision Crash Fix NG](https://www.nexusmods.com/skyrimspecialedition/mods/190886)
+*recent*
+
+For crashes caused by the collisions of water. On the Anniversary Edition, the crash log then shows SkyrimSE.exe+051E220 or SkyrimSE.exe+051E253.
+
+
+<a id="collision-sentinel"></a>
+### [Collision Sentinel](https://www.nexusmods.com/skyrimspecialedition/mods/181445)
+*recent*
+
+Prevents one kind of crash caused by a broken collision mesh, and tells you which file it was.
+
+
+<a id="lod-refresh"></a>
+### [LOD Refresh Bug Fix](https://www.nexusmods.com/skyrimspecialedition/mods/187070)
+*recent*
+
+Sometimes the distant landscape of the place you left stays loaded. This removes it.
+
+- **Versions:** Anniversary Edition
+
+<a id="leveled-list"></a>
+### [LeveledList Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/129136)
+*established*
+
+The game crashes when a script puts more than 255 things in a leveled list. This prevents it.
+
+
+<a id="waccf"></a>
+### [Weapons Armor Clothing and Clutter Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/18994)
+*established*
+
+Fixes the game's weapons, armors, clothes and clutter, and makes their values more consistent.
+
+- **Cost:** it changes values and balance too
+- **Versions:** 1.6.1170 or newer, or 1.5.97 with Best of Both Worlds
+
+<a id="mesh-fixes"></a>
+### [Assorted mesh fixes](https://www.nexusmods.com/skyrimspecialedition/mods/32117)
+*established*
+
+Repairs meshes with wrong shadows, collisions or textures.
+
+
+<a id="ctd-places"></a>
+### [Fixes for places that crash](https://www.nexusmods.com/skyrimspecialedition/mods/43188)
+*established*
+
+Fixes for two crashes, [one near dragon mounds](https://www.nexusmods.com/skyrimspecialedition/mods/43188) when it rains with Wonders of Weather, and [one in Chillwind Depths](https://www.nexusmods.com/skyrimspecialedition/mods/44249).
+
+
+<a id="papyrusutil"></a>
+### [PapyrusUtil SE, if you have Campfire or Simply Knock](https://www.nexusmods.com/skyrimspecialedition/mods/13048)
+*established*
+
+Campfire and [Simply Knock](https://www.nexusmods.com/skyrimspecialedition/mods/14098) come with their own copy of PapyrusUtil. If you use one of them, install PapyrusUtil SE and let its files win, so that you have the latest version.
+
+

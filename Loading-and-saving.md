@@ -1,0 +1,126 @@
+Shorter startup, loading screens and saves.
+
+<a id="slack"></a>
+### [S.L.A.C.K. - Save and Load Accelerator for SKSE Cosaves](https://www.nexusmods.com/skyrimspecialedition/mods/163969)
+*established*
+
+Your SKSE mods keep their data in a file next to your save, and a file of a few megabytes can take seconds to write. This makes it faster.
+
+- **Gain:** the SKSE part of a save is written up to 150 times faster, and loaded up to 15 times faster
+
+<a id="seamless-saving"></a>
+### [Seamless Saving](https://www.nexusmods.com/skyrimspecialedition/mods/173161)
+*recent*
+
+Speeds up the game's own save, while S.L.A.C.K. takes care of the SKSE one, so you can use both. Don't use it with Open Papyrus, you'd lose data. It changes how the game writes your saves, so keep backups.
+
+- **Gain:** the script part of a save takes up to about 89% less time
+
+<a id="ini-redirector"></a>
+### [PrivateProfileRedirector SE](https://www.nexusmods.com/skyrimspecialedition/mods/18860)
+*established*
+
+Skyrim reads its ini files again and again when it starts. This keeps them in memory. It sometimes reveals bugs that other mods already had, so a new problem may not come from it.
+
+- **Gain:** my game started in 3 min 05 s instead of 3 min 52 s, with 664 mods, in 2021
+
+<a id="crdw"></a>
+### [Cached Recursive Directory Walk](https://www.nexusmods.com/skyrimspecialedition/mods/186434)
+*recent*
+
+At each start, Skyrim goes through all the folders of your loose files. This saves the list instead, so the more loose files you have, the more it helps. Say Yes when it offers to rebuild the list after you've added a mod or run Pandora, Nemesis, FNIS or BodySlide. On MO2, [Automatic CRDW](https://www.nexusmods.com/skyrimspecialedition/mods/189151) does it for you.
+
+- **Gain:** from 3 min 38 s to 36 s to start, with 409,811 loose files
+
+<a id="faster-decompression"></a>
+### [Faster Decompression](https://www.nexusmods.com/skyrimspecialedition/mods/174643)
+*recent*
+
+Skyrim unpacks its files with old libraries. This replaces them with modern, faster ones.
+
+
+<a id="faster-cell-lookup"></a>
+### [Faster Cell Lookup](https://www.nexusmods.com/skyrimspecialedition/mods/178777)
+*recent*
+
+Most plugins lack a small index that helps the game find its cells. This builds it for you, so your first load is longer and the next ones shorter.
+
+
+<a id="loadaccel"></a>
+### [LoadAccel](https://www.nexusmods.com/skyrimspecialedition/mods/193880)
+*recent*
+
+For load orders with thousands of plugins. Its author says that a normal one doesn't need it.
+
+- **Gain:** up to 80 seconds less at startup, with 3,500 plugins
+- **Versions:** 1.5.97, 1.6.640, 1.6.1170 and 1.7.104
+
+<a id="faster-loadscreens"></a>
+### [Faster Loadscreens](https://www.nexusmods.com/skyrimspecialedition/mods/182852)
+*recent*
+
+Shorter loading screens and fades. It also starts loading what's behind a city gate when you get close to it.
+
+
+<a id="faster-textures"></a>
+### [Faster Textures](https://www.nexusmods.com/skyrimspecialedition/mods/198583)
+*recent*
+
+Loads a small version of the large textures first, and the details afterwards.
+
+- **Gain:** loading screens 32% to 53% shorter
+- **Cost:** textures can take a moment to get sharp
+
+<a id="faster-archives"></a>
+### [Faster Archives](https://www.nexusmods.com/skyrimspecialedition/mods/197523)
+*experimental*
+
+Repacks your archives so that the game can use all your CPU cores to open them. Someone on Reddit ended up with corrupted archives, corrupted backups, and about 300 mods to download again, so make your own copy somewhere else first. Put the originals back before you use Wabbajack or a downgrade patcher.
+
+- **Gain:** big files unpack 2 to 4 times faster
+- **Cost:** it rewrites your archives, and they take more disk space
+
+<a id="faster-file-copy"></a>
+### [Faster File Copy](https://www.nexusmods.com/skyrimspecialedition/mods/175531)
+*recent*
+
+Keeps files unpacked, on disk and in RAM. It's for slow CPUs with plenty of RAM. If you have Faster Archives, you don't need it.
+
+- **Cost:** a quarter of your RAM by default, and some disk space
+
+<a id="special-k"></a>
+### [Special K](https://www.special-k.info/)
+*established*
+
+Its texture cache saves some time when you fast travel or change zones. It doesn't work with ENB, and Display Tweaks already has some of its other features.
+
+
+<a id="start-on-save"></a>
+### [Start On Save](https://www.nexusmods.com/skyrimspecialedition/mods/50054)
+*established*
+
+Loads your last save when the game starts, so you don't have to wait for the main menu.
+
+
+<a id="get-on-with-it"></a>
+### [Get On With It](https://www.nexusmods.com/skyrimspecialedition/mods/1125)
+*established*
+
+Skips the animation of doors opening, and goes directly to the loading screen.
+
+
+<a id="quickloot"></a>
+### [QuickLoot IE](https://www.nexusmods.com/skyrimspecialedition/mods/120075)
+*established*
+
+Shows what's in a chest and lets you take it without opening the menu. If you prefer the normal menu, [Instant Container Access](https://www.nexusmods.com/skyrimspecialedition/mods/6851) only skips the opening animation.
+
+- **Versions:** 1.5.97 to 1.6.1179, and you need BEES before 1.6.1130
+
+<a id="no-fade"></a>
+### [Remove Loading Fade to Black](https://www.nexusmods.com/skyrimspecialedition/mods/23743)
+*established*
+
+Removes the slow fades to black around loading screens. It comes as a SkyrimCustom.ini, so if you already have one, copy the lines into it instead of replacing it. Faster Loadscreens shortens the fades too.
+
+

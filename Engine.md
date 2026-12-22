@@ -1,0 +1,147 @@
+Plugins that fix, speed up or replace parts of the engine, physics included.
+
+<a id="skse"></a>
+### [SKSE](https://skse.silverlock.org/)
+*established*
+
+You need it for most of this guide. Take the one that matches your game: 2.3.1 for 1.7.104, 2.2.6 for 1.6.1170, 2.2.6 GOG for GOG 1.6.1179, 2.0.20 for 1.5.97, or 2.0.12 for VR.
+
+
+<a id="address-library"></a>
+### [Address Library for SKSE Plugins](https://www.nexusmods.com/skyrimspecialedition/mods/32444)
+*established*
+
+Most SKSE plugins need it. For VR, take [VR Address Library](https://www.nexusmods.com/skyrimspecialedition/mods/58101).
+
+
+<a id="engine-fixes"></a>
+### [SSE Engine Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/17230)
+*established*
+
+Fixes many bugs of the engine, and speeds up slow parts of it, like the one that makes the FPS drop around Riften because of distant trees. The download has a settings file for it, described at the end of the guide.
+
+
+<a id="sse-fixes"></a>
+### [SSE Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/10547)
+*established*
+
+Fixes the low FPS you can get with many plugins. You can use it with Engine Fixes, which turns off its own version of whatever SSE Fixes already handles. You need DLL Plugin Loader, which you install by hand.
+
+
+<a id="display-tweaks"></a>
+### [SSE Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705)
+*established*
+
+Lets you go above 60 FPS without breaking the physics. It also makes borderless windowed mode as fast as fullscreen, with less stutter and less input lag.
+
+
+<a id="po3-tweaks"></a>
+### [powerofthree's Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/51073)
+*established*
+
+Many bug fixes, and a few speedups in the experimental part of its settings. The settings file in the download turns three of these options on. The author says that they're untested and can have side effects, so turn them off if a new problem appears.
+
+
+<a id="animation-queue"></a>
+### [Animation Queue Fix](https://www.nexusmods.com/skyrimspecialedition/mods/82395)
+*established*
+
+When lots of animations load at once, for example with Open Animation Replacer, they wait in a queue, and characters can stand in a T-pose meanwhile. This makes the queue go much faster.
+
+
+<a id="animation-limit"></a>
+### [Animation Limit Crash Fix SSE](https://www.nexusmods.com/skyrimspecialedition/mods/31146)
+*established*
+
+Too many animations can crash the game. Engine Fixes doubles the limit, and according to its author this fix still works above that. It's for FNIS and Nemesis users who have so many animations that the game still crashes with Engine Fixes. If you only use Pandora, you don't need it. With it, set bAnimationLoadSignedCrash to false in EngineFixes.toml.
+
+
+<a id="hitch-hunter"></a>
+### [Hitch Hunter and Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/194231)
+*recent*
+
+Shortens the freezes you get when, for example, a crowd of NPCs loads at once. It can also write a report that tells you which NPC, mod or file was involved in each one, so you know where to look.
+
+- **Gain:** the worst frames go from 28.8 to 43.7 FPS (0.2% lows), while the average doesn't move
+
+<a id="integrity-fix"></a>
+### [Disabled Reference Integrity Fix](https://www.nexusmods.com/skyrimspecialedition/mods/175062)
+*recent*
+
+Some mods "delete" things by moving them far below the map, and that can cause micro-stutter. This corrects them while you play, without editing any plugin.
+
+- **Versions:** 1.5.97 and 1.6.1170, untested on others
+
+<a id="goats-helper"></a>
+### [Goat's FPS Helper](https://www.nexusmods.com/skyrimspecialedition/mods/199063)
+*recent*
+
+If you use RaceMenu, the game draws every overlay slot of every NPC, even the empty ones. This hides the empty ones. The number of slots is iNumOverlays in skee64.ini. The defaults are 6 for the body and 3 for hands, feet and face, and each slot you add costs FPS.
+
+- **Gain:** from about 92 to 120 FPS in the Whiterun market, with many more overlay slots than usual
+- **Versions:** tested on 1.6.1170, not for VR
+
+<a id="multithreaded-physics"></a>
+### [Multithreaded Physics NG](https://www.nexusmods.com/skyrimspecialedition/mods/200921)
+*recent*
+
+Makes Skyrim's own physics use several CPU threads. It helps when a lot of things move at once, and changes little the rest of the time. You can use it with FSMP, which handles the physics of clothes and hair. The default is 2 workers, and 4 can give a little more on a CPU with many cores. If your Skyrim.ini has an iSimType line, remove it.
+
+- **Gain:** with SSE Display Tweaks, from 81-87 to 105-113 FPS while 120 bodies fall
+- **Versions:** 1.5.97, 1.6.640, 1.6.1170, 1.7.104 and VR
+
+<a id="inventory-lag"></a>
+### [Inventory Lag Fix](https://www.nexusmods.com/skyrimspecialedition/mods/199697)
+*recent*
+
+For inventories with thousands of items. If yours opens instantly, you don't need it.
+
+- **Gain:** removes a freeze of several seconds with a huge inventory
+- **Versions:** not VR
+
+<a id="faster-objects"></a>
+### [Faster Objects](https://www.nexusmods.com/skyrimspecialedition/mods/196070)
+*recent*
+
+Merges the small objects around you into a few big ones, and skips what's hidden behind a wall. Your first visit to a big dungeon takes it about 40 seconds of work in the background. You can use it with SPS. SPS then hides the objects, and Faster Objects only merges them. On Reddit, some people gained FPS and others lost some, so compare with and without it.
+
+- **Gain:** 9% to 47% fewer draw calls, and slowest frames 3% to 20% shorter
+
+<a id="sps"></a>
+### [Skyrim Performance Solution (SPS)](https://www.nexusmods.com/skyrimspecialedition/mods/194164)
+*recent*
+
+When your VRAM is full, it shrinks distant textures so the game stutters less, and loads them again at full size when you come closer. It also gives your CPU less to do. Like eFPS, it reduces the draw calls, because it doesn't draw the objects hidden behind walls, houses or terrain. But it changes no game files and stores nothing in your save. It also reuses shadows. The VR version only has the textures and a part of the shadows. If your GPU is already at 100%, expect little difference. Someone on Reddit lost 10 FPS with it. Page Up turns it on and off, so you can compare in the same spot.
+
+- **Versions:** 1.5.97, 1.6, 1.7, and a separate file for VR
+
+<a id="cpu-optimizations"></a>
+### [Skyrim CPU Optimizations](https://www.nexusmods.com/skyrimspecialedition/mods/203289)
+*experimental*
+
+Speeds up twelve of the slowest functions of the main thread. It came out in December 2026, and hasn't been fully tested with Community Shaders yet.
+
+- **Gain:** 3.5% to 13.7% more FPS on average
+
+<a id="survival-skse"></a>
+### [Survival Mode Improved - SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/78244)
+*established*
+
+Survival Mode rebuilt in C++, so it no longer uses the script engine. You still need the Survival Mode creation. It turns Survival on in new games, unless you set bAutoEnableSMOnNewGame to 0 in its ini file.
+
+- **Versions:** not for the original 1.5.97, nor for VR
+
+<a id="fsmp"></a>
+### [FSMP - Faster HDT-SMP](https://www.nexusmods.com/skyrimspecialedition/mods/57339)
+*established*
+
+Physics for capes, clothes and hair. It replaces the original HDT-SMP and is much faster. Physics still cost FPS, and the lighter presets that come with it cost less. I'm one of its authors :)
+
+
+<a id="cbpc"></a>
+### [CBPC - Physics with Collisions](https://www.nexusmods.com/skyrimspecialedition/mods/21224)
+*established*
+
+Body physics with collisions, for SE, AE and VR. As with FSMP, the less you simulate, the less FPS it costs.
+
+

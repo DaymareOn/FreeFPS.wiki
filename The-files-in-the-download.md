@@ -1,0 +1,30 @@
+The files are in the [download](https://github.com/DaymareOn/FreeFPS/releases/latest).
+
+## How to use them
+
+There are two kinds. EngineFixes.toml and po3_Tweaks.ini are complete files, and they'll replace yours if you enable the guide in your mod manager. Those in the "Free FPS - lines to copy" folder do nothing until you copy the lines you want into your own files. Make a backup first.
+
+## EngineFixes.toml
+
+The default settings of Engine Fixes 7.0.20, with four values changed (not for VR). It deletes the SKSE cosaves that no longer have a save (bCleanSKSECoSaves), makes quicksaves behave like normal saves (bRegularQuicksaves), makes waiting with T much faster (fSleepWaitTimeModifier), and tells you when you quit if a precomputed path had an error (bPrecomputedPathHasErrors). If you use Animation Limit Crash Fix, set bAnimationLoadSignedCrash to false.
+
+## po3_Tweaks.ini
+
+A settings file for powerofthree's Tweaks, with three experimental options turned on. Two make random numbers faster for scripts, and the third cleans up effects left behind on NPCs.
+
+## SkyrimPrefs lines.ini
+
+Lighter shadows, god rays, reflections and lens flares. The original value is written next to each line so you can go back. Bethini Pie can change the same kind of settings without editing files. If you have an ENB or a mod that handles one of these effects, use the values from its page instead.
+
+## SkyrimCustom lines.ini
+
+Turns off the script logs, which are only useful when you're looking for a bug, and gives your scripts a bit more time to run behind the loading screen.
+
+## SSEDisplayTweaks_Custom.ini
+
+For G-Sync and FreeSync screens. It sets borderless mode with no VSync, and a frame rate limit that you should adapt to your screen. Put it in Data/SKSE/Plugins, or copy its lines into yours if you already have one. Display Tweaks reads it on top of its normal settings, so you won't lose it when you update.
+
+## SSE FPS Stabilizer ini file
+
+An example from 2021, as a separate download. The right values depend on your computer and on the FPS you want.
+

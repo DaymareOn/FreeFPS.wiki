@@ -1,0 +1,167 @@
+Give the game less to draw.
+
+<a id="spo"></a>
+### [Skyrim Project Optimization SE](https://www.nexusmods.com/skyrimspecialedition/mods/14084)
+*established*
+
+When you're in a house, the game also draws what's behind the walls. This prevents it in almost all interiors. If you have mods that change interiors, look for a patch.
+
+
+<a id="efps"></a>
+### [eFPS - Exterior FPS boost](https://www.nexusmods.com/skyrimspecialedition/mods/54907)
+*established*
+
+Hides what's behind walls and buildings outdoors, which means fewer draw calls. SPS is a newer mod that also reduces them, without changing any game file, so try it first, except in VR, where it doesn't have this feature. eFPS is incompatible with mods that move or remove buildings, so if you choose it, check the [official patches](https://www.nexusmods.com/skyrimspecialedition/mods/54998) and the [unofficial ones](https://www.nexusmods.com/skyrimspecialedition/mods/70176), and there's [a version for the Anniversary content](https://www.nexusmods.com/skyrimspecialedition/mods/58727). Its authors recommend starting a new game.
+
+- **Gain:** 5 to 20 FPS in some critical areas
+
+<a id="quest-occlusion"></a>
+### [FPS Boost for Quest Mods](https://www.nexusmods.com/skyrimspecialedition/mods/122050)
+*established*
+
+Hides what's behind the walls in places added by popular quest mods. Its author recommends a new game.
+
+- **Gain:** marginal
+
+<a id="lightened"></a>
+### [Lightened Skyrim - Base Object Swapper edition](https://www.nexusmods.com/skyrimspecialedition/mods/111475)
+*established*
+
+Removes objects so there's less to draw, with no visual difference according to its author. You need [Base Object Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/60805). If you use JK's mods, the same author has made lighter versions of several, like [Dragonsreach](https://www.nexusmods.com/skyrimspecialedition/mods/152031) and [The Bannered Mare](https://www.nexusmods.com/skyrimspecialedition/mods/152198).
+
+
+<a id="meshes-project"></a>
+### [Meshes Optimization Project](https://www.nexusmods.com/skyrimspecialedition/mods/160495)
+*established*
+
+Meshes that need fewer draw calls, with a minimal loss of quality according to its author. Take the files for ENB or for Community Shaders, depending on what you use. There are similar mods for [Cities of the North](https://www.nexusmods.com/skyrimspecialedition/mods/85242), [Blary's books](https://www.nexusmods.com/skyrimspecialedition/mods/159303) (they're in lots of mods) and [Mihail's creatures](https://www.nexusmods.com/skyrimspecialedition/mods/176688).
+
+
+<a id="heavy-mods"></a>
+### [Opulent Thieves Guild - FPS Fix, and other repairs of heavy mods](https://www.nexusmods.com/skyrimspecialedition/mods/41309)
+*established*
+
+Some mods make the FPS drop in one place, and another mod fixes it. This one is for Opulent Thieves Guild, and [Grand Solitude Lite](https://www.nexusmods.com/skyrimspecialedition/mods/158028) takes more than 650 objects out of Grand Solitude. If one of your mods changes a city, search Nexus for its name with "FPS" or "optimized".
+
+- **Gain:** up to 50 FPS in the Thieves Guild
+
+<a id="water-mesh"></a>
+### [FYX - Water Mesh Optimization](https://www.nexusmods.com/skyrimspecialedition/mods/97713)
+*established*
+
+The water around you is made of meshes of 2,048 triangles. This replaces them with meshes of 32, with no visual difference according to its author. If you see a square around you in fog, take the 72 or the 128 version.
+
+
+<a id="z-fixes"></a>
+### [Rob's Bug Fixes - Our xEdit Scripts](https://www.nexusmods.com/skyrimspecialedition/mods/66652)
+*established*
+
+Finds what your mods have moved far below the map, and corrects your plugins. You need to know how to use xEdit. There's also [a Synthesis version](https://github.com/Wolfman5750/Z-Floor-Patcher), and [the author's page](https://next.nexusmods.com/profile/robertgk2017/mods?gameId=1704) has many mods already fixed. Disabled Reference Integrity Fix does it while you play, without editing your plugins.
+
+- **Gain:** one user reported 20 FPS
+- **Cost:** it edits your plugins, so back them up
+
+<a id="navigator"></a>
+### [Navigator - Navmesh Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/52641)
+*established*
+
+Navmeshes define where NPCs can walk, and bad ones can cause crashes and slowness. This fixes those of many places in the game.
+
+
+<a id="slawf"></a>
+### [Skyrim Landscape and Water Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/26138)
+*established*
+
+Fixes for the landscape and the water. It also removes some duplicate and buried objects. [Snowy Surfaces Sound Collision and Aesthetics](https://www.nexusmods.com/skyrimspecialedition/mods/76257) is a similar collection.
+
+- **Gain:** slight, in several areas
+
+<a id="texture-downscaler"></a>
+### [Texture Downscaler](https://www.nexusmods.com/skyrimspecialedition/mods/187049)
+*recent*
+
+Loads your textures in a smaller size to free VRAM, and your files stay as they are. There are four presets, from a small reduction to a strong one. Don't combine it with the texture streaming of SPS.
+
+- **Cost:** some texture detail
+
+<a id="vramr"></a>
+### [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557)
+*established*
+
+Makes smaller copies of most of the textures in your load order, and leaves the originals alone. You have to run it again when your textures change. Texture Downscaler works while the game loads them, so it has nothing to run again.
+
+- **Cost:** some texture detail
+
+<a id="cao"></a>
+### [Cathedral Assets Optimizer](https://www.nexusmods.com/skyrimspecialedition/mods/23316)
+*established*
+
+Some authors only offer very large textures. With this, you can shrink and optimize a mod yourself. It changes the mod's files, so back them up first. [This CAO 64 guide](https://www.nexusmods.com/skyrimspecialedition/mods/50494) shows how.
+
+
+<a id="cleaned-textures"></a>
+### [Cleaned Skyrim SE Textures](https://www.nexusmods.com/skyrimspecialedition/mods/38775)
+*established*
+
+The original textures without their compression artifacts, in a more modern format. Its author says that they improve performance too. For low-end PCs there's [UPOT](https://www.nexusmods.com/skyrimspecialedition/mods/21166), which loses a little quality. [Base Coat](https://www.nexusmods.com/skyrimspecialedition/mods/46850) cleans the textures too, but it also enlarges most of them, so it needs more VRAM. It replaces the game's archives, so back those up first. [Valzryk](https://www.nexusmods.com/skyrimspecialedition/users/54003512?tab=user+files) cleaned the textures of some mods. The sticky post of Cleaned Skyrim helps you choose.
+
+
+<a id="paramount"></a>
+### [Paramount - FPS Galore](https://www.nexusmods.com/skyrimspecialedition/mods/36208)
+*established*
+
+A collection of mods that gain FPS, often by lowering the visual quality, with [addons](https://www.nexusmods.com/skyrimspecialedition/mods/69366). It hasn't been updated since 2022. Its author recommends using the page as a list, and getting each mod from its own page.
+
+- **Cost:** some visual quality
+
+<a id="city-lod"></a>
+### [Major City FPS Boost](https://www.nexusmods.com/skyrimspecialedition/mods/75128)
+*established*
+
+Turns off distant LOD in Whiterun, Riften, Solitude and Windhelm. The gain is biggest in Riften, according to its author.
+
+- **Cost:** no more distant landscape from four cities
+
+<a id="dyndolod"></a>
+### [DynDOLOD 3](https://www.nexusmods.com/skyrimspecialedition/mods/68518)
+*established*
+
+Builds distant objects for all your mods. One user reports more FPS with the low or medium preset than without it, and less stutter. Version 3 is still called an alpha by its author.
+
+
+<a id="grass-booster"></a>
+### [Grass FPS Booster](https://www.nexusmods.com/skyrimspecialedition/mods/20082)
+*established*
+
+Can make grass cost less FPS. A higher iMinGrassSize in its ini file gives more FPS, a lower one gives more grass. Turn it off before you run TexGen or DynDOLOD, and don't use it to build a grass cache.
+
+
+<a id="ngio"></a>
+### [No Grass In Objects](https://www.nexusmods.com/skyrimspecialedition/mods/42161)
+*established*
+
+Keeps grass from growing through objects, and saves it in a cache. You need it if you want grass in your DynDOLOD LODs. Take [Grass Cache Helper NG](https://www.nexusmods.com/skyrimspecialedition/mods/101095) with it so you don't have to rename files, and [Faster NGIO Grass Cache](https://www.nexusmods.com/skyrimspecialedition/mods/194151) to build the cache in seconds instead of hours. If you build the cache without it, [this script](https://www.nexusmods.com/skyrimspecialedition/mods/55152) at least finds which worldspaces have grass.
+
+
+<a id="grass-landscape"></a>
+### [Landscape Fixes For Grass Mods](https://www.nexusmods.com/skyrimspecialedition/mods/9005)
+*established*
+
+Removes grass in places where you can't see it, and clears some overgrown roads. If your grass is dense, you can add [Complementary Grass Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/71562) just after it.
+
+
+<a id="grass-places"></a>
+### [No grass in caves, no grass in cities](https://www.nexusmods.com/skyrimspecialedition/mods/12431)
+*established*
+
+Dense grass mods can put grass in caves, where it can turn black. [No grass in caves](https://www.nexusmods.com/skyrimspecialedition/mods/12431) removes it from a few caves, and [No grass in cities](https://www.nexusmods.com/skyrimspecialedition/mods/18768) removes it from cities you enter through a loading screen. The second doesn't work with Open Cities.
+
+
+<a id="no-grassias"></a>
+### [No Grassias](https://www.nexusmods.com/skyrimspecialedition/mods/35639)
+*established*
+
+Fixes most of the overgrown and clipping grass that comes with grass mods.
+
+- **Gain:** small
+
