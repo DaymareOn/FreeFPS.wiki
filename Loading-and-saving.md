@@ -4,15 +4,15 @@ Shorter startup, loading screens and saves.
 ### [S.L.A.C.K. - Save and Load Accelerator for SKSE Cosaves](https://www.nexusmods.com/skyrimspecialedition/mods/163969)
 *established*
 
-Your SKSE mods keep their data in a file next to your save, and a file of a few megabytes can take seconds to write. This makes it faster.
+Your [SKSE](https://skse.silverlock.org/) mods keep their data in a file next to your save, and a file of a few megabytes can take seconds to write. This makes it faster.
 
-- **Gain:** the SKSE part of a save is written up to 150 times faster, and loaded up to 15 times faster
+- **Gain:** the [SKSE](https://skse.silverlock.org/) part of a save is written up to 150 times faster, and loaded up to 15 times faster
 
 <a id="seamless-saving"></a>
 ### [Seamless Saving](https://www.nexusmods.com/skyrimspecialedition/mods/173161)
 *recent*
 
-Speeds up the game's own save, while S.L.A.C.K. takes care of the SKSE one, so you can use both. Don't use it with Open Papyrus, you'd lose data. It changes how the game writes your saves, so keep backups.
+Speeds up the game's own save, while [S.L.A.C.K.](https://www.nexusmods.com/skyrimspecialedition/mods/163969) takes care of the [SKSE](https://skse.silverlock.org/) one, so you can use both. Don't use it with [Open Papyrus](https://www.nexusmods.com/skyrimspecialedition/mods/202134), your saves would be missing data. It changes how the game writes your saves, so keep backups.
 
 - **Gain:** the script part of a save takes up to about 89% less time
 
@@ -28,7 +28,7 @@ Skyrim reads its ini files again and again when it starts. This keeps them in me
 ### [Cached Recursive Directory Walk](https://www.nexusmods.com/skyrimspecialedition/mods/186434)
 *recent*
 
-At each start, Skyrim goes through all the folders of your loose files. This saves the list instead, so the more loose files you have, the more it helps. Say Yes when it offers to rebuild the list after you've added a mod or run Pandora, Nemesis, FNIS or BodySlide. On MO2, [Automatic CRDW](https://www.nexusmods.com/skyrimspecialedition/mods/189151) does it for you.
+At each start, Skyrim goes through all the folders of your loose files. This saves the list instead, so the more loose files you have, the more it helps. Say Yes when it offers to rebuild the list after you've added a mod or run [Pandora](https://www.nexusmods.com/skyrimspecialedition/mods/133232), [Nemesis](https://www.nexusmods.com/skyrimspecialedition/mods/60033), [FNIS](https://www.nexusmods.com/skyrimspecialedition/mods/3038) or [BodySlide](https://www.nexusmods.com/skyrimspecialedition/mods/201). On [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194), [Automatic CRDW](https://www.nexusmods.com/skyrimspecialedition/mods/189151) does it for you.
 
 - **Gain:** from 3 min 38 s to 36 s to start, with 409,811 loose files
 
@@ -75,7 +75,7 @@ Loads a small version of the large textures first, and the details afterwards.
 ### [Faster Archives](https://www.nexusmods.com/skyrimspecialedition/mods/197523)
 *experimental*
 
-Repacks your archives so that the game can use all your CPU cores to open them. Someone on Reddit ended up with corrupted archives, corrupted backups, and about 300 mods to download again, so make your own copy somewhere else first. Put the originals back before you use Wabbajack or a downgrade patcher.
+Repacks your archives so that the game can use all your CPU cores to open them. Someone on Reddit ended up with corrupted archives, corrupted backups, and about 300 mods to download again, so make your own copy somewhere else first. Put the originals back before you use [Wabbajack](https://www.wabbajack.org/) or a downgrade patcher.
 
 - **Gain:** big files unpack 2 to 4 times faster
 - **Cost:** it rewrites your archives, and they take more disk space
@@ -84,7 +84,7 @@ Repacks your archives so that the game can use all your CPU cores to open them. 
 ### [Faster File Copy](https://www.nexusmods.com/skyrimspecialedition/mods/175531)
 *recent*
 
-Keeps files unpacked, on disk and in RAM. It's for slow CPUs with plenty of RAM. If you have Faster Archives, you don't need it.
+Keeps files unpacked, on disk and in RAM. It's for slow CPUs with plenty of RAM. If you have [Faster Archives](https://www.nexusmods.com/skyrimspecialedition/mods/197523), you don't need it.
 
 - **Cost:** a quarter of your RAM by default, and some disk space
 
@@ -92,7 +92,7 @@ Keeps files unpacked, on disk and in RAM. It's for slow CPUs with plenty of RAM.
 ### [Special K](https://www.special-k.info/)
 *established*
 
-Its texture cache saves some time when you fast travel or change zones. It doesn't work with ENB, and Display Tweaks already has some of its other features.
+Its texture cache saves some time when you fast travel or change zones. It doesn't work with [ENB](http://enbdev.com/news.html), and [Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705) already has some of its other features.
 
 
 <a id="start-on-save"></a>
@@ -115,12 +115,12 @@ Skips the animation of doors opening, and goes directly to the loading screen.
 
 Shows what's in a chest and lets you take it without opening the menu. If you prefer the normal menu, [Instant Container Access](https://www.nexusmods.com/skyrimspecialedition/mods/6851) only skips the opening animation.
 
-- **Versions:** 1.5.97 to 1.6.1179, and you need BEES before 1.6.1130
+- **Versions:** 1.5.97 to 1.6.1179, and you need [BEES](https://www.nexusmods.com/skyrimspecialedition/mods/106441) before 1.6.1130
 
 <a id="no-fade"></a>
 ### [Remove Loading Fade to Black](https://www.nexusmods.com/skyrimspecialedition/mods/23743)
 *established*
 
-Removes the slow fades to black around loading screens. It comes as a SkyrimCustom.ini, so if you already have one, copy the lines into it instead of replacing it. Faster Loadscreens shortens the fades too.
+Removes the slow fades to black around loading screens. It comes as a SkyrimCustom.ini, so if you already have one, copy the lines into it instead of replacing it. [Faster Loadscreens](https://www.nexusmods.com/skyrimspecialedition/mods/182852) shortens the fades too.
 
 

@@ -6,15 +6,15 @@ There are two kinds. EngineFixes.toml and po3_Tweaks.ini are complete files, and
 
 ## EngineFixes.toml
 
-The default settings of Engine Fixes 7.0.20, with four values changed (not for VR). It deletes the SKSE cosaves that no longer have a save (bCleanSKSECoSaves), makes quicksaves behave like normal saves (bRegularQuicksaves), makes waiting with T much faster (fSleepWaitTimeModifier), and tells you when you quit if a precomputed path had an error (bPrecomputedPathHasErrors). If you use Animation Limit Crash Fix, set bAnimationLoadSignedCrash to false.
+The default settings of [Engine Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/17230) 7.0.20, with four values changed (not for VR). It deletes the [SKSE](https://skse.silverlock.org/) cosaves that no longer have a save (bCleanSKSECoSaves), makes quicksaves behave like normal saves (bRegularQuicksaves), makes waiting with T much faster (fSleepWaitTimeModifier), and tells you when you quit if a precomputed path had an error (bPrecomputedPathHasErrors). If you use [Animation Limit Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/31146), set bAnimationLoadSignedCrash to false.
 
 ## po3_Tweaks.ini
 
-A settings file for powerofthree's Tweaks, with three experimental options turned on. Two make random numbers faster for scripts, and the third cleans up effects left behind on NPCs.
+A settings file for [powerofthree's Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/51073), with three experimental options turned on. Two make random numbers faster for scripts, and the third cleans up effects left behind on NPCs.
 
 ## SkyrimPrefs lines.ini
 
-Lighter shadows, god rays, reflections and lens flares. The original value is written next to each line so you can go back. Bethini Pie can change the same kind of settings without editing files. If you have an ENB or a mod that handles one of these effects, use the values from its page instead.
+Lighter shadows, god rays, reflections and lens flares. The original value is written next to each line so you can go back. [Bethini Pie](https://www.nexusmods.com/site/mods/631) can change the same kind of settings without editing files. If you have an [ENB](http://enbdev.com/news.html) or a mod that handles one of these effects, use the values from its page instead.
 
 ## SkyrimCustom lines.ini
 
@@ -22,9 +22,9 @@ Turns off the script logs, which are only useful when you're looking for a bug, 
 
 ## SSEDisplayTweaks_Custom.ini
 
-For G-Sync and FreeSync screens. It sets borderless mode with no VSync, and a frame rate limit that you should adapt to your screen. Put it in Data/SKSE/Plugins, or copy its lines into yours if you already have one. Display Tweaks reads it on top of its normal settings, so you won't lose it when you update.
+For G-Sync and FreeSync screens. It sets borderless mode with no VSync, and a frame rate limit that you should adapt to your screen. Put it in Data/[SKSE](https://skse.silverlock.org/)/Plugins, or copy its lines into yours if you already have one. [Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705) reads it on top of its normal settings, so you won't lose it when you update.
 
-## SSE FPS Stabilizer ini file
+## [SSE FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/38438) ini file
 
 An example from 2021, as a separate download. The right values depend on your computer and on the FPS you want.
 

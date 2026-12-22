@@ -42,7 +42,7 @@ Gives Skyrim a higher CPU priority than your other programs. It helps when they 
 ### [xrayys optimized skyrim cpu balance](https://www.nexusmods.com/skyrimspecialedition/mods/46813)
 *established*
 
-A guide to choosing which CPU cores Skyrim uses. The effect depends on your CPU, so compare your FPS before and after. If your CPU has big and small cores, like most Intel ones since the 12th generation, a wrong choice can leave the game on the small, slower ones. The first sticky post of Skyrim Priority covers this too.
+A guide to choosing which CPU cores Skyrim uses. The effect depends on your CPU, so compare your FPS before and after. If your CPU has big and small cores, like most Intel ones since the 12th generation, a wrong choice can leave the game on the small, slower ones. The first sticky post of [Skyrim Priority](https://www.nexusmods.com/skyrimspecialedition/mods/50129) covers this too.
 
 
 <a id="nextgen-disk-cache"></a>
@@ -56,7 +56,7 @@ Records what your game reads when it starts and loads a save, and puts it in RAM
 ### [Disk Cache Enabler](https://www.nexusmods.com/skyrimspecialedition/mods/100975)
 *established*
 
-Makes the game read the disk less often. Some people on Reddit prefer it to NextGen Disk Cache if they have 16 GB of RAM or more. Use only one of the two.
+Makes the game read the disk less often. Some people on Reddit prefer it to [NextGen Disk Cache](https://www.nexusmods.com/skyrimspecialedition/mods/185563) if they have 16 GB of RAM or more. Use only one of the two.
 
 
 <a id="primocache"></a>

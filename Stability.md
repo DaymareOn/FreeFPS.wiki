@@ -1,6 +1,6 @@
 Crashes, freezes, and bugs that waste your CPU and GPU.
 
-A crash fix only helps if you have the crash it fixes, and your crash log helps you find which one that is. Each SKSE plugin may also need an update when Bethesda updates the game, so the ones you don't need have a cost too.
+A crash fix only helps if you have the crash it fixes, and your crash log helps you find which one that is. Each [SKSE](https://skse.silverlock.org/) plugin may also need an update when Bethesda updates the game, so the ones you don't need have a cost too.
 
 <a id="crash-logger"></a>
 ### [Crash Logger SSE AE VR](https://www.nexusmods.com/skyrimspecialedition/mods/59818)
@@ -28,9 +28,9 @@ Fixes many bugs of the game, its quests and its items. Many mods require it.
 ### [Unofficial Skyrim Modder's Patch (USMP)](https://www.nexusmods.com/skyrimspecialedition/mods/49616)
 *established*
 
-More fixes, gathered by the community. It already has SCROTE in it, and UOSC goes before it in your load order. Its author recommends a new game. If you update it mid-playthrough, go inside a house or an inn first.
+More fixes, gathered by the community. It already has [SCROTE](https://www.nexusmods.com/skyrimspecialedition/mods/97155) in it, and [UOSC](https://www.nexusmods.com/skyrimspecialedition/mods/122999) goes before it in your load order. Its author recommends a new game. If you update it mid-playthrough, go inside a house or an inn first.
 
-- **Versions:** you need BEES on older versions of the game
+- **Versions:** you need [BEES](https://www.nexusmods.com/skyrimspecialedition/mods/106441) on older versions of the game
 
 <a id="memory-leak"></a>
 ### [GOG and 1.7 Memory Leak Fix](https://www.nexusmods.com/skyrimspecialedition/mods/169302)
@@ -149,7 +149,7 @@ The game crashes when a script puts more than 255 things in a leveled list. This
 Fixes the game's weapons, armors, clothes and clutter, and makes their values more consistent.
 
 - **Cost:** it changes values and balance too
-- **Versions:** 1.6.1170 or newer, or 1.5.97 with Best of Both Worlds
+- **Versions:** 1.6.1170 or newer, or 1.5.97 with [Best of Both Worlds](https://www.nexusmods.com/skyrimspecialedition/mods/169962)
 
 <a id="mesh-fixes"></a>
 ### [Assorted mesh fixes](https://www.nexusmods.com/skyrimspecialedition/mods/32117)
@@ -162,13 +162,13 @@ Repairs meshes with wrong shadows, collisions or textures.
 ### [Fixes for places that crash](https://www.nexusmods.com/skyrimspecialedition/mods/43188)
 *established*
 
-Fixes for two crashes, [one near dragon mounds](https://www.nexusmods.com/skyrimspecialedition/mods/43188) when it rains with Wonders of Weather, and [one in Chillwind Depths](https://www.nexusmods.com/skyrimspecialedition/mods/44249).
+Fixes for two crashes, [one near dragon mounds](https://www.nexusmods.com/skyrimspecialedition/mods/43188) when it rains with [Wonders of Weather](https://www.nexusmods.com/skyrimspecialedition/mods/13044), and [one in Chillwind Depths](https://www.nexusmods.com/skyrimspecialedition/mods/44249).
 
 
 <a id="papyrusutil"></a>
 ### [PapyrusUtil SE, if you have Campfire or Simply Knock](https://www.nexusmods.com/skyrimspecialedition/mods/13048)
 *established*
 
-Campfire and [Simply Knock](https://www.nexusmods.com/skyrimspecialedition/mods/14098) come with their own copy of PapyrusUtil. If you use one of them, install PapyrusUtil SE and let its files win, so that you have the latest version.
+[Campfire](https://www.nexusmods.com/skyrimspecialedition/mods/667) and [Simply Knock](https://www.nexusmods.com/skyrimspecialedition/mods/14098) come with their own copy of [PapyrusUtil](https://www.nexusmods.com/skyrimspecialedition/mods/13048). If you use one of them, install [PapyrusUtil SE](https://www.nexusmods.com/skyrimspecialedition/mods/13048) and let its files win, so that you have the latest version.
 
 

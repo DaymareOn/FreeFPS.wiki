@@ -1,12 +1,12 @@
 Papyrus is the script engine of the game. When it has too much to do, scripts run late.
 
-Open Papyrus replaces the script engine, and it doesn't go with several other script mods, so read what doesn't go together first. Papyrus Tweaks NG isn't in the guide anymore, because its author calls it obsolete. If you have it, it keeps working without Open Papyrus.
+[Open Papyrus](https://www.nexusmods.com/skyrimspecialedition/mods/202134) replaces the script engine, and it doesn't go with several other script mods, so read what doesn't go together first. [Papyrus Tweaks NG](https://www.nexusmods.com/skyrimspecialedition/mods/77779) isn't in the guide anymore, because its author calls it obsolete. If you have it, it keeps working without [Open Papyrus](https://www.nexusmods.com/skyrimspecialedition/mods/202134).
 
 <a id="open-papyrus"></a>
 ### [Open Papyrus](https://www.nexusmods.com/skyrimspecialedition/mods/202134)
 *experimental*
 
-Replaces the whole script engine of the game, and removes most of the old limit that tied scripts to your frame rate. Many players say that their scripts are much faster. A few others crash more often, and some scripts can break, for example some that wait for a menu to open. It came out on 14 December 2026, so new problems may still turn up. Back up your saves, and read its list of incompatible mods. It replaces Papyrus Tweaks NG and Recursion Monitor, so uninstall them first. Don't use it with Seamless Saving, you'd lose save data, or with Script Latency Fix NG.
+Replaces the whole script engine of the game, and removes most of the old limit that tied scripts to your frame rate. Many players say that their scripts are much faster. A few others crash more often, and some scripts can break, for example some that wait for a menu to open. It came out on 14 December 2026, so new problems may still turn up. Back up your saves, and read its list of incompatible mods. It replaces [Papyrus Tweaks NG](https://www.nexusmods.com/skyrimspecialedition/mods/77779) and [Recursion Monitor](https://www.nexusmods.com/skyrimspecialedition/mods/76867), so uninstall them first. Don't use it with [Script Latency Fix NG](https://www.nexusmods.com/skyrimspecialedition/mods/202617), or with [Seamless Saving](https://www.nexusmods.com/skyrimspecialedition/mods/173161), because your saves would be missing data.
 
 - **Gain:** hundreds of times more script calls per frame in a test, but it all depends on your scripts and CPU
 
@@ -14,50 +14,29 @@ Replaces the whole script engine of the game, and removes most of the old limit 
 ### [Ultimate Optimized Scripts Compilation](https://www.nexusmods.com/skyrimspecialedition/mods/122999)
 *established*
 
-Optimized and fixed scripts from many mods, all in one. It already has Vanilla Script (micro)Optimizations, Vanilla Scripting Enhancements and CritterSpawn Congestion Fix, so you can remove those. Load it after USSEP. If you're in the middle of a playthrough, read the installation steps of [CritterSpawn Congestion Fix](https://www.nexusmods.com/skyrimspecialedition/mods/67276) first.
+Optimized and fixed scripts from many mods, all in one. It already has [Vanilla Script (micro)Optimizations](https://www.nexusmods.com/skyrimspecialedition/mods/54061), [Vanilla Scripting Enhancements](https://www.nexusmods.com/skyrimspecialedition/mods/68139) and [CritterSpawn Congestion Fix](https://www.nexusmods.com/skyrimspecialedition/mods/67276), so you can remove those. Load it after [USSEP](https://www.nexusmods.com/skyrimspecialedition/mods/266). If you're in the middle of a playthrough, read the installation steps of [CritterSpawn Congestion Fix](https://www.nexusmods.com/skyrimspecialedition/mods/67276) first.
 
 
 <a id="scrote"></a>
 ### [SCROTE - Simply Optimized Scripts AIO](https://www.nexusmods.com/skyrimspecialedition/mods/97155)
 *established*
 
-Many of the game's own scripts, rewritten to run faster. If you also have UOSC, load SimplyOptimizedScripts.esl after UOSC.esl. If you have USMP, you already have it.
+Many of the game's own scripts, rewritten to run faster. If you also have [UOSC](https://www.nexusmods.com/skyrimspecialedition/mods/122999), load SimplyOptimizedScripts.esl after UOSC.esl. If you have [USMP](https://www.nexusmods.com/skyrimspecialedition/mods/49616), you already have it.
 
 
 <a id="critter-master"></a>
 ### [Critter Master](https://www.nexusmods.com/skyrimspecialedition/mods/141745)
 *established*
 
-Butterflies and other critters cost this game a lot of script time. This runs all the critters with a single script. Its critter scripts have to win over all the others, including UOSC's. If another of your mods changes critters, keep UOSC or CritterSpawn Congestion Fix.
+Butterflies and other critters cost this game a lot of script time. This runs all the critters with a single script. Its critter scripts have to win over all the others, including [UOSC](https://www.nexusmods.com/skyrimspecialedition/mods/122999)'s. If another of your mods changes critters, keep [UOSC](https://www.nexusmods.com/skyrimspecialedition/mods/122999) instead.
 
-- **Gain:** about 84% less critter script activity than with CritterSpawn Congestion Fix
-
-<a id="vanilla-micro"></a>
-### [Vanilla Script (micro)Optimizations](https://www.nexusmods.com/skyrimspecialedition/mods/54061)
-*established*
-
-Small improvements to the game's scripts. You don't need it if you have UOSC.
-
-
-<a id="vanilla-scripting"></a>
-### [Vanilla Scripting Enhancements](https://www.nexusmods.com/skyrimspecialedition/mods/68139)
-*established*
-
-Speeds up the game's scripts with powerofthree's Papyrus Extender (5.1.0 or newer). You don't need it if you have UOSC.
-
-
-<a id="critterspawn"></a>
-### [CritterSpawn Congestion Fix](https://www.nexusmods.com/skyrimspecialedition/mods/67276)
-*established*
-
-Stops butterflies and other critters from overloading the script engine. You don't need it if you have UOSC or Critter Master. Mid-playthrough, follow the installation steps on its page.
-
+- **Gain:** about 84% less critter script activity than with [CritterSpawn Congestion Fix](https://www.nexusmods.com/skyrimspecialedition/mods/67276)
 
 <a id="campfire-scripts"></a>
 ### [Campfire - Script Optimization](https://www.nexusmods.com/skyrimspecialedition/mods/149913)
 *established*
 
-Faster scripts for Campfire, if you use it.
+Faster scripts for [Campfire](https://www.nexusmods.com/skyrimspecialedition/mods/667), if you use it.
 
 
 <a id="borgut"></a>
@@ -71,7 +50,7 @@ Optimized scripts for [XPMSSE](https://www.nexusmods.com/skyrimspecialedition/mo
 ### [Optimized USSEP Valdr Quest](https://www.nexusmods.com/skyrimspecialedition/mods/69346)
 *established*
 
-USSEP added a script to Valdr's quest that keeps running after the quest is over. This fixes it.
+[USSEP](https://www.nexusmods.com/skyrimspecialedition/mods/266) added a script to Valdr's quest that keeps running after the quest is over. This fixes it.
 
 
 <a id="frameworks"></a>
@@ -93,6 +72,6 @@ Cleans the leftover scripts out of your save, as they can slow things down. Work
 ### [SexLab P+ (adult)](https://www.loverslab.com/files/file/25318-sexlab-p/)
 *established*
 
-A faster version of SexLab. [SLAS](https://www.loverslab.com/topic/203931-slas-sexlab-anim-searcher/) speeds up the animation search of SexLab.
+A faster version of [SexLab](https://github.com/eeveelo/SexLab). [SLAS](https://www.loverslab.com/topic/203931-slas-sexlab-anim-searcher/) speeds up the animation search of [SexLab](https://github.com/eeveelo/SexLab).
 
 

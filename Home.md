@@ -18,7 +18,7 @@ The numbers come from the authors of the mods, unless another source is given. Y
 - [Measure](https://github.com/DaymareOn/FreeFPS/wiki/Measure): Find out what's slow before you try to fix it.
 - [System](https://github.com/DaymareOn/FreeFPS/wiki/System): Your BIOS, Windows, CPU and disk.
 - [Engine](https://github.com/DaymareOn/FreeFPS/wiki/Engine): Plugins that fix, speed up or replace parts of the engine, physics included.
-- [Rendering](https://github.com/DaymareOn/FreeFPS/wiki/Rendering): Community Shaders or ENB, upscaling, frame generation and shadows.
+- [Rendering](https://github.com/DaymareOn/FreeFPS/wiki/Rendering): [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) or [ENB](http://enbdev.com/news.html), upscaling, frame generation and shadows.
 - [Loading and saving](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving): Shorter startup, loading screens and saves.
 - [Scripts](https://github.com/DaymareOn/FreeFPS/wiki/Scripts): Papyrus is the script engine of the game. When it has too much to do, scripts run late.
 - [World, textures and grass](https://github.com/DaymareOn/FreeFPS/wiki/World,-textures-and-grass): Give the game less to draw.

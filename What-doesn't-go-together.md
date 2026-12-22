@@ -1,22 +1,22 @@
 | Together | What happens |
 |---|---|
-| Open Papyrus + Seamless Saving | **You'll lose save data.** Don't install both. |
-| Open Papyrus + Papyrus Tweaks NG, Recursion Monitor, Script Latency Fix NG or GC Bug Fix | Remove the old ones, Open Papyrus replaces them. |
-| Open Papyrus + SKSE Papyrus profilers | The profilers won't see anything. Use Open Papyrus Profiler. |
-| Community Shaders + ENB | The game crashes. The ENB add-ons (Anti-Aliasing, Frame Generation) do nothing without ENB. |
-| Community Shaders + PureDark's upscaler, EVLaS, AELAS, Trainwreck or Shader Tools | Incompatible. |
-| SPS texture streaming + Texture Downscaler | Pick one. |
-| NextGen Disk Cache + Disk Cache Enabler | Pick one. |
-| Dynamic Settings + SSE FPS Stabilizer | Pick one, or they'll both change the same settings. |
-| UOSC + Vanilla Script (micro)Optimizations, Vanilla Scripting Enhancements or CritterSpawn Congestion Fix | Keep UOSC, it has the others in it. |
-| UOSC + SCROTE | Fine, as long as SimplyOptimizedScripts.esl loads after UOSC.esl. |
-| Critter Master + UOSC | Fine, as long as the critter scripts of Critter Master win. |
-| Critter Master + CritterSpawn Congestion Fix | Pick one. |
-| Water Collision Crash Fix NG + BGSWaterCollision - CrashFix | Pick one. |
-| Faster Archives + Faster File Copy | The first turns the second off. |
-| ENB Frame Generation + SSE ReShade Helper | Incompatible. |
-| ENB Frame Generation + SSE Display Tweaks | It works, but the author of ENB Frame Generation advises against it. |
-| SSE FPS Stabilizer + SSE Display Tweaks | Some people had problems using them together, others didn't. |
-| Special K + ENB | Incompatible. |
-| eFPS + mods that move or remove buildings | You need a patch. |
-| Animation Limit Crash Fix + Engine Fixes | Set bAnimationLoadSignedCrash to false in EngineFixes.toml. |
+| [Open Papyrus](https://www.nexusmods.com/skyrimspecialedition/mods/202134) + [Seamless Saving](https://www.nexusmods.com/skyrimspecialedition/mods/173161) | **Your saves will be missing data.** Don't install both. |
+| [Open Papyrus](https://www.nexusmods.com/skyrimspecialedition/mods/202134) + [Papyrus Tweaks NG](https://www.nexusmods.com/skyrimspecialedition/mods/77779), [Recursion Monitor](https://www.nexusmods.com/skyrimspecialedition/mods/76867), [Script Latency Fix NG](https://www.nexusmods.com/skyrimspecialedition/mods/202617) or [GC Bug Fix](https://www.nexusmods.com/skyrimspecialedition/mods/189699) | Remove the old ones, [Open Papyrus](https://www.nexusmods.com/skyrimspecialedition/mods/202134) replaces them. |
+| [Open Papyrus](https://www.nexusmods.com/skyrimspecialedition/mods/202134) + [SKSE](https://skse.silverlock.org/) Papyrus profilers | The profilers won't see anything. Use [Open Papyrus Profiler](https://www.nexusmods.com/skyrimspecialedition/mods/203327). |
+| [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) + [ENB](http://enbdev.com/news.html) | The game crashes. [ENB](http://enbdev.com/news.html) Anti-Aliasing and [ENB Frame Generation](https://www.nexusmods.com/skyrimspecialedition/mods/144507) do nothing without [ENB](http://enbdev.com/news.html). |
+| [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) + [PureDark's upscaler](https://www.nexusmods.com/skyrimspecialedition/mods/80343), [EVLaS](https://www.nexusmods.com/skyrimspecialedition/mods/63725), AELAS, [Trainwreck](https://www.nexusmods.com/skyrimspecialedition/mods/106440) or [SSE Parallax Shader Fix](https://www.nexusmods.com/skyrimspecialedition/mods/31963) | Incompatible. |
+| [SPS](https://www.nexusmods.com/skyrimspecialedition/mods/194164) texture streaming + [Texture Downscaler](https://www.nexusmods.com/skyrimspecialedition/mods/187049) | Pick one. |
+| [NextGen Disk Cache](https://www.nexusmods.com/skyrimspecialedition/mods/185563) + [Disk Cache Enabler](https://www.nexusmods.com/skyrimspecialedition/mods/100975) | Pick one. |
+| [Dynamic Settings](https://www.nexusmods.com/skyrimspecialedition/mods/185412) + [SSE FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/38438) | Pick one, or they'll both change the same settings. |
+| [UOSC](https://www.nexusmods.com/skyrimspecialedition/mods/122999) + [Vanilla Script (micro)Optimizations](https://www.nexusmods.com/skyrimspecialedition/mods/54061), [Vanilla Scripting Enhancements](https://www.nexusmods.com/skyrimspecialedition/mods/68139) or [CritterSpawn Congestion Fix](https://www.nexusmods.com/skyrimspecialedition/mods/67276) | Remove the others, [UOSC](https://www.nexusmods.com/skyrimspecialedition/mods/122999) already has them in it. |
+| [UOSC](https://www.nexusmods.com/skyrimspecialedition/mods/122999) + [SCROTE](https://www.nexusmods.com/skyrimspecialedition/mods/97155) | Fine, as long as SimplyOptimizedScripts.esl loads after UOSC.esl. |
+| [Critter Master](https://www.nexusmods.com/skyrimspecialedition/mods/141745) + [UOSC](https://www.nexusmods.com/skyrimspecialedition/mods/122999) | Fine, as long as the critter scripts of [Critter Master](https://www.nexusmods.com/skyrimspecialedition/mods/141745) win. |
+| [Critter Master](https://www.nexusmods.com/skyrimspecialedition/mods/141745) + [CritterSpawn Congestion Fix](https://www.nexusmods.com/skyrimspecialedition/mods/67276) | Pick one. |
+| [Water Collision Crash Fix NG](https://www.nexusmods.com/skyrimspecialedition/mods/190886) + [BGSWaterCollision - CrashFix](https://www.nexusmods.com/skyrimspecialedition/mods/181562) | Pick one. |
+| [Faster Archives](https://www.nexusmods.com/skyrimspecialedition/mods/197523) + [Faster File Copy](https://www.nexusmods.com/skyrimspecialedition/mods/175531) | The first turns the second off. |
+| [ENB Frame Generation](https://www.nexusmods.com/skyrimspecialedition/mods/144507) + [SSE ReShade Helper](https://www.reshade.me/forum/addons/8438-sse-reshade-helper) | Incompatible. |
+| [ENB Frame Generation](https://www.nexusmods.com/skyrimspecialedition/mods/144507) + [SSE Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705) | It works, but the author of [ENB Frame Generation](https://www.nexusmods.com/skyrimspecialedition/mods/144507) advises against it. |
+| [SSE FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/38438) + [SSE Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705) | Some people had problems using them together, others didn't. |
+| [Special K](https://www.special-k.info/) + [ENB](http://enbdev.com/news.html) | Incompatible. |
+| [eFPS](https://www.nexusmods.com/skyrimspecialedition/mods/54907) + mods that move or remove buildings | You need a patch. |
+| [Animation Limit Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/31146) + [Engine Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/17230) | Set bAnimationLoadSignedCrash to false in EngineFixes.toml. |

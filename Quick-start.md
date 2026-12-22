@@ -16,7 +16,7 @@ What's bothering you?
 
 ## My CPU is the limit
 
-Without any FPS limit, your GPU stays far from 100%, and lowering the resolution doesn't help. Except in VR, try SPS before eFPS, because eFPS needs patches with some mods and its authors recommend a new game. Grass Optimizations is for Community Shaders, and Goat's FPS Helper for RaceMenu.
+Without any FPS limit, your GPU stays far from 100%, and lowering the resolution doesn't help. Except in VR, try [SPS](https://www.nexusmods.com/skyrimspecialedition/mods/194164) before [eFPS](https://www.nexusmods.com/skyrimspecialedition/mods/54907), because [eFPS](https://www.nexusmods.com/skyrimspecialedition/mods/54907) needs patches with some mods and its authors recommend a new game. [Grass Optimizations](https://www.nexusmods.com/skyrimspecialedition/mods/188628) is for [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), and [Goat's FPS Helper](https://www.nexusmods.com/skyrimspecialedition/mods/199063) for [RaceMenu](https://www.nexusmods.com/skyrimspecialedition/mods/19080).
 
 - [Lightened Skyrim - Base Object Swapper edition](https://github.com/DaymareOn/FreeFPS/wiki/World,-textures-and-grass#lightened)
 - [Skyrim Project Optimization SE](https://github.com/DaymareOn/FreeFPS/wiki/World,-textures-and-grass#spo)
@@ -31,7 +31,7 @@ Without any FPS limit, your GPU stays far from 100%, and lowering the resolution
 
 ## My GPU is the limit
 
-Your GPU is close to 100%, and lowering the resolution helps. Take one of the first three. The first is for Community Shaders, the second for 1.5.97 and 1.6.640 without Community Shaders or ENB, the third for ENB. Take only one of the last two.
+Your GPU is close to 100%, and lowering the resolution helps. Take one of the first three. The first is for [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), the second for 1.5.97 and 1.6.640 without [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) or [ENB](http://enbdev.com/news.html), the third for [ENB](http://enbdev.com/news.html). Take only one of the last two.
 
 - [Upscaling - Community Shaders](https://github.com/DaymareOn/FreeFPS/wiki/Rendering#cs-upscaling)
 - [Skyrim Upscaler - DLSS FSR2 XeSS](https://github.com/DaymareOn/FreeFPS/wiki/Rendering#puredark)
@@ -44,7 +44,7 @@ Your GPU is close to 100%, and lowering the resolution helps. Take one of the fi
 
 ## My video memory is full
 
-The game stutters when you turn around, and your VRAM is nearly full. Texture Downscaler doesn't go with the texture streaming of SPS, so choose one of the two.
+The game stutters when you turn around, and your VRAM is nearly full. [Texture Downscaler](https://www.nexusmods.com/skyrimspecialedition/mods/187049) doesn't go with the texture streaming of [SPS](https://www.nexusmods.com/skyrimspecialedition/mods/194164), so choose one of the two.
 
 - [Texture Downscaler](https://github.com/DaymareOn/FreeFPS/wiki/World,-textures-and-grass#texture-downscaler)
 - [Skyrim Performance Solution (SPS)](https://github.com/DaymareOn/FreeFPS/wiki/Engine#sps)
@@ -87,7 +87,7 @@ You cast a spell or open a menu, and it only reacts a few seconds later.
 
 ## The game crashes or freezes
 
-After a crash, read the crash log to find which fix you need. A freeze often leaves no log, and Dump Diver is made for that.
+After a crash, read the crash log to find which fix you need. A freeze often leaves no log, and [Dump Diver](https://www.nexusmods.com/skyrimspecialedition/mods/199309) is made for that.
 
 - [Crash Logger SSE AE VR](https://github.com/DaymareOn/FreeFPS/wiki/Stability#crash-logger)
 - [Dump Diver](https://github.com/DaymareOn/FreeFPS/wiki/Stability#dump-diver)

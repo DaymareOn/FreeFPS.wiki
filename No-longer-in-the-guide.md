@@ -1,10 +1,10 @@
-- **Papyrus Tweaks NG and Recursion Monitor**: obsolete according to their own pages, and Open Papyrus replaces them. Thanks to their authors for all these years!
+- **[Papyrus Tweaks NG](https://www.nexusmods.com/skyrimspecialedition/mods/77779) and [Recursion Monitor](https://www.nexusmods.com/skyrimspecialedition/mods/76867)**: obsolete according to their own pages, and [Open Papyrus](https://www.nexusmods.com/skyrimspecialedition/mods/202134) replaces them. Thanks to their authors for all these years!
 - **NVIDIA Reflex Support, Shadow Boost and the original Survival Mode Improved**: hidden on Nexus.
-- **Sky Sync, as a separate download**: now part of Community Shaders.
-- **Hearthfires Houses Building Fix**: a good fix, but it has nothing to do with crashes or performance.
-- **iLoadMode in skee64.ini**: RaceMenu no longer has this setting.
-- **XRAYY Vulkan and its frame drops knowledge base, FSR for Skyrim Now and Sharpening Oversampling Shader**: they date from 2021 to 2023, and the guide has newer mods for upscaling and draw calls.
-- **openvr_fsr**: the project is archived.
-- **BSA Optimization Project**: it was made for the 2011 Skyrim.
+- **[Sky Sync](https://www.nexusmods.com/skyrimspecialedition/mods/153543), as a separate download**: now part of [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492).
+- **[Hearthfires Houses Building Fix](https://www.nexusmods.com/skyrimspecialedition/mods/27298)**: a good fix, but it has nothing to do with crashes or performance.
+- **iLoadMode in skee64.ini**: [RaceMenu](https://www.nexusmods.com/skyrimspecialedition/mods/19080) no longer has this setting.
+- **[XRAYY Vulkan](https://www.nexusmods.com/skyrimspecialedition/mods/48566) and its [frame drops knowledge base](https://www.nexusmods.com/skyrimspecialedition/mods/48420), [FSR for Skyrim Now](https://www.nexusmods.com/skyrimspecialedition/mods/57560) and [Sharpening Oversampling Shader](https://www.nexusmods.com/skyrimspecialedition/mods/45295)**: they date from 2021 to 2023, and the guide has newer mods for upscaling and draw calls.
+- **[openvr_fsr](https://github.com/fholger/openvr_fsr)**: the project is archived.
+- **[BSA Optimization Project](https://steamcommunity.com/sharedfiles/filedetails/?id=844526290)**: it was made for the 2011 Skyrim.
 - **AMD PB2**: earlier versions of the guide confused it with Resizable BAR. It raises the CPU frequency. AMD's name for Resizable BAR is Smart Access Memory.
-- **Simply Optimized Textures and Optimized SSE Textures**: not updated since 2016 and 2018.
+- **[Simply Optimized Textures](https://www.nexusmods.com/skyrimspecialedition/mods/3858) and [Optimized SSE Textures](https://www.nexusmods.com/skyrimspecialedition/mods/18087)**: not updated since 2016 and 2018.
