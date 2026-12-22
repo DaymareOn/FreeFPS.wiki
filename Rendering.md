@@ -35,7 +35,7 @@ Makes grass cost less FPS, above all when it's dense or visible from far away. Y
 ### [ENB](http://enbdev.com/news.html)
 *established*
 
-The other choice, if you don't use Community Shaders. Its author regularly adds performance improvements, so a recent version can be faster than yours.
+The other choice, if you don't use Community Shaders. Its author says that future updates will be rare.
 
 
 <a id="enb-framegen"></a>
