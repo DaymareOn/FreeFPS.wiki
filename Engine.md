@@ -27,6 +27,7 @@ Fixes many bugs of the engine, and speeds up slow parts of it, like the one that
 
 Fixes the low FPS you can get with many plugins. You can use it with [Engine Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/17230), which turns off its own version of whatever [SSE Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/10547) already handles. You need [DLL Plugin Loader](https://www.nexusmods.com/skyrimspecialedition/mods/10546), which you install by hand.
 
+- **Versions:** 1.5.97, and a separate file for VR. There's no file for 1.6 or 1.7
 
 <a id="display-tweaks"></a>
 ### [SSE Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705)

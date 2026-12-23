@@ -1,10 +1,10 @@
 ## What it can do for you
 
-An assistant like ChatGPT, Claude or Gemini can compare your list of mods with this guide. It can tell you which entries match your problem, and which of your mods the guide lists as incompatible. It can also be wrong, so check what it says before you change your game.
+An assistant like ChatGPT, Claude or Gemini can compare your list of mods with this guide. It can tell you which entries match your stated problem, and which of your mods the guide lists as incompatible. It can also be wrong, so check what it says before you change your game.
 
 ## Give it the guide
 
-Without the guide, it may not know the newest mods. [llms-full.txt](https://raw.githubusercontent.com/DaymareOn/FreeFPS/main/llms-full.txt) is the whole guide in one text file, and it's also in the download. Attach the file to your message. Its address can work too, but some assistants only get a summary of the page that way. If the file is too long for yours, give it [llms.txt](https://raw.githubusercontent.com/DaymareOn/FreeFPS/main/llms.txt), a summary with a link to each page.
+Without the guide, it may not know the newest mods. [llms-full.txt](https://raw.githubusercontent.com/DaymareOn/FreeFPS/main/llms-full.txt) is the whole guide in one text file, and it's also in the download. Attach the file to your message. Its address can work too, but some assistants only get a summary of the page that way. If the file is too long for yours, give it [llms.txt](https://raw.githubusercontent.com/DaymareOn/FreeFPS/main/llms.txt), which is a summary with a link to each page.
 
 ## Give it your list of mods
 
