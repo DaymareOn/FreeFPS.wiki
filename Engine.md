@@ -33,14 +33,14 @@ Fixes the low FPS you can get with many plugins. You can use it with [Engine Fix
 ### [SSE Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705)
 *established*
 
-Lets you go above 60 FPS without breaking the physics. It also makes borderless windowed mode as fast as fullscreen, with less stutter and less input lag.
+Lets you go above 60 FPS without breaking the physics. It also makes borderless windowed mode as fast as fullscreen, with less stutter and less input lag. One option of its ini file, PerformanceMode, is off by default. It gives your CPU less physics to calculate, but the physics are less precise. The author only recommends it for a slow computer whose CPU is the limit.
 
 
 <a id="po3-tweaks"></a>
 ### [powerofthree's Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/51073)
 *established*
 
-Many bug fixes, and a few speedups in the experimental part of its settings. The settings file in the download turns three of these options on. The author says that they're untested and can have side effects, so turn them off if a new problem appears.
+Many bug fixes, and a few speedups in the experimental part of its settings. The settings file in the download turns on the four experimental options. The author says that they're untested and can have side effects, so turn them off if a new problem appears.
 
 
 <a id="animation-queue"></a>
@@ -120,7 +120,7 @@ Merges the small objects around you into a few big ones, and skips what's hidden
 ### [Skyrim Performance Solution (SPS)](https://www.nexusmods.com/skyrimspecialedition/mods/194164)
 *recent*
 
-When your VRAM is full, it shrinks distant textures so the game stutters less, and loads them again at full size when you come closer. It also gives your CPU less to do. Like [eFPS](https://www.nexusmods.com/skyrimspecialedition/mods/54907), it reduces the draw calls, because it doesn't draw the objects hidden behind walls, houses or terrain. But it changes no game files and stores nothing in your save. It also reuses shadows. The VR version only has the textures and a part of the shadows. If your GPU is already at 100%, expect little difference. Someone on Reddit lost 10 FPS with it. Page Up turns it on and off, so you can compare in the same spot.
+When your VRAM is full, it shrinks distant textures so the game stutters less, and loads them again at full size when you come closer. It also gives your CPU less to do. Like [eFPS](https://www.nexusmods.com/skyrimspecialedition/mods/54907), it reduces the draw calls, because it doesn't draw the objects hidden behind walls, houses or terrain. But it changes no game files and stores nothing in your save. It also reuses shadows. The VR version only has the textures and a part of the shadows. If your GPU is already at 100%, expect little difference. Someone on Reddit lost 10 FPS with it. Page Up turns it on and off, so you can compare in the same spot. Two options that save more draw calls are off by default, and you'll find them in its menu or its ini file. FarShadowCache reuses the distant shadows outdoors, so those of the trees stop moving with the wind. It needs game version 1.6 or later, and it stays off with [Bottled Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/192816). MainViewCulling stops drawing tiny distant objects, so you may see some of them appear as you come closer.
 
 - **Versions:** 1.5.97, 1.6, 1.7, and a separate file for VR
 

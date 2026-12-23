@@ -7,6 +7,7 @@ What's bothering you?
 - [SKSE](https://github.com/DaymareOn/FreeFPS/wiki/Engine#skse)
 - [Address Library for SKSE Plugins](https://github.com/DaymareOn/FreeFPS/wiki/Engine#address-library)
 - [SSE Engine Fixes](https://github.com/DaymareOn/FreeFPS/wiki/Engine#engine-fixes)
+- [powerofthree's Tweaks](https://github.com/DaymareOn/FreeFPS/wiki/Engine#po3-tweaks)
 - [SSE Fixes](https://github.com/DaymareOn/FreeFPS/wiki/Engine#sse-fixes)
 - [SSE Display Tweaks](https://github.com/DaymareOn/FreeFPS/wiki/Engine#display-tweaks)
 - [Crash Logger SSE AE VR](https://github.com/DaymareOn/FreeFPS/wiki/Stability#crash-logger)
