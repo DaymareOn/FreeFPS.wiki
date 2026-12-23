@@ -10,7 +10,7 @@ The default settings of [Engine Fixes](https://www.nexusmods.com/skyrimspecialed
 
 ## po3_Tweaks.ini
 
-The default settings of [powerofthree's Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/51073) 1.18.0, with four experimental options turned on. Two make random numbers faster for scripts (bFastRandomInt and bFastRandomFloat). The third cleans up effects left behind on NPCs (bCleanOrphanedActiveEffects). The fourth updates timers, like the duration of potions, when a script changes the time of day (bUpdateGameHourTimers). The settings changed their names in version 1.17.0, so an older version ignores the ones in this file. If you have one, turn on the same four options in your own file.
+The default settings of [powerofthree's Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/51073) 1.18.0, with three experimental options turned on. Two make random numbers faster for scripts (bFastRandomInt and bFastRandomFloat), and the third cleans up effects left behind on NPCs (bCleanOrphanedActiveEffects). The settings changed their names in version 1.17.0, so an older version ignores the ones in this file. If you have one, turn on the same three options in your own file.
 
 ## SkyrimPrefs lines.ini
 
