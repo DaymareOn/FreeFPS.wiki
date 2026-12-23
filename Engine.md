@@ -47,7 +47,7 @@ Many bug fixes, and a few speedups in the experimental part of its settings. The
 ### [Open Animation Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/92109)
 *established*
 
-Many animation mods need it. It doesn't add FPS. It loads its animations while the game starts, so they're ready when you play, but the start takes longer. On Reddit, [one player](https://www.reddit.com/r/skyrimmods/comments/1l5uc1l/) reached the main menu in 48 seconds, instead of 44 with [Dynamic Animation Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/33746). [Another one](https://www.reddit.com/r/skyrimmods/comments/1u0ymfg/), with a lot of animation packs, measured 8 minutes for [Open Animation Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/92109) alone. If [Load Time Profiler](https://www.nexusmods.com/skyrimspecialedition/mods/173928) shows that it takes long for you too, remove the animation packs you don't need. Install [Animation Queue Fix](https://www.nexusmods.com/skyrimspecialedition/mods/82395) with it. [Open Animation Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/92109) replaces [Dynamic Animation Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/33746) and also works with the mods made for that one, so don't install both. It doesn't replace [Pandora](https://www.nexusmods.com/skyrimspecialedition/mods/133232), [Nemesis](https://www.nexusmods.com/skyrimspecialedition/mods/60033) or [FNIS](https://www.nexusmods.com/skyrimspecialedition/mods/3038), which do another job.
+Loads its animations before you play, instead of when a character needs them. So animations don't stutter, and characters don't freeze in a T-pose while the game reads a file. Many animation mods need it. Install [Animation Queue Fix](https://www.nexusmods.com/skyrimspecialedition/mods/82395) with it. It replaces [Dynamic Animation Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/33746) and also works with the mods made for that one, so don't install both. You still need [Pandora](https://www.nexusmods.com/skyrimspecialedition/mods/133232), [Nemesis](https://www.nexusmods.com/skyrimspecialedition/mods/60033) or [FNIS](https://www.nexusmods.com/skyrimspecialedition/mods/3038) for the mods that ask for one of them.
 
 
 <a id="animation-queue"></a>
@@ -110,7 +110,7 @@ Makes Skyrim's own physics use several CPU threads. It helps when a lot of thing
 ### [Inventory Lag Fix](https://www.nexusmods.com/skyrimspecialedition/mods/199697)
 *recent*
 
-For inventories with thousands of items. If yours opens instantly, you don't need it. [Menus Lag Fix](https://www.nexusmods.com/skyrimspecialedition/mods/202276) is a newer mod for the same problem. Use only one of the two.
+With a lot of items, the game freezes when you open your inventory, a chest, a shop, your favorites or a crafting menu, or when you equip something in the inventory. This removes that freeze. If these menus open without a pause, you don't need it. If you play in VR, or if your magic menu is slow, take [Menus Lag Fix](https://www.nexusmods.com/skyrimspecialedition/mods/202276) instead.
 
 - **Gain:** removes a freeze of several seconds with a huge inventory
 - **Versions:** not VR
@@ -119,14 +119,15 @@ For inventories with thousands of items. If yours opens instantly, you don't nee
 ### [Menus Lag Fix](https://www.nexusmods.com/skyrimspecialedition/mods/202276)
 *experimental*
 
-Makes the game's inventory, container and merchant lists open faster when they're long, with [SkyUI](https://www.nexusmods.com/skyrimspecialedition/mods/12604) or without it. It does the same as [Inventory Lag Fix](https://www.nexusmods.com/skyrimspecialedition/mods/199697), and also speeds up the sorting of long lists and the armor ratings of the inventory and crafting menus. It came out in December 2026. You can remove it at any time, because it changes nothing in your save.
+Fixes the same freezes as [Inventory Lag Fix](https://www.nexusmods.com/skyrimspecialedition/mods/199697), with [SkyUI](https://www.nexusmods.com/skyrimspecialedition/mods/12604) or without it. It also works in VR, and it makes the magic menu faster when you know a lot of spells, because the game sorts them by name. It came out in December 2026. You can remove it at any time, because it changes nothing in your save.
 
+- **Versions:** 1.5.97, 1.6.1170, 1.6.1179 (GOG), 1.7.104 and VR
 
 <a id="skyui-optimizer"></a>
 ### [SkyUI Inventory Optimizer](https://www.nexusmods.com/skyrimspecialedition/mods/192791)
 *recent*
 
-[SkyUI](https://www.nexusmods.com/skyrimspecialedition/mods/12604) goes through your whole inventory several times when you open it. With thousands of different items, the game freezes for a moment. This makes that freeze shorter, but doesn't remove it. It works on [SkyUI](https://www.nexusmods.com/skyrimspecialedition/mods/12604)'s part, and [Menus Lag Fix](https://www.nexusmods.com/skyrimspecialedition/mods/202276) on the game's part, so the author of [Menus Lag Fix](https://www.nexusmods.com/skyrimspecialedition/mods/202276) expects them to work together. It's made for [SkyUI](https://www.nexusmods.com/skyrimspecialedition/mods/12604) Community 6.11.
+[SkyUI](https://www.nexusmods.com/skyrimspecialedition/mods/12604) goes through your whole inventory several times when you open it. With thousands of different items, the game freezes for a moment. This makes that freeze shorter, but doesn't remove it. The game's own part of the freeze needs [Inventory Lag Fix](https://www.nexusmods.com/skyrimspecialedition/mods/199697) or [Menus Lag Fix](https://www.nexusmods.com/skyrimspecialedition/mods/202276), and you can use one of them with this mod. It's made for [SkyUI](https://www.nexusmods.com/skyrimspecialedition/mods/12604) Community 6.11.
 
 - **Versions:** tested by its author on 1.5.97 only, and by a player on 1.6.1170
 

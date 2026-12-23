@@ -6,7 +6,7 @@ A crash fix only helps if you have the crash it fixes, and your crash log helps 
 ### [Crash Logger SSE AE VR](https://www.nexusmods.com/skyrimspecialedition/mods/59818)
 *established*
 
-Writes a log when the game crashes, which helps to find the cause. It has to be installed before the crash, and people who help you will ask for this log. It names the game objects involved in the crash when it can. [Trainwreck](https://www.nexusmods.com/skyrimspecialedition/mods/106440) is another crash logger. Both need [SKSE](https://skse.silverlock.org/), but [Trainwreck](https://www.nexusmods.com/skyrimspecialedition/mods/106440) needs no [Address Library](https://www.nexusmods.com/skyrimspecialedition/mods/32444), and its author made it to work with every version of the game, even future ones. So it can help when Crash Logger doesn't support your version yet. It hasn't been updated since January 2024, and [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) lists it as incompatible. Use only one of the two.
+Writes a log when the game crashes, which helps to find the cause. It has to be installed before the crash, and people who help you will ask for this log. It names the game objects involved in the crash when it can. Use it instead of [Trainwreck](https://www.nexusmods.com/skyrimspecialedition/mods/106440), which hasn't been updated since January 2024 and which [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) lists as incompatible.
 
 
 <a id="dump-diver"></a>

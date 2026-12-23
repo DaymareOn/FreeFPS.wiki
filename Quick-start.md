@@ -79,12 +79,13 @@ You cast a spell or open a menu, and it only reacts a few seconds later.
 
 ## The frame rate is good, but the game stutters
 
-Check your VRAM first, because the game stutters when it's full.
+Check first that your VRAM isn't full.
 
 - [Hitch Hunter and Fixes](https://github.com/DaymareOn/FreeFPS/wiki/Engine#hitch-hunter)
 - [Skyrim Performance Solution (SPS)](https://github.com/DaymareOn/FreeFPS/wiki/Engine#sps)
 - [Disabled Reference Integrity Fix](https://github.com/DaymareOn/FreeFPS/wiki/Engine#integrity-fix)
 - [SSE Display Tweaks](https://github.com/DaymareOn/FreeFPS/wiki/Engine#display-tweaks)
+- [Open Animation Replacer](https://github.com/DaymareOn/FreeFPS/wiki/Engine#oar)
 - [Animation Queue Fix](https://github.com/DaymareOn/FreeFPS/wiki/Engine#animation-queue)
 - [Inventory Lag Fix](https://github.com/DaymareOn/FreeFPS/wiki/Engine#inventory-lag)
 - [SkyUI Inventory Optimizer](https://github.com/DaymareOn/FreeFPS/wiki/Engine#skyui-optimizer)
