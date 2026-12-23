@@ -2,7 +2,7 @@ The files are in the [download](https://github.com/DaymareOn/FreeFPS/releases/la
 
 ## How to use them
 
-There are two kinds. EngineFixes.toml and po3_Tweaks.ini are complete files, and they'll replace yours if you enable the guide in your mod manager. Those in the "Free FPS - lines to copy" folder do nothing until you copy the lines you want into your own files. Make a backup first.
+Install the guide with your mod manager, after the mods these files belong to, and let its files replace theirs. They are complete files: the default settings of each mod, with only the values below changed. If you already have your own settings in one of them, delete that file from the guide.
 
 ## EngineFixes.toml
 
@@ -12,17 +12,9 @@ The default settings of [Engine Fixes](https://www.nexusmods.com/skyrimspecialed
 
 The default settings of [powerofthree's Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/51073) 1.18.0, with three experimental options turned on. Two make random numbers faster for scripts (bFastRandomInt and bFastRandomFloat), and the third cleans up effects left behind on NPCs (bCleanOrphanedActiveEffects). The settings changed their names in version 1.17.0, so an older version ignores the ones in this file. If you have one, turn on the same three options in your own file.
 
-## SkyrimPrefs lines.ini
+## SSEDisplayTweaks.ini
 
-Lighter shadows, god rays, reflections and lens flares. The original value is written next to each line so you can go back. [Bethini Pie](https://www.nexusmods.com/site/mods/631) can change the same kind of settings without editing files. If you have an [ENB](http://enbdev.com/news.html) or a mod that handles one of these effects, use the values from its page instead.
-
-## SkyrimCustom lines.ini
-
-Turns off the script logs, which are only useful when you're looking for a bug, and gives your scripts a bit more time to run behind the loading screen.
-
-## SSEDisplayTweaks_Custom.ini
-
-For G-Sync and FreeSync screens. It sets borderless mode with no VSync, and a frame rate limit that you should adapt to your screen. Put it in Data/[SKSE](https://skse.silverlock.org/)/Plugins, or copy its lines into yours if you already have one. [Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705) reads it on top of its normal settings, so you won't lose it when you update.
+The default settings of [SSE Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705), with five values changed for G-Sync and FreeSync screens: a borderless window (Fullscreen and Borderless), no VSync (EnableVSync and EnableTearing), and a limit of 140 FPS for a 144 Hz screen (FramerateLimit). For another refresh rate, set FramerateLimit a few FPS below it. If your screen has neither G-Sync nor FreeSync, delete this file. If you use an [ENB](http://enbdev.com/news.html), check that ForceVSync is false in enblocal.ini, or the game may freeze when it starts.
 
 ## llms-full.txt
 

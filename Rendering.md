@@ -160,7 +160,7 @@ Move a slider for shadows, grass, trees or objects while you play, and see what 
 ### [Bethini Pie](https://www.nexusmods.com/site/mods/631)
 *established*
 
-Changes your graphics settings, so you don't have to edit ini files yourself. It has ready-made quality levels, from Poor to Ultra. Shadows are among the settings that cost the most FPS. In [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194), [Skyrim INI Configurator Pro](https://www.nexusmods.com/skyrimspecialedition/mods/171539) shows how much each setting affects the FPS and the stability, according to its author, but its page mentions no ready-made levels. If you prefer ini files, there are lines to copy in the download.
+Changes your graphics settings, so you don't have to edit ini files yourself. It has ready-made quality levels, from Poor to Ultra. Shadows are among the settings that cost the most FPS. In [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194), [Skyrim INI Configurator Pro](https://www.nexusmods.com/skyrimspecialedition/mods/171539) shows how much each setting affects the FPS and the stability, according to its author, but its page mentions no ready-made levels. To gain FPS setting by setting, start with the resolution and the distance of the shadows, then the god rays, the screen space reflections and the lens flares.
 
 
 <a id="evlas"></a>

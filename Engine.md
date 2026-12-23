@@ -33,7 +33,7 @@ Fixes the low FPS you can get with many plugins. You can use it with [Engine Fix
 ### [SSE Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705)
 *established*
 
-Lets you go above 60 FPS without breaking the physics. It also makes borderless windowed mode as fast as fullscreen, with less stutter and less input lag. One option of its ini file, PerformanceMode, is off by default. It gives your CPU less physics to calculate, but the physics are less precise. The author only recommends it for a slow computer whose CPU is the limit. Instead of this option, try [Multithreaded Physics NG](https://www.nexusmods.com/skyrimspecialedition/mods/200921), which shares the same work between several CPU threads. Its author recommends using it with [Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705).
+Lets you go above 60 FPS without breaking the physics. It also makes borderless windowed mode as fast as fullscreen, with less stutter and less input lag. One option of its ini file, PerformanceMode, is off by default. It gives your CPU less physics to calculate, but the physics are less precise. The author only recommends it for a slow computer whose CPU is the limit. Instead of this option, try [Multithreaded Physics NG](https://www.nexusmods.com/skyrimspecialedition/mods/200921), which shares the same work between several CPU threads. Its author recommends using it with [Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705). The settings file in the download is for G-Sync and FreeSync screens.
 
 
 <a id="po3-tweaks"></a>
