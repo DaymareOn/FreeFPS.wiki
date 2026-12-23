@@ -155,7 +155,6 @@ An add-on for [FSMP](https://www.nexusmods.com/skyrimspecialedition/mods/57339) 
 
 - **Gain:** the physics of 30 characters take 4.9 ms per frame instead of 15.3, measured by its author, who has an RTX 5090
 - **Cost:** a part of your GPU
-- **Versions:** SE, AE and VR, with [FSMP](https://www.nexusmods.com/skyrimspecialedition/mods/57339) 4.2.0 beta 1 or later
 
 <a id="cbpc"></a>
 ### [CBPC - Physics with Collisions](https://www.nexusmods.com/skyrimspecialedition/mods/21224)
