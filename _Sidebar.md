@@ -11,6 +11,7 @@
 - [Scripts](https://github.com/DaymareOn/FreeFPS/wiki/Scripts)
 - [World, textures and grass](https://github.com/DaymareOn/FreeFPS/wiki/World,-textures-and-grass)
 - [Stability](https://github.com/DaymareOn/FreeFPS/wiki/Stability)
+- [Modding with an AI assistant](https://github.com/DaymareOn/FreeFPS/wiki/Modding-with-an-AI-assistant)
 - [Use this guide with an AI assistant](https://github.com/DaymareOn/FreeFPS/wiki/Use-this-guide-with-an-AI-assistant)
 - [The files in the download](https://github.com/DaymareOn/FreeFPS/wiki/The-files-in-the-download)
 - [For modders](https://github.com/DaymareOn/FreeFPS/wiki/For-modders)

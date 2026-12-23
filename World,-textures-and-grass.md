@@ -11,9 +11,16 @@ When you're in a house, the game also draws what's behind the walls. This preven
 ### [eFPS - Exterior FPS boost](https://www.nexusmods.com/skyrimspecialedition/mods/54907)
 *established*
 
-Hides what's behind walls and buildings outdoors, which means fewer draw calls. [SPS](https://www.nexusmods.com/skyrimspecialedition/mods/194164) is a newer mod that also reduces them, without changing any game file, so try it first, except in VR, where it doesn't have this feature. [eFPS](https://www.nexusmods.com/skyrimspecialedition/mods/54907) is incompatible with mods that move or remove buildings, so if you choose it, check the [official patches](https://www.nexusmods.com/skyrimspecialedition/mods/54998) and the [unofficial ones](https://www.nexusmods.com/skyrimspecialedition/mods/70176), and there's [a version for the Anniversary content](https://www.nexusmods.com/skyrimspecialedition/mods/58727). Its authors recommend starting a new game.
+Hides what's behind walls and buildings outdoors, which means fewer draw calls. [SPS](https://www.nexusmods.com/skyrimspecialedition/mods/194164) is a newer mod that also reduces them, without changing any game file, so try it first, except in VR, where it doesn't have this feature. [eFPS](https://www.nexusmods.com/skyrimspecialedition/mods/54907) is incompatible with mods that move or remove buildings, so if you choose it, you need patches for those. They're in the next entry. Its authors recommend starting a new game.
 
 - **Gain:** 5 to 20 FPS in some critical areas
+
+<a id="efps-patches"></a>
+### [eFPS - Official Patch Hub, and the other patches](https://www.nexusmods.com/skyrimspecialedition/mods/54998)
+*established*
+
+What to add to [eFPS](https://www.nexusmods.com/skyrimspecialedition/mods/54907). If objects disappear when you turn around in a place that a mod changes, a patch is missing. Look in this order: this page, then [Unofficial eFPS patches](https://www.nexusmods.com/skyrimspecialedition/mods/70176), then [eFPS - Miscellaneous Patches](https://www.nexusmods.com/skyrimspecialedition/mods/64421), which is for several smaller towns. [eFPS - Anniversary Edition](https://www.nexusmods.com/skyrimspecialedition/mods/58727) has one file if you bought the Anniversary Edition, and another if you only have the free Creation Club content. [eFPS - Falkreath Wilderness hotfix](https://www.nexusmods.com/skyrimspecialedition/mods/91585) is for a landscape that disappears near Falkreath. There are also separate patches for [The Great Town of Ivarstead](https://www.nexusmods.com/skyrimspecialedition/mods/136804), [JK's Riverwood](https://www.nexusmods.com/skyrimspecialedition/mods/170553), [JK's Nightgate Inn](https://www.nexusmods.com/skyrimspecialedition/mods/163901) and [Grand Solitude](https://www.nexusmods.com/skyrimspecialedition/mods/162597), and two corrections of official patches, for [Capital Whiterun Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/134346), where opening the map could crash the game, and for [Cities of the North - Falkreath](https://www.nexusmods.com/skyrimspecialedition/mods/117094).
+
 
 <a id="quest-occlusion"></a>
 ### [FPS Boost for Quest Mods](https://www.nexusmods.com/skyrimspecialedition/mods/122050)
@@ -41,7 +48,14 @@ Removes objects so there's less to draw, with no visual difference according to 
 ### [Meshes Optimization Project](https://www.nexusmods.com/skyrimspecialedition/mods/160495)
 *established*
 
-Meshes that need fewer draw calls, with a minimal loss of quality according to its author. Take the files for [ENB](http://enbdev.com/news.html) or for [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), depending on what you use. There are similar mods for [Cities of the North](https://www.nexusmods.com/skyrimspecialedition/mods/85242), [Blary's books](https://www.nexusmods.com/skyrimspecialedition/mods/159303) (they're in lots of mods) and [Mihail's creatures](https://www.nexusmods.com/skyrimspecialedition/mods/176688).
+Meshes that need fewer draw calls, with a minimal loss of quality according to its author. Take the files for [ENB](http://enbdev.com/news.html) or for [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), depending on what you use. There are similar mods for [Cities of the North](https://www.nexusmods.com/skyrimspecialedition/mods/85242) and [Mihail's creatures](https://www.nexusmods.com/skyrimspecialedition/mods/176688).
+
+
+<a id="blary-books"></a>
+### [Blary's Booksets - Optimized](https://www.nexusmods.com/skyrimspecialedition/mods/159303)
+*established*
+
+Many mods that decorate houses, inns and palaces use the same books, made by Blary. In them, every book was a separate object. This joins them, so the game has less to draw. It has to win over the mods that contain these books. Some mods keep them in another folder, and there it does nothing.
 
 
 <a id="heavy-mods"></a>

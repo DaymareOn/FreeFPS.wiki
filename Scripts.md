@@ -31,20 +31,6 @@ Many of the game's own scripts, rewritten to run faster. If you also have [UOSC]
 Butterflies and other critters cost this game a lot of script time. This runs all the critters with a single script. Its critter scripts have to win over all the others, including [UOSC](https://www.nexusmods.com/skyrimspecialedition/mods/122999)'s. If another of your mods changes critters, keep [UOSC](https://www.nexusmods.com/skyrimspecialedition/mods/122999) instead.
 
 
-<a id="campfire-scripts"></a>
-### [Campfire - Script Optimization](https://www.nexusmods.com/skyrimspecialedition/mods/149913)
-*established*
-
-Faster scripts for [Campfire](https://www.nexusmods.com/skyrimspecialedition/mods/667), if you use it. The same author made [one for Wet and Cold](https://www.nexusmods.com/skyrimspecialedition/mods/150763), which mostly removes error messages. Its gain is minimal, according to its author.
-
-
-<a id="borgut"></a>
-### [Optimised Scripts, by Borgut1337](https://www.nexusmods.com/skyrimspecialedition/mods/82774)
-*established*
-
-Optimized scripts for [XPMSSE](https://www.nexusmods.com/skyrimspecialedition/mods/82774), [SPERG](https://www.nexusmods.com/skyrimspecialedition/mods/81597), [Summermyst](https://www.nexusmods.com/skyrimspecialedition/mods/78781), [Ordinator](https://www.nexusmods.com/skyrimspecialedition/mods/77433), [Vokrii](https://www.nexusmods.com/skyrimspecialedition/mods/77356), [Apocalypse](https://www.nexusmods.com/skyrimspecialedition/mods/77161), [Enhanced Blood Textures](https://www.nexusmods.com/skyrimspecialedition/mods/76767), [Arcanum](https://www.nexusmods.com/skyrimspecialedition/mods/93437), [Read the Room](https://www.nexusmods.com/skyrimspecialedition/mods/96309), [OBIS](https://www.nexusmods.com/skyrimspecialedition/mods/123047) and [Archery Gameplay Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/134699).
-
-
 <a id="valdr"></a>
 ### [Optimized USSEP Valdr Quest](https://www.nexusmods.com/skyrimspecialedition/mods/69346)
 *established*
@@ -83,3 +69,32 @@ A complete rewrite of [SexLab](https://github.com/eeveelo/SexLab), which replace
 
 - **Versions:** 1.6.1170, and 1.5.97 with limited support, but not 1.6.640
 
+## Optimized scripts for popular mods
+
+Each mod in the first column has more than a million downloads on Nexus. If you use one of them, add what's in the second column and let its files win. Read its page first, because most of them are made for one version of the mod and need another small mod, like [powerofthree's Papyrus Extender](https://www.nexusmods.com/skyrimspecialedition/mods/22854) or [PAPER](https://www.nexusmods.com/skyrimspecialedition/mods/73849). Borgut1337 made the ones called Optimised Scripts, and also some for smaller mods, like [Arcanum](https://www.nexusmods.com/skyrimspecialedition/mods/93437) and [Read the Room](https://www.nexusmods.com/skyrimspecialedition/mods/96309).
+
+| If you use | Add | What it does |
+|---|---|---|
+| [Apocalypse](https://www.nexusmods.com/skyrimspecialedition/mods/1090) | [Optimised Scripts for Apocalypse](https://www.nexusmods.com/skyrimspecialedition/mods/77161) | The author expects a very small gain, for when many scripts run at once. |
+| [Archery Gameplay Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/24296) | [Optimised Scripts for Archery Gameplay Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/134699) | Small speedups. |
+| [Bow Rapid Combo V3](https://www.nexusmods.com/skyrimspecialedition/mods/89308) | [Bow Rapid Combo V3 - Micro Script Optimization](https://www.nexusmods.com/skyrimspecialedition/mods/155002) | Avoids script errors that pile up when you shoot a lot. |
+| [Campfire](https://www.nexusmods.com/skyrimspecialedition/mods/667) | [Campfire - Script Optimization](https://www.nexusmods.com/skyrimspecialedition/mods/149913) | The scripts no longer look for mods that you don't have. |
+| [Combat Gameplay Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/33767) | [Optimised Scripts for Combat Gameplay Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/143396) | Small speedups. |
+| [Dragonborn - Shouts Perk Tree](https://www.nexusmods.com/skyrimspecialedition/mods/41950) | [Infinite Loop Script Fix](https://www.nexusmods.com/skyrimspecialedition/mods/184688) | With the Paar Thur Nax perk, a script could run forever and slow the game down. Take the file for your version of the mod. If you already have the perk, follow the cleaning steps on the page. |
+| [Enhanced Blood Textures](https://www.nexusmods.com/skyrimspecialedition/mods/2357) | [Optimised Scripts for Enhanced Blood Textures](https://www.nexusmods.com/skyrimspecialedition/mods/76767) | Small speedups, and a bigger one if you use the [SPID](https://www.nexusmods.com/skyrimspecialedition/mods/36869) version. The Lite version doesn't need it. |
+| [Footprints](https://www.nexusmods.com/skyrimspecialedition/mods/3808) | [SPID for Footprints](https://www.nexusmods.com/skyrimspecialedition/mods/54924), then [SPID for Footprints fix](https://www.nexusmods.com/skyrimspecialedition/mods/70978) | Reworked scripts. The fix needs a new game or a cleaned save. |
+| [Frostfall](https://www.nexusmods.com/skyrimspecialedition/mods/671) | [Frostfall Spell Monitor Optimized](https://www.nexusmods.com/skyrimspecialedition/mods/65700) | A script ran for each magic effect on you. Now it runs only for fire and frost. |
+| [Gore](https://www.nexusmods.com/skyrimspecialedition/mods/85298) | [Cita's Random Script Replacer Collection](https://www.nexusmods.com/skyrimspecialedition/mods/156029) | Avoids script errors. The same page has files for [Lucifer](https://www.nexusmods.com/skyrimspecialedition/mods/44967), [Run For Your Lives](https://www.nexusmods.com/skyrimspecialedition/mods/2272), [Serana Dialogue Add-On](https://www.nexusmods.com/skyrimspecialedition/mods/32161) and [Skyrim's Paraglider](https://www.nexusmods.com/skyrimspecialedition/mods/53256). |
+| [Holidays](https://www.nexusmods.com/skyrimspecialedition/mods/1533) | [Fixed Script for Holidays](https://www.nexusmods.com/skyrimspecialedition/mods/88254) | On Heart's Day, a script could run forever in an inn with fewer than 7 beds. |
+| [Immersive Armors](https://www.nexusmods.com/skyrimspecialedition/mods/3479) | [Immersive Armors - Script Free and Skypatched](https://www.nexusmods.com/skyrimspecialedition/mods/168741) | Replaces the script that gives the armors to NPCs with [SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/106659). There's no MCM menu anymore, and you choose the options during the installation. Its author recommends a new game. |
+| [Interesting NPCs](https://www.nexusmods.com/skyrimspecialedition/mods/29194) | [Interesting NPCs (3DNPC) Script Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/87245) | One script made 11% of all the script calls in the author's test, and almost none with the fix. You need [Rogue's Gallery](https://www.nexusmods.com/skyrimspecialedition/mods/99482). |
+| [OBIS](https://www.nexusmods.com/skyrimspecialedition/mods/4145) | [Optimised Scripts for OBIS](https://www.nexusmods.com/skyrimspecialedition/mods/123047) | Small speedups. |
+| [Ordinator](https://www.nexusmods.com/skyrimspecialedition/mods/1137) | [Optimised Scripts for Ordinator](https://www.nexusmods.com/skyrimspecialedition/mods/77433) | The author expects a very small gain, for fights with many scripts. |
+| [SPERG](https://www.nexusmods.com/skyrimspecialedition/mods/14180) | [Optimised Scripts for SPERG](https://www.nexusmods.com/skyrimspecialedition/mods/81597) | Some scripts of SPERG overloaded the script engine in big modlists. The author expects a big improvement there. |
+| [Strange Runes](https://www.nexusmods.com/skyrimspecialedition/mods/19456) | [Strange Runes Compatibility - KID](https://www.nexusmods.com/skyrimspecialedition/mods/101654) | The runes appear faster, according to its author, and it works with more spell mods. You need [KID](https://www.nexusmods.com/skyrimspecialedition/mods/55728) and [PapyrusUtil](https://www.nexusmods.com/skyrimspecialedition/mods/13048). |
+| [Summermyst](https://www.nexusmods.com/skyrimspecialedition/mods/6285) | [Optimised Scripts for Summermyst](https://www.nexusmods.com/skyrimspecialedition/mods/78781) | Small speedups, and a few fixes. |
+| [The Tools of Kagrenac](https://www.nexusmods.com/skyrimspecialedition/mods/14168) | [Performance and Save Bloat Fix](https://www.nexusmods.com/skyrimspecialedition/mods/186831) | With the barrier of Wraithguard, hundreds of scripts could pile up during a fight. |
+| [TK Dodge](https://www.nexusmods.com/skyrimspecialedition/mods/15309) | [TK Dodge RE - Script Free](https://www.nexusmods.com/skyrimspecialedition/mods/56956) | Replaces the scripts of TK Dodge. Keep only the Meshes folder of TK Dodge, as the page explains, and install this one over it. It doesn't go with [FNIS](https://www.nexusmods.com/skyrimspecialedition/mods/3038). |
+| [Vokrii](https://www.nexusmods.com/skyrimspecialedition/mods/26176) | [Optimised Scripts for Vokrii](https://www.nexusmods.com/skyrimspecialedition/mods/77356) | The author expects a very small gain, for fights with many scripts. |
+| [Wet and Cold](https://www.nexusmods.com/skyrimspecialedition/mods/644) | [Wet and Cold - Script Optimization](https://www.nexusmods.com/skyrimspecialedition/mods/150763) | The scripts no longer look for mods that you don't have. The author expects a minimal gain. |
+| [XPMSSE](https://www.nexusmods.com/skyrimspecialedition/mods/1988) | [XPMSSE - Fixed Scripts](https://www.nexusmods.com/skyrimspecialedition/mods/44252), then [Nemesis - Papyrus Stack Fix](https://www.nexusmods.com/skyrimspecialedition/mods/60363), then [Optimised Scripts for XPMSSE](https://www.nexusmods.com/skyrimspecialedition/mods/82774) | Install the three in this order, each one over the others. The last two are for [Nemesis](https://www.nexusmods.com/skyrimspecialedition/mods/60033) users. |

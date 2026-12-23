@@ -47,7 +47,7 @@ Many bug fixes, and a few speedups in the experimental part of its settings. The
 ### [Animation Queue Fix](https://www.nexusmods.com/skyrimspecialedition/mods/82395)
 *established*
 
-When lots of animations load at once, for example with [Open Animation Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/92109), they wait in a queue, and characters can stand in a T-pose meanwhile. This makes the queue go much faster.
+When lots of animations load at once, for example with [Open Animation Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/92109), they wait in a queue, and characters can stand in a T-pose meanwhile. This makes the queue go much faster. The page of [Open Animation Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/92109) lists it as a requirement, unless you use its experimental setting that loads the animations only when they're needed.
 
 
 <a id="animation-limit"></a>
@@ -103,10 +103,33 @@ Makes Skyrim's own physics use several CPU threads. It helps when a lot of thing
 ### [Inventory Lag Fix](https://www.nexusmods.com/skyrimspecialedition/mods/199697)
 *recent*
 
-For inventories with thousands of items. If yours opens instantly, you don't need it. [Menus Lag Fix](https://www.nexusmods.com/skyrimspecialedition/mods/202276) is a newer mod for the same problem, which also speeds up the sorting of long lists. It came out in December 2026. Use only one of the two.
+For inventories with thousands of items. If yours opens instantly, you don't need it. [Menus Lag Fix](https://www.nexusmods.com/skyrimspecialedition/mods/202276) is a newer mod for the same problem. Use only one of the two.
 
 - **Gain:** removes a freeze of several seconds with a huge inventory
 - **Versions:** not VR
+
+<a id="menus-lag"></a>
+### [Menus Lag Fix](https://www.nexusmods.com/skyrimspecialedition/mods/202276)
+*experimental*
+
+Makes the game's inventory, container and merchant lists open faster when they're long, with [SkyUI](https://www.nexusmods.com/skyrimspecialedition/mods/12604) or without it. It does the same as [Inventory Lag Fix](https://www.nexusmods.com/skyrimspecialedition/mods/199697), and also speeds up the sorting of long lists and the armor ratings of the inventory and crafting menus. It came out in December 2026. You can remove it at any time, because it changes nothing in your save.
+
+
+<a id="skyui-optimizer"></a>
+### [SkyUI Inventory Optimizer](https://www.nexusmods.com/skyrimspecialedition/mods/192791)
+*recent*
+
+[SkyUI](https://www.nexusmods.com/skyrimspecialedition/mods/12604) goes through your whole inventory several times when you open it. With thousands of different items, the game freezes for a moment. This makes that freeze shorter, but doesn't remove it. It works on [SkyUI](https://www.nexusmods.com/skyrimspecialedition/mods/12604)'s part, and [Menus Lag Fix](https://www.nexusmods.com/skyrimspecialedition/mods/202276) on the game's part, so the author of [Menus Lag Fix](https://www.nexusmods.com/skyrimspecialedition/mods/202276) expects them to work together. It's made for [SkyUI](https://www.nexusmods.com/skyrimspecialedition/mods/12604) Community 6.11.
+
+- **Versions:** tested by its author on 1.5.97 only, and by a player on 1.6.1170
+
+<a id="speedyui"></a>
+### [SpeedyUI](https://www.nexusmods.com/skyrimspecialedition/mods/198351)
+*recent*
+
+It's for smoother menus, not for more FPS. The menus are drawn at the frame rate of your game, and their animations keep their normal speed. It also has an "fps" mode, which makes them faster but can break some mods, so it's off by default. With that mode, you don't need [Smooth Interface](https://www.nexusmods.com/skyrimspecialedition/mods/1766) or [60 FPS Menus](https://www.nexusmods.com/skyrimspecialedition/mods/15154). [Menus Lag Fix](https://www.nexusmods.com/skyrimspecialedition/mods/202276) goes with it.
+
+- **Versions:** 1.5.97, 1.6.1170 and 1.7.104
 
 <a id="faster-objects"></a>
 ### [Faster Objects](https://www.nexusmods.com/skyrimspecialedition/mods/196070)

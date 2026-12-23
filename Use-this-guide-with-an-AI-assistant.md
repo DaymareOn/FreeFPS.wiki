@@ -16,7 +16,7 @@ Ask it to quote the guide, so you can see what comes from the guide and what doe
 
 ## Assistants that run on your computer
 
-With [houseCARL](https://www.nexusmods.com/skyrimspecialedition/mods/181738), Claude Code and Codex can read your [Mod Organizer 2](https://www.nexusmods.com/skyrimspecialedition/mods/6194) profile and your plugins, so you don't have to export anything. [MCP - MO2](https://www.nexusmods.com/skyrimspecialedition/mods/197975) came out in November 2026, and works with more assistants. Both can also change your game. [houseCARL](https://www.nexusmods.com/skyrimspecialedition/mods/181738) normally writes a new plugin, but it can overwrite one of yours without a backup. [MCP - MO2](https://www.nexusmods.com/skyrimspecialedition/mods/197975) can turn mods on or off, unless you turn off allow_write in its settings. Back up your profile and your plugins, and tell the assistant to ask you before each change.
+With some mods, like [MCP - MO2](https://www.nexusmods.com/skyrimspecialedition/mods/197975) or [houseCARL](https://www.nexusmods.com/skyrimspecialedition/mods/181738), the assistant reads your modlist by itself, so you don't have to export anything. They're in the section Modding with an AI assistant, with what each one can change.
 
 ## An example you can adapt
 

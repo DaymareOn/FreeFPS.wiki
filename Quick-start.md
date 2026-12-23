@@ -44,7 +44,7 @@ Without any FPS limit, your GPU stays far from 100%, and lowering the resolution
 
 ## My GPU is the limit
 
-Your GPU is close to 100%, and lowering the resolution helps. Take one of the first four. The first is for [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492). The second replaces [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), and adds FSR 4 and upscaling for VR. The third is for RTX 40 and 50 cards, with [ENB](http://enbdev.com/news.html) or with neither. The fourth is for [ENB](http://enbdev.com/news.html) with any other card. Take only one of the last two. For multi frame generation on an RTX 40, read Rendering.
+Your GPU is close to 100%, and lowering the resolution helps. Take one of the first four. The first is for [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492). The second replaces [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), and adds FSR 4 and upscaling for VR. The third is for RTX 40 and 50 cards, with [ENB](http://enbdev.com/news.html) or with neither. The fourth is for [ENB](http://enbdev.com/news.html) with any other card. Take only one of the last two. For multi frame generation on an RTX 40, add [Theo's Render Pipeline - DLSS - Frame Gen - Neural Rendering](https://www.nexusmods.com/skyrimspecialedition/mods/191382) to the third.
 
 - [Upscaling - Community Shaders](https://github.com/DaymareOn/FreeFPS/wiki/Rendering#cs-upscaling)
 - [Open Shaders](https://github.com/DaymareOn/FreeFPS/wiki/Rendering#open-shaders)
@@ -87,6 +87,7 @@ Check your VRAM first, because the game stutters when it's full.
 - [SSE Display Tweaks](https://github.com/DaymareOn/FreeFPS/wiki/Engine#display-tweaks)
 - [Animation Queue Fix](https://github.com/DaymareOn/FreeFPS/wiki/Engine#animation-queue)
 - [Inventory Lag Fix](https://github.com/DaymareOn/FreeFPS/wiki/Engine#inventory-lag)
+- [SkyUI Inventory Optimizer](https://github.com/DaymareOn/FreeFPS/wiki/Engine#skyui-optimizer)
 - [Ultimate Optimized Scripts Compilation](https://github.com/DaymareOn/FreeFPS/wiki/Scripts#uosc)
 
 ## The game crashes or freezes
@@ -104,10 +105,11 @@ Your crash log helps you find which fix you need. For a freeze, use [Dump Diver]
 
 ## Starting, loading or saving takes too long
 
-[Faster USVFS](https://www.nexusmods.com/site/mods/2530) and [Parallel USVFS](https://www.nexusmods.com/site/mods/2690) are for [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194). Take only one of the two.
+[Automatic CRDW](https://www.nexusmods.com/skyrimspecialedition/mods/189151), [Faster USVFS](https://www.nexusmods.com/site/mods/2530) and [Parallel USVFS](https://www.nexusmods.com/site/mods/2690) are for [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194). Take only one of the last two.
 
 - [Antivirus exclusions](https://github.com/DaymareOn/FreeFPS/wiki/System#antivirus)
 - [Cached Recursive Directory Walk](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#crdw)
+- [Automatic CRDW (Faster Load Times)](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#automatic-crdw)
 - [Faster USVFS](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#faster-usvfs)
 - [Parallel USVFS](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#parallel-usvfs)
 - [PrivateProfileRedirector SE](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#ini-redirector)
