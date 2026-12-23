@@ -12,6 +12,7 @@ The numbers come from the authors of the mods, unless another source is given. Y
 
 - [Quick start](https://github.com/DaymareOn/FreeFPS/wiki/Quick-start): find your problem, and the mods for it.
 - [What doesn't go together](https://github.com/DaymareOn/FreeFPS/wiki/What-doesn't-go-together): read it before you install anything.
+- [Use this guide with an AI assistant](https://github.com/DaymareOn/FreeFPS/wiki/Use-this-guide-with-an-AI-assistant): let it compare your list of mods with this guide.
 
 ## All the mods and settings
 

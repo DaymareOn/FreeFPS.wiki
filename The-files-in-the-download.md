@@ -24,6 +24,10 @@ Turns off the script logs, which are only useful when you're looking for a bug, 
 
 For G-Sync and FreeSync screens. It sets borderless mode with no VSync, and a frame rate limit that you should adapt to your screen. Put it in Data/[SKSE](https://skse.silverlock.org/)/Plugins, or copy its lines into yours if you already have one. [Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705) reads it on top of its normal settings, so you won't lose it when you update.
 
+## llms-full.txt
+
+The whole guide as text, to give to an AI assistant. The game doesn't use it.
+
 ## [SSE FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/38438) ini file
 
 An example from 2021, as a separate download. The right values depend on your computer and on the FPS you want.
