@@ -20,6 +20,27 @@ Shows how much memory, VRAM, disk, CPU and GPU the game uses while you play, so 
 If you already have [Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705), you don't need another FPS counter. It can show one in the corner of the screen, and warn you when the script engine has too much to do.
 
 
+<a id="lag-goggles"></a>
+### [LagGoggles](https://www.nexusmods.com/skyrimspecialedition/mods/201829)
+*experimental*
+
+Colors the objects around you from green to red, depending on how heavy they are, and shows their triangles, draw calls and textures. It can also hide the heaviest models one after the other, and measure how many milliseconds you gain with each. Shift + F2 opens it.
+
+
+<a id="nif-bench"></a>
+### [NIF Bench](https://www.nexusmods.com/skyrimspecialedition/mods/198489)
+*recent*
+
+A plugin for Mod Organizer 2.5. Lists your heaviest models, textures, mods and places on the map, archives included, without changing your files. Use its numbers to compare mods, not to predict your FPS. [NIF Performance Analyzer](https://www.nexusmods.com/skyrimspecialedition/mods/169590), by the same author, also finds missing textures, and the models that use a texture. It only reads loose files, but one version works without [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194).
+
+
+<a id="vram-analyzer"></a>
+### [VRAM Texture Analyzer](https://www.nexusmods.com/skyrimspecialedition/mods/161383)
+*established*
+
+Lists how much VRAM the textures of each mod need, archives included. Its page calls a total above 8 GB too much, but the game only loads some of your textures at a time. Use it to compare your mods.
+
+
 <a id="open-papyrus-profiler"></a>
 ### [Open Papyrus Profiler](https://www.nexusmods.com/skyrimspecialedition/mods/203327)
 *experimental*

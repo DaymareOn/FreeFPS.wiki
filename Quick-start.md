@@ -46,8 +46,9 @@ Your GPU is close to 100%, and lowering the resolution helps. Take one of the fi
 
 ## My video memory is full
 
-The game stutters when you turn around, and your VRAM is nearly full. [Texture Downscaler](https://www.nexusmods.com/skyrimspecialedition/mods/187049) doesn't go with the texture streaming of [SPS](https://www.nexusmods.com/skyrimspecialedition/mods/194164), so choose one of the two.
+The game stutters when you turn around, and your VRAM is nearly full. [Texture Downscaler](https://www.nexusmods.com/skyrimspecialedition/mods/187049) doesn't go with the texture streaming of [SPS](https://www.nexusmods.com/skyrimspecialedition/mods/194164), so choose one of the two. [VRAM Texture Analyzer](https://www.nexusmods.com/skyrimspecialedition/mods/161383) shows which mods need the most.
 
+- [VRAM Texture Analyzer](https://github.com/DaymareOn/FreeFPS/wiki/Measure#vram-analyzer)
 - [Texture Downscaler](https://github.com/DaymareOn/FreeFPS/wiki/World,-textures-and-grass#texture-downscaler)
 - [Skyrim Performance Solution (SPS)](https://github.com/DaymareOn/FreeFPS/wiki/Engine#sps)
 - [VRAMr](https://github.com/DaymareOn/FreeFPS/wiki/World,-textures-and-grass#vramr)
