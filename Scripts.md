@@ -30,20 +30,19 @@ Many of the game's own scripts, rewritten to run faster. If you also have [UOSC]
 
 Butterflies and other critters cost this game a lot of script time. This runs all the critters with a single script. Its critter scripts have to win over all the others, including [UOSC](https://www.nexusmods.com/skyrimspecialedition/mods/122999)'s. If another of your mods changes critters, keep [UOSC](https://www.nexusmods.com/skyrimspecialedition/mods/122999) instead.
 
-- **Gain:** about 84% less critter script activity than with [CritterSpawn Congestion Fix](https://www.nexusmods.com/skyrimspecialedition/mods/67276)
 
 <a id="campfire-scripts"></a>
 ### [Campfire - Script Optimization](https://www.nexusmods.com/skyrimspecialedition/mods/149913)
 *established*
 
-Faster scripts for [Campfire](https://www.nexusmods.com/skyrimspecialedition/mods/667), if you use it.
+Faster scripts for [Campfire](https://www.nexusmods.com/skyrimspecialedition/mods/667), if you use it. The same author made [one for Wet and Cold](https://www.nexusmods.com/skyrimspecialedition/mods/150763), which mostly removes error messages. Its gain is minimal, according to its author.
 
 
 <a id="borgut"></a>
 ### [Optimised Scripts, by Borgut1337](https://www.nexusmods.com/skyrimspecialedition/mods/82774)
 *established*
 
-Optimized scripts for [XPMSSE](https://www.nexusmods.com/skyrimspecialedition/mods/82774), [SPERG](https://www.nexusmods.com/skyrimspecialedition/mods/81597), [Summermyst](https://www.nexusmods.com/skyrimspecialedition/mods/78781), [Ordinator](https://www.nexusmods.com/skyrimspecialedition/mods/77433), [Vokrii](https://www.nexusmods.com/skyrimspecialedition/mods/77356), [Apocalypse](https://www.nexusmods.com/skyrimspecialedition/mods/77161) and [Enhanced Blood Textures](https://www.nexusmods.com/skyrimspecialedition/mods/76767).
+Optimized scripts for [XPMSSE](https://www.nexusmods.com/skyrimspecialedition/mods/82774), [SPERG](https://www.nexusmods.com/skyrimspecialedition/mods/81597), [Summermyst](https://www.nexusmods.com/skyrimspecialedition/mods/78781), [Ordinator](https://www.nexusmods.com/skyrimspecialedition/mods/77433), [Vokrii](https://www.nexusmods.com/skyrimspecialedition/mods/77356), [Apocalypse](https://www.nexusmods.com/skyrimspecialedition/mods/77161), [Enhanced Blood Textures](https://www.nexusmods.com/skyrimspecialedition/mods/76767), [Arcanum](https://www.nexusmods.com/skyrimspecialedition/mods/93437), [Read the Room](https://www.nexusmods.com/skyrimspecialedition/mods/96309), [OBIS](https://www.nexusmods.com/skyrimspecialedition/mods/123047) and [Archery Gameplay Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/134699).
 
 
 <a id="valdr"></a>
@@ -72,6 +71,7 @@ Cleans the leftover scripts out of your save, as they can slow things down. Work
 ### [SexLab P+ (adult)](https://www.loverslab.com/files/file/25318-sexlab-p/)
 *established*
 
-A faster version of [SexLab](https://github.com/eeveelo/SexLab). [SLAS](https://www.loverslab.com/topic/203931-slas-sexlab-anim-searcher/) speeds up the animation search of [SexLab](https://github.com/eeveelo/SexLab).
+A complete rewrite of [SexLab](https://github.com/eeveelo/SexLab), which replaces it. Scenes start faster, and the animations no longer have to be registered in each save. Install [SexLab](https://github.com/eeveelo/SexLab) first, then [SexLab P+](https://www.loverslab.com/files/file/25318-sexlab-p/) over it. Your SLAL animation packs each need a conversion, and [its list of incompatible mods](https://slp-community.github.io/SexLab-Wiki/slp/incompatible-mods/) tells you what to remove. Try it on a new save first. If you need one of the incompatible mods, keep the original [SexLab](https://github.com/eeveelo/SexLab), and add [SLAS](https://www.loverslab.com/files/file/25350-slas-sexlab-anim-searcher/) to speed up its animation search.
 
+- **Versions:** 1.6.1170, and 1.5.97 with limited support, but not 1.6.640
 

@@ -45,18 +45,26 @@ Gives Skyrim a higher CPU priority than your other programs. It helps when they 
 A guide to choosing which CPU cores Skyrim uses. The effect depends on your CPU, so compare your FPS before and after. If your CPU has big and small cores, like most Intel ones since the 12th generation, a wrong choice can leave the game on the small, slower ones. The first sticky post of [Skyrim Priority](https://www.nexusmods.com/skyrimspecialedition/mods/50129) covers this too.
 
 
+<a id="antivirus"></a>
+### [Antivirus exclusions](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-exclusions-overview)
+*established*
+
+Your antivirus checks the files that the game opens, and a modded game opens a lot of them. If you don't add your mods folder to its exclusions, startup can take about twice as long. In Windows, the exclusions are in Windows Security, under Virus & threat protection, Manage settings. Add the folder of the game too. Keep your downloads folder out of the exclusions, so that new files are checked before you install them.
+
+- **Cost:** your antivirus no longer checks what's in these folders
+
 <a id="nextgen-disk-cache"></a>
 ### [NextGen Disk Cache](https://www.nexusmods.com/skyrimspecialedition/mods/185563)
 *recent*
 
-Records what your game reads when it starts and loads a save, and puts it in RAM ahead of time at the next launch. The first launch only records, so compare from the second one. It does nothing for hard disks. Its author recommends the Safe profile. Someone on Reddit read the code of an earlier version, and found that the Experimental profile didn't help.
+Records what your game reads when it starts and loads a save, and puts it in RAM ahead of time at the next launch. The first launch only records, so compare from the second one. It does nothing for hard disks. If you have [Disk Cache Enabler](https://www.nexusmods.com/skyrimspecialedition/mods/100975), remove it, because this one replaces it. Its author recommends the Safe profile. Someone on Reddit read the code of an earlier version, and found that the Experimental profile didn't help.
 
 
 <a id="disk-cache-enabler"></a>
 ### [Disk Cache Enabler](https://www.nexusmods.com/skyrimspecialedition/mods/100975)
 *established*
 
-Makes the game read the disk less often. Some people on Reddit prefer it to [NextGen Disk Cache](https://www.nexusmods.com/skyrimspecialedition/mods/185563) if they have 16 GB of RAM or more. Use only one of the two.
+Makes the game read the disk less often. [NextGen Disk Cache](https://www.nexusmods.com/skyrimspecialedition/mods/185563) is newer and still updated, so take that one if your game is on an SSD. On a hard disk, [NextGen Disk Cache](https://www.nexusmods.com/skyrimspecialedition/mods/185563) does nothing, so try this one. Use only one of the two.
 
 
 <a id="primocache"></a>

@@ -54,6 +54,14 @@ Fixes four bugs of the engine: spells and effects that stop updating after days 
 Lets more actors move, change expression and move their lips at the same time.
 
 
+<a id="pointer-handle"></a>
+### [Pointer Handle Limit Fix](https://www.nexusmods.com/skyrimspecialedition/mods/187869)
+*recent*
+
+The game can only keep track of about a million objects, and above that it crashes or objects stop loading. This doubles the limit. According to its author, you only get there with about 1,500 mods or more. With it, the warning of [Engine Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/17230) about this limit is no longer right.
+
+- **Versions:** 1.5.97, 1.6.640, 1.6.1179 (GOG), 1.7.104 and VR, but its page doesn't list 1.6.1170
+
 <a id="scrambled-bugs"></a>
 ### [Scrambled Bugs](https://www.nexusmods.com/skyrimspecialedition/mods/43532)
 *established*
@@ -68,11 +76,25 @@ Fixes and patches for the engine, which you can turn on or off one by one in its
 Many crash fixes in a single plugin. Its page shows what each crash looks like in your log, so you can check if yours is there. It replaces the single fixes that its author released before.
 
 
+<a id="chicken-soup"></a>
+### [Chicken Soup](https://www.nexusmods.com/skyrimspecialedition/mods/198862)
+*recent*
+
+More crash fixes, for crashes that no other mod covered according to its author. Its page lists the address that each crash leaves in your log, so you can check if yours is there.
+
+
 <a id="cell-freeze"></a>
 ### [Skyrim Cell load Freeze fix NG](https://www.nexusmods.com/skyrimspecialedition/mods/160704)
 *established*
 
 Fixes one cause of freezes that never end. If your game doesn't freeze, you don't need it.
+
+
+<a id="freeze-fixes"></a>
+### [Three more fixes for freezes that never end](https://www.nexusmods.com/skyrimspecialedition/mods/202750)
+*experimental*
+
+Each one fixes a single cause, so find yours with [Dump Diver](https://www.nexusmods.com/skyrimspecialedition/mods/199309) first. [Quest Alias Freeze Fix](https://www.nexusmods.com/skyrimspecialedition/mods/202750) is for load orders with many quest mods, [Fix - NPC Loading Freeze](https://www.nexusmods.com/skyrimspecialedition/mods/201305) (1.6.1170 and 1.7.104 only) for freezes when many NPCs load at once, and [FaceMorphLock Fix](https://www.nexusmods.com/skyrimspecialedition/mods/203632) for freezes that often happen at the same spot, near an NPC who talks. They came out in November and December 2026.
 
 
 <a id="remove-items"></a>
@@ -113,11 +135,18 @@ For crashes when you change cells, with ShadowSceneNode in the crash log.
 
 - **Versions:** tested on 1.6.1170
 
+<a id="portal-strict"></a>
+### [Portal Strict Lights Patcher Framework](https://www.nexusmods.com/skyrimspecialedition/mods/190892)
+*recent*
+
+Keeps each light inside its room, so it no longer shines through the walls. According to its author, this prevents most of the crashes with ShadowSceneNode in the crash log.
+
+
 <a id="water-collision"></a>
 ### [Water Collision Crash Fix NG](https://www.nexusmods.com/skyrimspecialedition/mods/190886)
 *recent*
 
-For crashes caused by the collisions of water. On the Anniversary Edition, the crash log then shows SkyrimSE.exe+051E220 or SkyrimSE.exe+051E253.
+For crashes caused by the collisions of water. It's open source, and it fixes the cause of the crash. [BGSWaterCollision - CrashFix](https://www.nexusmods.com/skyrimspecialedition/mods/181562) is for the same crash, so use only one of them. With this crash, the crash log of the Anniversary Edition shows SkyrimSE.exe+051E220 or SkyrimSE.exe+051E253.
 
 
 <a id="collision-sentinel"></a>

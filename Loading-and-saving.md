@@ -28,7 +28,7 @@ Skyrim reads its ini files again and again when it starts. This keeps them in me
 ### [Cached Recursive Directory Walk](https://www.nexusmods.com/skyrimspecialedition/mods/186434)
 *recent*
 
-At each start, Skyrim goes through all the folders of your loose files. This saves the list instead, so the more loose files you have, the more it helps. Say Yes when it offers to rebuild the list after you've added a mod or run [Pandora](https://www.nexusmods.com/skyrimspecialedition/mods/133232), [Nemesis](https://www.nexusmods.com/skyrimspecialedition/mods/60033), [FNIS](https://www.nexusmods.com/skyrimspecialedition/mods/3038) or [BodySlide](https://www.nexusmods.com/skyrimspecialedition/mods/201). On [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194), [Automatic CRDW](https://www.nexusmods.com/skyrimspecialedition/mods/189151) does it for you.
+At each start, Skyrim goes through all the folders of your loose files. This saves the list instead, so the more loose files you have, the more it helps. It doesn't replace [PrivateProfileRedirector](https://www.nexusmods.com/skyrimspecialedition/mods/18860), which does something similar for the ini files, so you can use both. Say Yes when it offers to rebuild the list after you've added a mod or run [Pandora](https://www.nexusmods.com/skyrimspecialedition/mods/133232), [Nemesis](https://www.nexusmods.com/skyrimspecialedition/mods/60033), [FNIS](https://www.nexusmods.com/skyrimspecialedition/mods/3038) or [BodySlide](https://www.nexusmods.com/skyrimspecialedition/mods/201). On [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194), [Automatic CRDW](https://www.nexusmods.com/skyrimspecialedition/mods/189151) does it for you.
 
 - **Gain:** from 3 min 38 s to 36 s to start, with 409,811 loose files
 
@@ -54,6 +54,22 @@ For load orders with thousands of plugins. Its author says that a normal one doe
 
 - **Gain:** up to 80 seconds less at startup, with 3,500 plugins
 - **Versions:** 1.5.97, 1.6.640, 1.6.1170 and 1.7.104
+
+<a id="faster-startup"></a>
+### [Faster Save and Startup Loading](https://www.nexusmods.com/skyrimspecialedition/mods/201627)
+*experimental*
+
+Speeds up many small steps of the startup and of the loading of saves. It's for big modlists. It works with [LoadAccel](https://www.nexusmods.com/skyrimspecialedition/mods/193880). If your game is on a hard disk, its page tells you which setting to turn off. It came out in December 2026.
+
+- **Gain:** 8 to 12 seconds less for its author, with the Nolvus and LoreRim modlists
+
+<a id="asset-prefetcher"></a>
+### [Asset Prefetcher](https://www.nexusmods.com/skyrimspecialedition/mods/202056)
+*experimental*
+
+Remembers which files the game reads when you load a save in a place, and reads them ahead of time when you load a save there again. It changes nothing for fast travel or doors. It's by the author of [Faster Save and Startup Loading](https://www.nexusmods.com/skyrimspecialedition/mods/201627), and you can use both. It came out in December 2026.
+
+- **Gain:** about 20 seconds less for its author, with a big modlist
 
 <a id="faster-loadscreens"></a>
 ### [Faster Loadscreens](https://www.nexusmods.com/skyrimspecialedition/mods/182852)
@@ -84,7 +100,7 @@ Repacks your archives so that the game can use all your CPU cores to open them. 
 ### [Faster File Copy](https://www.nexusmods.com/skyrimspecialedition/mods/175531)
 *recent*
 
-Keeps files unpacked, on disk and in RAM. It's for slow CPUs with plenty of RAM. If you have [Faster Archives](https://www.nexusmods.com/skyrimspecialedition/mods/197523), you don't need it.
+Keeps files unpacked, on disk and in RAM. It's for slow CPUs with plenty of RAM. It leaves your archives as they are, so it's the safer choice of the two. If you have [Faster Archives](https://www.nexusmods.com/skyrimspecialedition/mods/197523), you don't need it.
 
 - **Cost:** a quarter of your RAM by default, and some disk space
 

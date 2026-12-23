@@ -23,6 +23,13 @@ Hides what's behind the walls in places added by popular quest mods. Its author 
 
 - **Gain:** marginal
 
+<a id="hoa"></a>
+### [H.O.A. - Hyperspecific Occlusion Addon](https://www.nexusmods.com/skyrimspecialedition/mods/149004)
+*established*
+
+Hides what's behind the walls in cities and villages changed by other mods, like [Capital Whiterun Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/37982). Each file is for an exact combination of mods. If yours is different, objects disappear or the game crashes, so read the list on its page. Don't use it with [eFPS](https://www.nexusmods.com/skyrimspecialedition/mods/54907).
+
+
 <a id="lightened"></a>
 ### [Lightened Skyrim - Base Object Swapper edition](https://www.nexusmods.com/skyrimspecialedition/mods/111475)
 *established*
@@ -41,7 +48,7 @@ Meshes that need fewer draw calls, with a minimal loss of quality according to i
 ### [Opulent Thieves Guild - FPS Fix, and other repairs of heavy mods](https://www.nexusmods.com/skyrimspecialedition/mods/41309)
 *established*
 
-Some mods make the FPS drop in one place, and another mod fixes it. This one is for [Opulent Thieves Guild](https://www.nexusmods.com/skyrimspecialedition/mods/931), and [Grand Solitude Lite](https://www.nexusmods.com/skyrimspecialedition/mods/158028) takes more than 650 objects out of [Grand Solitude](https://www.nexusmods.com/skyrimspecialedition/mods/157506). If one of your mods changes a city, search Nexus for its name with "FPS" or "optimized".
+Some mods make the FPS drop in one place, and another mod fixes it. This one is for [Opulent Thieves Guild](https://www.nexusmods.com/skyrimspecialedition/mods/931), and [Grand Solitude Lite](https://www.nexusmods.com/skyrimspecialedition/mods/158028) takes more than 650 objects out of [Grand Solitude](https://www.nexusmods.com/skyrimspecialedition/mods/157506). There's also one for [Distinct Interiors](https://www.nexusmods.com/skyrimspecialedition/mods/41150), and one for [the large wooden bridge of Valhalla Bridges](https://www.nexusmods.com/skyrimspecialedition/mods/197544). If one of your mods changes a city, search Nexus for its name with "FPS" or "optimized".
 
 - **Gain:** up to 50 FPS in the Thieves Guild
 
@@ -88,7 +95,7 @@ Loads your textures in a smaller size to free VRAM, and your files stay as they 
 ### [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557)
 *established*
 
-Makes smaller copies of most of the textures in your load order, and leaves the originals alone. You have to run it again when your textures change. [Texture Downscaler](https://www.nexusmods.com/skyrimspecialedition/mods/187049) works while the game loads them, so it has nothing to run again.
+Makes smaller copies of most of the textures in your load order, and leaves the originals alone. You have to run it again when your textures change. [Texture Downscaler](https://www.nexusmods.com/skyrimspecialedition/mods/187049) works while the game loads them, so it has nothing to run again. If you also use [PGPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/120946), which makes parallax and PBR textures work, run it first, and leave its output enabled when you run [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557).
 
 - **Cost:** some texture detail
 

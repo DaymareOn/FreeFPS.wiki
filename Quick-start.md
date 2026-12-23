@@ -16,7 +16,7 @@ What's bothering you?
 
 ## My CPU is the limit
 
-Without any FPS limit, your GPU stays far from 100%, and lowering the resolution doesn't help. Except in VR, try [SPS](https://www.nexusmods.com/skyrimspecialedition/mods/194164) before [eFPS](https://www.nexusmods.com/skyrimspecialedition/mods/54907), because [eFPS](https://www.nexusmods.com/skyrimspecialedition/mods/54907) needs patches with some mods and its authors recommend a new game. [Grass Optimizations](https://www.nexusmods.com/skyrimspecialedition/mods/188628) is for [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), and [Goat's FPS Helper](https://www.nexusmods.com/skyrimspecialedition/mods/199063) for [RaceMenu](https://www.nexusmods.com/skyrimspecialedition/mods/19080).
+Without any FPS limit, your GPU stays far from 100%, and lowering the resolution doesn't help. Except in VR, try [SPS](https://www.nexusmods.com/skyrimspecialedition/mods/194164) before [eFPS](https://www.nexusmods.com/skyrimspecialedition/mods/54907), because [eFPS](https://www.nexusmods.com/skyrimspecialedition/mods/54907) needs patches with some mods and its authors recommend a new game. [Grass Optimizations](https://www.nexusmods.com/skyrimspecialedition/mods/188628) is for [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), and [Goat's FPS Helper](https://www.nexusmods.com/skyrimspecialedition/mods/199063) for [RaceMenu](https://www.nexusmods.com/skyrimspecialedition/mods/19080). [Crowd Engine](https://www.nexusmods.com/skyrimspecialedition/mods/202730) is for battles with a lot of NPCs.
 
 - [Lightened Skyrim - Base Object Swapper edition](https://github.com/DaymareOn/FreeFPS/wiki/World,-textures-and-grass#lightened)
 - [Skyrim Project Optimization SE](https://github.com/DaymareOn/FreeFPS/wiki/World,-textures-and-grass#spo)
@@ -25,16 +25,18 @@ Without any FPS limit, your GPU stays far from 100%, and lowering the resolution
 - [Faster Objects](https://github.com/DaymareOn/FreeFPS/wiki/Engine#faster-objects)
 - [Multithreaded Physics NG](https://github.com/DaymareOn/FreeFPS/wiki/Engine#multithreaded-physics)
 - [Goat's FPS Helper](https://github.com/DaymareOn/FreeFPS/wiki/Engine#goats-helper)
+- [Crowd Engine - Mass Battles and Crowds](https://github.com/DaymareOn/FreeFPS/wiki/Engine#crowd-engine)
 - [Grass Optimizations - Community Shaders](https://github.com/DaymareOn/FreeFPS/wiki/Rendering#cs-grass)
 - [Faster Shadows](https://github.com/DaymareOn/FreeFPS/wiki/Rendering#faster-shadows)
 - [Mods built on SKSE frameworks](https://github.com/DaymareOn/FreeFPS/wiki/Scripts#frameworks)
 
 ## My GPU is the limit
 
-Your GPU is close to 100%, and lowering the resolution helps. Take one of the first three. The first is for [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), the second for 1.5.97 and 1.6.640 without [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) or [ENB](http://enbdev.com/news.html), the third for [ENB](http://enbdev.com/news.html). Take only one of the last two.
+Your GPU is close to 100%, and lowering the resolution helps. Take one of the first four. The first is for [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492). The second replaces [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), and adds FSR 4 and upscaling for VR. The third is for RTX 40 and 50 cards, with [ENB](http://enbdev.com/news.html) or with neither. The fourth is for [ENB](http://enbdev.com/news.html) with any other card. Take only one of the last two, and [Dynamic Settings](https://www.nexusmods.com/skyrimspecialedition/mods/185412) is the easier one.
 
 - [Upscaling - Community Shaders](https://github.com/DaymareOn/FreeFPS/wiki/Rendering#cs-upscaling)
-- [Skyrim Upscaler - DLSS FSR2 XeSS](https://github.com/DaymareOn/FreeFPS/wiki/Rendering#puredark)
+- [Open Shaders](https://github.com/DaymareOn/FreeFPS/wiki/Rendering#open-shaders)
+- [Theo's Render Pipeline](https://github.com/DaymareOn/FreeFPS/wiki/Rendering#trp)
 - [ENB Frame Generation](https://github.com/DaymareOn/FreeFPS/wiki/Rendering#enb-framegen)
 - [Bethini Pie](https://github.com/DaymareOn/FreeFPS/wiki/Rendering#bethini)
 - [Faster Lighting](https://github.com/DaymareOn/FreeFPS/wiki/Rendering#faster-lighting)
@@ -63,17 +65,6 @@ Check your VRAM first, because the game stutters when it's full.
 - [Inventory Lag Fix](https://github.com/DaymareOn/FreeFPS/wiki/Engine#inventory-lag)
 - [Ultimate Optimized Scripts Compilation](https://github.com/DaymareOn/FreeFPS/wiki/Scripts#uosc)
 
-## Starting, loading or saving takes too long
-
-- [Cached Recursive Directory Walk](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#crdw)
-- [PrivateProfileRedirector SE](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#ini-redirector)
-- [S.L.A.C.K. - Save and Load Accelerator for SKSE Cosaves](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#slack)
-- [Faster Decompression](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#faster-decompression)
-- [Faster Cell Lookup](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#faster-cell-lookup)
-- [Faster Loadscreens](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#faster-loadscreens)
-- [Faster Textures](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#faster-textures)
-- [NextGen Disk Cache](https://github.com/DaymareOn/FreeFPS/wiki/System#nextgen-disk-cache)
-
 ## My scripts are late
 
 You cast a spell or open a menu, and it only reacts a few seconds later.
@@ -93,6 +84,22 @@ After a crash, read the crash log to find which fix you need. A freeze often lea
 - [Dump Diver](https://github.com/DaymareOn/FreeFPS/wiki/Stability#dump-diver)
 - [SSE Engine Fixes](https://github.com/DaymareOn/FreeFPS/wiki/Engine#engine-fixes)
 - [Crash Fix Compendium](https://github.com/DaymareOn/FreeFPS/wiki/Stability#crash-compendium)
+- [Chicken Soup](https://github.com/DaymareOn/FreeFPS/wiki/Stability#chicken-soup)
 - [GOG and 1.7 Memory Leak Fix](https://github.com/DaymareOn/FreeFPS/wiki/Stability#memory-leak)
 - [Skyrim Cell load Freeze fix NG](https://github.com/DaymareOn/FreeFPS/wiki/Stability#cell-freeze)
+- [Three more fixes for freezes that never end](https://github.com/DaymareOn/FreeFPS/wiki/Stability#freeze-fixes)
+
+## Starting, loading or saving takes too long
+
+- [Antivirus exclusions](https://github.com/DaymareOn/FreeFPS/wiki/System#antivirus)
+- [Cached Recursive Directory Walk](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#crdw)
+- [PrivateProfileRedirector SE](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#ini-redirector)
+- [S.L.A.C.K. - Save and Load Accelerator for SKSE Cosaves](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#slack)
+- [Faster Decompression](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#faster-decompression)
+- [Faster Cell Lookup](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#faster-cell-lookup)
+- [Faster Loadscreens](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#faster-loadscreens)
+- [Faster Textures](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#faster-textures)
+- [NextGen Disk Cache](https://github.com/DaymareOn/FreeFPS/wiki/System#nextgen-disk-cache)
+- [Faster Save and Startup Loading](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#faster-startup)
+- [Asset Prefetcher](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#asset-prefetcher)
 

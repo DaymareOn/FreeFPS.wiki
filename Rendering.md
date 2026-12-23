@@ -1,10 +1,14 @@
 [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) or [ENB](http://enbdev.com/news.html), upscaling, frame generation and shadows.
 
-[Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) and [ENB](http://enbdev.com/news.html) don't work together, and several mods below work with only one of them, so this is the first choice to make. It depends on your GPU and on the look you want.
+[Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) and [ENB](http://enbdev.com/news.html) don't work together, and several mods below work with only one of them, so this is the first choice to make. It depends on your GPU and on the look you want. [Open Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/180419) and [Bottled Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/192816) are versions of [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) made by other authors. Each one replaces it, so install only one of the three.
 
 Upscaling means drawing the game in a lower resolution and then enlarging it. Your GPU works less, and you lose some image quality. The lower the resolution, the more FPS you gain and the more quality you lose, and DLSS and FSR have several modes to choose from.
 
-Frame generation adds calculated frames between the real ones. Movement looks smoother, but the game reacts a little later, because the next real frame has to wait. The more FPS you already have, the less you'll feel it, so it's at its best on a 120 Hz screen or faster. For the DLSS kind you need an RTX 40 card or newer, and FSR works on the others.
+Frame generation adds calculated frames between the real ones. Movement looks smoother, but the game reacts a little later, because the next real frame has to wait. The more FPS you already have, the less you'll feel it, so it's at its best on a 120 Hz screen or faster. FSR frame generation works on NVIDIA, AMD and Intel cards. For the DLSS kind you need an RTX 40 card or newer, and an RTX 50 can add several frames instead of one. Some mods add DLSS frame generation to older RTX cards, but that's experimental.
+
+Use only one upscaler and one frame generation at a time. With [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), take its Upscaling add-on. If you want FSR 4, or play in VR without [ENB](http://enbdev.com/news.html), look at [Open Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/180419), which replaces [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492). With an RTX 40 or 50 card and [ENB](http://enbdev.com/news.html), or with neither [ENB](http://enbdev.com/news.html) nor [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), take [Theo's Render Pipeline](https://www.nexusmods.com/skyrimspecialedition/mods/192113). With [ENB](http://enbdev.com/news.html) and another card, take [ENB Frame Generation](https://www.nexusmods.com/skyrimspecialedition/mods/144507). With another card and neither of the two, the simplest is to install [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) with its Upscaling add-on.
+
+DLSS 5, also called neural rendering, redraws the lighting and the details of the picture with AI. It changes the look of the game and it costs FPS. [One setup guide](https://www.nexusmods.com/skyrimspecialedition/mods/192945) warns that you lose at least 50 to 60% of them. [Open Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/180419) and [Theo's Render Pipeline](https://www.nexusmods.com/skyrimspecialedition/mods/192113) have it, so leave it off there if you want FPS.
 
 If the game feels slow to react, try the low latency mode of your driver (Ultra for NVIDIA, Anti-Lag for AMD). It can cost a few FPS, so it's only worth it if you feel the difference.
 
@@ -15,11 +19,25 @@ If the game feels slow to react, try the low latency mode of your driver (Ultra 
 The open-source alternative to [ENB](http://enbdev.com/news.html). It works on 1.5.97, 1.6.1170 and the latest version, but not on 1.6.640. Older add-ons like [Sky Sync](https://www.nexusmods.com/skyrimspecialedition/mods/153543) are now built in, so only add the features listed on its page.
 
 
+<a id="open-shaders"></a>
+### [Open Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/180419)
+*recent*
+
+A version of [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) made by another author, which replaces it. All the add-ons are in one download, [Grass Optimizations](https://www.nexusmods.com/skyrimspecialedition/mods/188628) and upscaling included. It also has FSR 4 for AMD cards since the RX 6000, DLSS frame generation, upscaling for VR, and grass collisions that cost less FPS than those of [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), according to its author. It adds many visual effects too, and each one you turn on can cost FPS. It's updated very often, so keep the version that works for you.
+
+
+<a id="bottled-shaders"></a>
+### [Bottled Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/192816)
+*recent*
+
+Another version of [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) that replaces it. Choose it for its extra visual effects. Its [Effects 11](https://www.nexusmods.com/skyrimspecialedition/mods/192760) feature runs [ENB](http://enbdev.com/news.html) presets without [ENB](http://enbdev.com/news.html), and it adds seasons, snow you can leave footprints in, and a fix for distant objects that flicker. [Grass Optimizations](https://www.nexusmods.com/skyrimspecialedition/mods/188628) is included. For help, go to its own Discord and not to the one of [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492).
+
+
 <a id="cs-upscaling"></a>
 ### [Upscaling - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/156952)
 *established*
 
-DLSS 4, FSR 3.1, anti-aliasing and frame generation for [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492). For frame generation, you need a screen of 120 Hz or more, windowed or borderless mode, and [SSE Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705).
+DLSS 4, FSR 3.1, anti-aliasing and FSR frame generation for [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492). For frame generation, you need a screen of 120 Hz or more, windowed or borderless mode, and [SSE Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705). [Open Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/180419) and [Bottled Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/192816) already include upscaling, so don't add this to them.
 
 - **Gain:** up to twice the frame rate with frame generation
 - **Cost:** some image quality, depending on the mode
@@ -28,7 +46,7 @@ DLSS 4, FSR 3.1, anti-aliasing and frame generation for [Community Shaders](http
 ### [Grass Optimizations - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/188628)
 *recent*
 
-Makes grass cost less FPS, above all when it's dense or visible from far away. You need [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492).
+Makes grass cost less FPS, above all when it's dense or visible from far away. You need [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492). [Open Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/180419) and [Bottled Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/192816) already include it.
 
 
 <a id="enb"></a>
@@ -37,6 +55,15 @@ Makes grass cost less FPS, above all when it's dense or visible from far away. Y
 
 The other choice, if you don't use [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492). Its author says that future updates will be rare.
 
+
+<a id="trp"></a>
+### [Theo's Render Pipeline](https://www.nexusmods.com/skyrimspecialedition/mods/192113)
+*recent*
+
+DLSS upscaling and DLSS frame generation, made for NVIDIA RTX cards. It works with [ENB](http://enbdev.com/news.html), with [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), or with neither. The download contains the files it needs from NVIDIA. Frame generation adds one frame on an RTX 40 card, and several on an RTX 50. There is also [a Universal version of Theo's Render Pipeline](https://www.nexusmods.com/skyrimspecialedition/mods/191382), which is experimental, for the other RTX cards. FSR and XeSS are there for AMD and Intel cards, but they're experimental too. Turn off every other upscaler first, except the one of [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492). If you use [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), leave its upscaling on, and turn off its frame generation and its Reflex. You need windowed or borderless mode, and hardware-accelerated GPU scheduling enabled in Windows.
+
+- **Cost:** some image quality with upscaling, and a bit of latency with frame generation
+- **Versions:** tested on 1.6.1170, experimental on 1.5.97, 1.6.640 and 1.7.104, not for VR
 
 <a id="enb-framegen"></a>
 ### [ENB Frame Generation](https://www.nexusmods.com/skyrimspecialedition/mods/144507)
@@ -59,10 +86,24 @@ Replaces the game's anti-aliasing with DLAA or FSR. For [ENB](http://enbdev.com/
 ### [Skyrim Upscaler - DLSS FSR2 XeSS](https://www.nexusmods.com/skyrimspecialedition/mods/80343)
 *established*
 
-Upscaling if you don't use [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492). You also need the [Upscaler Base Plugin](https://www.nexusmods.com/site/mods/502) and the DLL of the upscaler you want, as its page explains. With [ENB](http://enbdev.com/news.html), only DLAA works. There's also [Skyrim Upscaler VR](https://www.nexusmods.com/skyrimspecialedition/mods/82179), and [a paid version](https://www.patreon.com/posts/skyrim-upscaler-136676671) that adds frame generation.
+The free version hasn't been updated since 2024, so take it only if you're on one of these two game versions and the newer mods above don't work for you. You also need the [Upscaler Base Plugin](https://www.nexusmods.com/site/mods/502) and the DLL of the upscaler you want, as its page explains. With [ENB](http://enbdev.com/news.html), only DLAA works. [Skyrim Upscaler VR](https://www.nexusmods.com/skyrimspecialedition/mods/82179) hasn't been updated since 2024 either, but it works with [ENB](http://enbdev.com/news.html). To gain more FPS, it can also apply DLSS to the center of the view only. There's also [a paid version](https://www.patreon.com/posts/skyrim-upscaler-136676671) on Patreon, which is still updated. It adds frame generation and neural rendering. Before you pay, read its posts to see if it works with your version of the game, and with [ENB](http://enbdev.com/news.html) or [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) if you use one of them.
 
 - **Cost:** some image quality, depending on the mode
 - **Versions:** 1.5.97 and 1.6.640
+
+<a id="optiscaler"></a>
+### [OptiScaler](https://github.com/optiscaler/OptiScaler/wiki/Skyrim-SE)
+*established*
+
+Replaces the DLSS of another mod with FSR 4, for AMD cards. It needs [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) or [PureDark's upscaler](https://www.nexusmods.com/skyrimspecialedition/mods/80343), and you have to copy files into the game folder by hand. [Open Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/180419) has FSR 4 built in, so it's simpler if you can use it.
+
+
+<a id="rhi"></a>
+### [RHI](https://github.com/RankFTW/RHI)
+*recent*
+
+A Windows program that installs ReShade, HDR mods, [OptiScaler](https://github.com/optiscaler/OptiScaler/wiki/Skyrim-SE), frame generation and neural rendering in your PC games, and removes them. It can also change the version of DLSS and the settings of the NVIDIA driver. It finds Skyrim, but its guide has no instructions for it. It writes in the game folder, so your mod manager doesn't see its files, and it asks before it replaces the file of [ENB](http://enbdev.com/news.html). For upscaling and frame generation, take a mod made for Skyrim first, like [Theo's Render Pipeline](https://www.nexusmods.com/skyrimspecialedition/mods/192113) or the upscaling of [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492).
+
 
 <a id="lossless"></a>
 ### [Lossless Scaling](https://store.steampowered.com/app/993090/Lossless_Scaling/)
@@ -101,7 +142,7 @@ Reuses the shadows of the previous frames when they haven't changed, instead of 
 ### [SSE FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/38438)
 *established*
 
-Changes your ini settings while you play, to stay close to the FPS you ask for. You get lighter settings where the FPS drops, and your normal ones elsewhere. You need to know the ini settings to configure it. There's an example file from 2021 in the downloads. Some people had trouble with it next to [Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705). For VR there's [VR FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/31392).
+Changes your ini settings while you play, to stay close to the FPS you ask for. You get lighter settings where the FPS drops, and your normal ones elsewhere. You need to know the ini settings to configure it. There's an example file from 2021 in the downloads. [Dynamic Settings](https://www.nexusmods.com/skyrimspecialedition/mods/185412) is newer and easier to configure. Some people had trouble with [SSE FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/38438) next to [Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705). For VR there's [VR FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/31392).
 
 - **Cost:** lower settings where the FPS drops
 

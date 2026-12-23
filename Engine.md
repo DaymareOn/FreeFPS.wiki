@@ -81,6 +81,14 @@ If you use [RaceMenu](https://www.nexusmods.com/skyrimspecialedition/mods/19080)
 - **Gain:** from about 92 to 120 FPS in the Whiterun market, with many more overlay slots than usual
 - **Versions:** tested on 1.6.1170, not for VR
 
+<a id="crowd-engine"></a>
+### [Crowd Engine - Mass Battles and Crowds](https://www.nexusmods.com/skyrimspecialedition/mods/202730)
+*experimental*
+
+For battles with dozens or hundreds of NPCs. It gives your CPU less to do for the NPCs that are far away or out of view, doesn't draw the empty overlay slots of [RaceMenu](https://www.nexusmods.com/skyrimspecialedition/mods/19080), and fixes crashes that come with big crowds. Most of this starts above 100 active NPCs or 25 fighters, and it also changes how NPCs choose their enemies. If you don't have such battles, you don't need it. [Goat's FPS Helper](https://www.nexusmods.com/skyrimspecialedition/mods/199063) works all the time, so keep it if you use [RaceMenu](https://www.nexusmods.com/skyrimspecialedition/mods/19080). It came out in December 2026.
+
+- **Versions:** 1.5.97, 1.6.640, 1.6.659 (GOG), 1.6.1170, 1.6.1179 (GOG) and 1.7.104, with a separate beta for VR
+
 <a id="multithreaded-physics"></a>
 ### [Multithreaded Physics NG](https://www.nexusmods.com/skyrimspecialedition/mods/200921)
 *recent*
@@ -94,7 +102,7 @@ Makes Skyrim's own physics use several CPU threads. It helps when a lot of thing
 ### [Inventory Lag Fix](https://www.nexusmods.com/skyrimspecialedition/mods/199697)
 *recent*
 
-For inventories with thousands of items. If yours opens instantly, you don't need it.
+For inventories with thousands of items. If yours opens instantly, you don't need it. [Menus Lag Fix](https://www.nexusmods.com/skyrimspecialedition/mods/202276) is a newer mod for the same problem, which also speeds up the sorting of long lists. It came out in December 2026. Use only one of the two.
 
 - **Gain:** removes a freeze of several seconds with a huge inventory
 - **Versions:** not VR
