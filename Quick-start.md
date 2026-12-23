@@ -107,6 +107,7 @@ Your crash log helps you find which fix you need. For a freeze, use [Dump Diver]
 
 [Automatic CRDW](https://www.nexusmods.com/skyrimspecialedition/mods/189151), [Faster USVFS](https://www.nexusmods.com/site/mods/2530) and [Parallel USVFS](https://www.nexusmods.com/site/mods/2690) are for [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194). Take only one of the last two.
 
+- [Load Time Profiler](https://github.com/DaymareOn/FreeFPS/wiki/Measure#load-profiler)
 - [Antivirus exclusions](https://github.com/DaymareOn/FreeFPS/wiki/System#antivirus)
 - [Cached Recursive Directory Walk](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#crdw)
 - [Automatic CRDW (Faster Load Times)](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#automatic-crdw)

@@ -41,6 +41,13 @@ A plugin for Mod Organizer 2.5. Lists your heaviest models, textures, mods and p
 Lists how much VRAM the textures of each mod need, archives included. Its page calls a total above 8 GB too much, but the game only loads some of your textures at a time. Use it to compare your mods.
 
 
+<a id="load-profiler"></a>
+### [Load Time Profiler](https://www.nexusmods.com/skyrimspecialedition/mods/173928)
+*recent*
+
+Shows how long each plugin and each [SKSE](https://skse.silverlock.org/) mod takes when the game starts, and also where the time goes when you load a save. When the main menu opens, you find the report of the start in the LoadTimeProfiler folder, next to the [SKSE](https://skse.silverlock.org/) plugins. If you have [SKSE Menu Framework](https://www.nexusmods.com/skyrimspecialedition/mods/120352), you can also watch it in the game. You can install or remove it at any time.
+
+
 <a id="open-papyrus-profiler"></a>
 ### [Open Papyrus Profiler](https://www.nexusmods.com/skyrimspecialedition/mods/203327)
 *experimental*

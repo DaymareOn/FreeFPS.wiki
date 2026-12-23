@@ -43,6 +43,13 @@ Lets you go above 60 FPS without breaking the physics. It also makes borderless 
 Many bug fixes, and a few speedups in the experimental part of its settings. The settings file in the download turns three of these options on. The author says that they're untested and can have side effects, so turn them off if a new problem appears.
 
 
+<a id="oar"></a>
+### [Open Animation Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/92109)
+*established*
+
+Many animation mods need it. It doesn't add FPS. It loads its animations while the game starts, so they're ready when you play, but the start takes longer. On Reddit, [one player](https://www.reddit.com/r/skyrimmods/comments/1l5uc1l/) reached the main menu in 48 seconds, instead of 44 with [Dynamic Animation Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/33746). [Another one](https://www.reddit.com/r/skyrimmods/comments/1u0ymfg/), with a lot of animation packs, measured 8 minutes for [Open Animation Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/92109) alone. If [Load Time Profiler](https://www.nexusmods.com/skyrimspecialedition/mods/173928) shows that it takes long for you too, remove the animation packs you don't need. Install [Animation Queue Fix](https://www.nexusmods.com/skyrimspecialedition/mods/82395) with it. [Open Animation Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/92109) replaces [Dynamic Animation Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/33746) and also works with the mods made for that one, so don't install both. It doesn't replace [Pandora](https://www.nexusmods.com/skyrimspecialedition/mods/133232), [Nemesis](https://www.nexusmods.com/skyrimspecialedition/mods/60033) or [FNIS](https://www.nexusmods.com/skyrimspecialedition/mods/3038), which do another job.
+
+
 <a id="animation-queue"></a>
 ### [Animation Queue Fix](https://www.nexusmods.com/skyrimspecialedition/mods/82395)
 *established*

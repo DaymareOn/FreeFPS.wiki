@@ -40,6 +40,13 @@ A plugin for [Mod Organizer 2](https://www.nexusmods.com/skyrimspecialedition/mo
 
 - **Versions:** mostly tested on AE. On 1.5.97, take the SE file of [Cached Recursive Directory Walk](https://www.nexusmods.com/skyrimspecialedition/mods/186434)
 
+<a id="pandora"></a>
+### [Pandora Behaviour Engine Plus](https://www.nexusmods.com/skyrimspecialedition/mods/133232)
+*established*
+
+With some animation mods, you have to run a program like this one each time you change them, before you start the game. [Pandora](https://www.nexusmods.com/skyrimspecialedition/mods/133232) does the same work as [Nemesis](https://www.nexusmods.com/skyrimspecialedition/mods/60033) and [FNIS](https://www.nexusmods.com/skyrimspecialedition/mods/3038), and it's made to finish sooner. Its wiki says that it supports all the [Nemesis](https://www.nexusmods.com/skyrimspecialedition/mods/60033) mods and most of the [FNIS](https://www.nexusmods.com/skyrimspecialedition/mods/3038) ones, except the features that a newer mod replaces, such as [FNIS](https://www.nexusmods.com/skyrimspecialedition/mods/3038) Sexy Move and PCEA. When you change to it, turn off the files that [Nemesis](https://www.nexusmods.com/skyrimspecialedition/mods/60033) or [FNIS](https://www.nexusmods.com/skyrimspecialedition/mods/3038) made, run [Pandora](https://www.nexusmods.com/skyrimspecialedition/mods/133232), and keep the files that it makes turned on. You wait less before you can play, but the game itself doesn't start faster.
+
+
 <a id="faster-usvfs"></a>
 ### [Faster USVFS](https://www.nexusmods.com/site/mods/2530)
 *experimental*
