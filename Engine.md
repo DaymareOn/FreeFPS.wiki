@@ -147,6 +147,16 @@ Survival Mode rebuilt in C++, so it no longer uses the script engine. You still 
 Physics for capes, clothes and hair. It replaces the original [HDT-SMP](https://www.nexusmods.com/skyrimspecialedition/mods/30872) and is much faster. Physics still cost FPS, and the lighter presets that come with it cost less. I'm one of its authors :)
 
 
+<a id="gpu-smp"></a>
+### [GPU SMP Physics NG](https://www.nexusmods.com/skyrimspecialedition/mods/199175)
+*recent*
+
+An add-on for [FSMP](https://www.nexusmods.com/skyrimspecialedition/mods/57339) that calculates the physics of hair and clothes on your GPU instead of your CPU. It helps most when there are many characters around you, and it's for a GPU that isn't already at 100%. Your mods work as they are, and [FSMP](https://www.nexusmods.com/skyrimspecialedition/mods/57339) keeps the physics that it can't do. Hair may fall a little differently. Install the beta of [FSMP](https://www.nexusmods.com/skyrimspecialedition/mods/57339) first.
+
+- **Gain:** the physics of 30 characters take 4.9 ms per frame instead of 15.3, measured by its author, who has an RTX 5090
+- **Cost:** a part of your GPU
+- **Versions:** SE, AE and VR, with [FSMP](https://www.nexusmods.com/skyrimspecialedition/mods/57339) 4.2.0 beta 1 or later
+
 <a id="cbpc"></a>
 ### [CBPC - Physics with Collisions](https://www.nexusmods.com/skyrimspecialedition/mods/21224)
 *established*

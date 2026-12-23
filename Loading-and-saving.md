@@ -28,9 +28,27 @@ Skyrim reads its ini files again and again when it starts. This keeps them in me
 ### [Cached Recursive Directory Walk](https://www.nexusmods.com/skyrimspecialedition/mods/186434)
 *recent*
 
-At each start, Skyrim goes through all the folders of your loose files. This saves the list instead, so the more loose files you have, the more it helps. It doesn't replace [PrivateProfileRedirector](https://www.nexusmods.com/skyrimspecialedition/mods/18860), which does something similar for the ini files, so you can use both. Say Yes when it offers to rebuild the list after you've added a mod or run [Pandora](https://www.nexusmods.com/skyrimspecialedition/mods/133232), [Nemesis](https://www.nexusmods.com/skyrimspecialedition/mods/60033), [FNIS](https://www.nexusmods.com/skyrimspecialedition/mods/3038) or [BodySlide](https://www.nexusmods.com/skyrimspecialedition/mods/201). On [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194), [Automatic CRDW](https://www.nexusmods.com/skyrimspecialedition/mods/189151) does it for you.
+At each start, Skyrim goes through all the folders of your loose files. This saves the list instead, so the more loose files you have, the more it helps. It doesn't replace [PrivateProfileRedirector](https://www.nexusmods.com/skyrimspecialedition/mods/18860), which does something similar for the ini files, so you can use both. Say Yes when it offers to rebuild the list after you've added a mod or run [Pandora](https://www.nexusmods.com/skyrimspecialedition/mods/133232), [Nemesis](https://www.nexusmods.com/skyrimspecialedition/mods/60033), [FNIS](https://www.nexusmods.com/skyrimspecialedition/mods/3038) or [BodySlide](https://www.nexusmods.com/skyrimspecialedition/mods/201). On [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194), [Automatic CRDW](https://www.nexusmods.com/skyrimspecialedition/mods/189151) does it for you. With [Faster USVFS](https://www.nexusmods.com/site/mods/2530) or [Parallel USVFS](https://www.nexusmods.com/site/mods/2690), you can use its ACCELERATE mode instead. It keeps no list, so there's nothing to rebuild. In CRDW.ini, set Mode to ACCELERATE and ShowPopUp to false.
 
 - **Gain:** from 3 min 38 s to 36 s to start, with 409,811 loose files
+
+<a id="faster-usvfs"></a>
+### [Faster USVFS](https://www.nexusmods.com/site/mods/2530)
+*experimental*
+
+USVFS is the part of [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194) that makes the game see your mods as if they were in its folder. This version goes through the folders of your mods much faster, so the more loose files you have, the more it helps. It's an unofficial alpha, and it isn't installed like a mod. Close [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194), make a copy of its usvfs files, then extract the archive into the folder of [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194). Its author recommends the ACCELERATE mode of [Cached Recursive Directory Walk](https://www.nexusmods.com/skyrimspecialedition/mods/186434) with it. [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194) crashes when it starts if you also have [MO2-DownloadManager-Fix](https://github.com/nwn900/MO2-DownloadManager-Fix) v1.
+
+- **Gain:** the game starts in about half the time for its author, with 529 plugins
+- **Versions:** only with [Mod Organizer 2](https://www.nexusmods.com/skyrimspecialedition/mods/6194)
+
+<a id="parallel-usvfs"></a>
+### [Parallel USVFS](https://www.nexusmods.com/site/mods/2690)
+*experimental*
+
+[Faster USVFS](https://www.nexusmods.com/site/mods/2530) with more speedups, for very big modlists. With Nolvus, its author saves 24 to 35 seconds more than with [Faster USVFS](https://www.nexusmods.com/site/mods/2530). It replaces the same files, so take only one of the two. Close [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194), make a copy of its usvfs files, then put the four files of the archive in their place. It came out in December 2026.
+
+- **Gain:** from 82 to 55 seconds to start for its author, with the LoreRim modlist
+- **Versions:** only with [Mod Organizer 2](https://www.nexusmods.com/skyrimspecialedition/mods/6194), and some of its speedups need version 2.5.2
 
 <a id="faster-decompression"></a>
 ### [Faster Decompression](https://www.nexusmods.com/skyrimspecialedition/mods/174643)

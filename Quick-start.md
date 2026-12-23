@@ -27,7 +27,7 @@ What's bothering you?
 
 ## My CPU is the limit
 
-Without any FPS limit, your GPU stays far from 100%, and lowering the resolution doesn't help. Except in VR, try [SPS](https://www.nexusmods.com/skyrimspecialedition/mods/194164) before [eFPS](https://www.nexusmods.com/skyrimspecialedition/mods/54907), because [eFPS](https://www.nexusmods.com/skyrimspecialedition/mods/54907) needs patches with some mods and its authors recommend a new game. [Grass Optimizations](https://www.nexusmods.com/skyrimspecialedition/mods/188628) is for [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), and [Goat's FPS Helper](https://www.nexusmods.com/skyrimspecialedition/mods/199063) for [RaceMenu](https://www.nexusmods.com/skyrimspecialedition/mods/19080). [Crowd Engine](https://www.nexusmods.com/skyrimspecialedition/mods/202730) is for battles with a lot of NPCs.
+Without any FPS limit, your GPU stays far from 100%, and lowering the resolution doesn't help. Except in VR, try [SPS](https://www.nexusmods.com/skyrimspecialedition/mods/194164) before [eFPS](https://www.nexusmods.com/skyrimspecialedition/mods/54907), because [eFPS](https://www.nexusmods.com/skyrimspecialedition/mods/54907) needs patches with some mods and its authors recommend a new game. [Grass Optimizations](https://www.nexusmods.com/skyrimspecialedition/mods/188628) is for [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), and [Goat's FPS Helper](https://www.nexusmods.com/skyrimspecialedition/mods/199063) for [RaceMenu](https://www.nexusmods.com/skyrimspecialedition/mods/19080). [GPU SMP Physics NG](https://www.nexusmods.com/skyrimspecialedition/mods/199175) is for [FSMP](https://www.nexusmods.com/skyrimspecialedition/mods/57339), if your GPU isn't at 100%. [Crowd Engine](https://www.nexusmods.com/skyrimspecialedition/mods/202730) is for battles with a lot of NPCs.
 
 - [Lightened Skyrim - Base Object Swapper edition](https://github.com/DaymareOn/FreeFPS/wiki/World,-textures-and-grass#lightened)
 - [Skyrim Project Optimization SE](https://github.com/DaymareOn/FreeFPS/wiki/World,-textures-and-grass#spo)
@@ -35,6 +35,7 @@ Without any FPS limit, your GPU stays far from 100%, and lowering the resolution
 - [eFPS - Exterior FPS boost](https://github.com/DaymareOn/FreeFPS/wiki/World,-textures-and-grass#efps)
 - [Faster Objects](https://github.com/DaymareOn/FreeFPS/wiki/Engine#faster-objects)
 - [Multithreaded Physics NG](https://github.com/DaymareOn/FreeFPS/wiki/Engine#multithreaded-physics)
+- [GPU SMP Physics NG](https://github.com/DaymareOn/FreeFPS/wiki/Engine#gpu-smp)
 - [Goat's FPS Helper](https://github.com/DaymareOn/FreeFPS/wiki/Engine#goats-helper)
 - [Crowd Engine - Mass Battles and Crowds](https://github.com/DaymareOn/FreeFPS/wiki/Engine#crowd-engine)
 - [Grass Optimizations - Community Shaders](https://github.com/DaymareOn/FreeFPS/wiki/Rendering#cs-grass)
@@ -103,8 +104,12 @@ Your crash log helps you find which fix you need. For a freeze, use [Dump Diver]
 
 ## Starting, loading or saving takes too long
 
+[Faster USVFS](https://www.nexusmods.com/site/mods/2530) and [Parallel USVFS](https://www.nexusmods.com/site/mods/2690) are for [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194). Take only one of the two.
+
 - [Antivirus exclusions](https://github.com/DaymareOn/FreeFPS/wiki/System#antivirus)
 - [Cached Recursive Directory Walk](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#crdw)
+- [Faster USVFS](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#faster-usvfs)
+- [Parallel USVFS](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#parallel-usvfs)
 - [PrivateProfileRedirector SE](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#ini-redirector)
 - [S.L.A.C.K. - Save and Load Accelerator for SKSE Cosaves](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#slack)
 - [Faster Decompression](https://github.com/DaymareOn/FreeFPS/wiki/Loading-and-saving#faster-decompression)

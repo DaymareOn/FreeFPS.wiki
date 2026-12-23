@@ -1,6 +1,6 @@
 ![A rider with a horned helmet gallops down a steep snowy slope, watched by two goats, with a dragon above the valley](https://github.com/DaymareOn/FreeFPS/raw/main/templates/cover.jpg)
 
-**Version 2.0**, by DaydreamingDay. The PDF and the settings files are in the [download](https://github.com/DaymareOn/FreeFPS/releases/latest), also on [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/51229).
+**Version 2.1**, by DaydreamingDay. The PDF and the settings files are in the [download](https://github.com/DaymareOn/FreeFPS/releases/latest), also on [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/51229).
 
 Skyrim can run a lot faster with the right mods and settings. This guide lists them for SE, AE and VR. You don't need them all. Find your problem in the quick start, and choose the mods that match it and your computer.
 
