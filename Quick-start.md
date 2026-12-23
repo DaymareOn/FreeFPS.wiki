@@ -32,7 +32,7 @@ Without any FPS limit, your GPU stays far from 100%, and lowering the resolution
 
 ## My GPU is the limit
 
-Your GPU is close to 100%, and lowering the resolution helps. Take one of the first four. The first is for [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492). The second replaces [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), and adds FSR 4 and upscaling for VR. The third is for RTX 40 and 50 cards, with [ENB](http://enbdev.com/news.html) or with neither. The fourth is for [ENB](http://enbdev.com/news.html) with any other card. Take only one of the last two, and [Dynamic Settings](https://www.nexusmods.com/skyrimspecialedition/mods/185412) is the easier one.
+Your GPU is close to 100%, and lowering the resolution helps. Take one of the first four. The first is for [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492). The second replaces [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), and adds FSR 4 and upscaling for VR. The third is for RTX 40 and 50 cards, with [ENB](http://enbdev.com/news.html) or with neither. The fourth is for [ENB](http://enbdev.com/news.html) with any other card. Take only one of the last two. For multi frame generation on an RTX 40, read Rendering.
 
 - [Upscaling - Community Shaders](https://github.com/DaymareOn/FreeFPS/wiki/Rendering#cs-upscaling)
 - [Open Shaders](https://github.com/DaymareOn/FreeFPS/wiki/Rendering#open-shaders)
@@ -78,7 +78,7 @@ You cast a spell or open a menu, and it only reacts a few seconds later.
 
 ## The game crashes or freezes
 
-After a crash, read the crash log to find which fix you need. A freeze often leaves no log, and [Dump Diver](https://www.nexusmods.com/skyrimspecialedition/mods/199309) is made for that.
+Your crash log helps you find which fix you need. For a freeze, use [Dump Diver](https://www.nexusmods.com/skyrimspecialedition/mods/199309).
 
 - [Crash Logger SSE AE VR](https://github.com/DaymareOn/FreeFPS/wiki/Stability#crash-logger)
 - [Dump Diver](https://github.com/DaymareOn/FreeFPS/wiki/Stability#dump-diver)

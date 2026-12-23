@@ -6,11 +6,11 @@ There are two kinds. EngineFixes.toml and po3_Tweaks.ini are complete files, and
 
 ## EngineFixes.toml
 
-The default settings of [Engine Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/17230) 7.0.20, with four values changed (not for VR). It deletes the [SKSE](https://skse.silverlock.org/) cosaves that no longer have a save (bCleanSKSECoSaves), makes quicksaves behave like normal saves (bRegularQuicksaves), makes waiting with T much faster (fSleepWaitTimeModifier), and tells you when you quit if a precomputed path had an error (bPrecomputedPathHasErrors). If you use [Animation Limit Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/31146), set bAnimationLoadSignedCrash to false.
+The default settings of [Engine Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/17230) 7.0.20, with four values changed (not for VR). The 7.0.21 beta for the game version 1.7.99 has one more setting, bStuckMouseButtons, which stays on when the file doesn't have it. It deletes the [SKSE](https://skse.silverlock.org/) cosaves that no longer have a save (bCleanSKSECoSaves), makes quicksaves behave like normal saves (bRegularQuicksaves), makes waiting with T much faster (fSleepWaitTimeModifier), and tells you when you quit if a precomputed path had an error (bPrecomputedPathHasErrors). If you use [Animation Limit Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/31146), set bAnimationLoadSignedCrash to false.
 
 ## po3_Tweaks.ini
 
-A settings file for [powerofthree's Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/51073), with three experimental options turned on. Two make random numbers faster for scripts, and the third cleans up effects left behind on NPCs.
+The default settings of [powerofthree's Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/51073) 1.18.0, with three experimental options turned on. Two make random numbers faster for scripts (bFastRandomInt and bFastRandomFloat), and the third cleans up effects left behind on NPCs (bCleanOrphanedActiveEffects). The settings changed their names in version 1.17.0, so an older version ignores the ones in this file. If you have one, turn on the same three options in your own file.
 
 ## SkyrimPrefs lines.ini
 

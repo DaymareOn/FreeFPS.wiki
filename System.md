@@ -49,7 +49,7 @@ A guide to choosing which CPU cores Skyrim uses. The effect depends on your CPU,
 ### [Antivirus exclusions](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-exclusions-overview)
 *established*
 
-Your antivirus checks the files that the game opens, and a modded game opens a lot of them. If you don't add your mods folder to its exclusions, startup can take about twice as long. In Windows, the exclusions are in Windows Security, under Virus & threat protection, Manage settings. Add the folder of the game too. Keep your downloads folder out of the exclusions, so that new files are checked before you install them.
+Your antivirus checks the files that the game opens, and a modded game opens a lot of them. In the comments of a mod, a player reported that startup took about twice as long when the mods folder wasn't in the exclusions. In Windows, the exclusions are in Windows Security, under Virus & threat protection, Manage settings. Add your mods folder and the folder of the game. Keep your downloads folder out of the exclusions, so that new files are checked before you install them.
 
 - **Cost:** your antivirus no longer checks what's in these folders
 
