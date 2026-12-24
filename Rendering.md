@@ -152,7 +152,7 @@ Reuses the shadows of the previous frames when they haven't changed, instead of 
 ### [SSE FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/38438)
 *established*
 
-Changes your ini settings while you play, to stay close to the FPS you ask for. You get lighter settings where the FPS drops, and your normal ones elsewhere. You need to know the ini settings to configure it. There's an example file from 2021 in the downloads. [Dynamic Settings](https://www.nexusmods.com/skyrimspecialedition/mods/185412) is newer and easier to configure. Some people had trouble with [SSE FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/38438) next to [Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705). For VR there's [VR FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/31392).
+Changes your ini settings while you play, to stay close to the FPS you ask for. You get lighter settings where the FPS drops, and your normal ones elsewhere. You need to know the ini settings to configure it. There's an example file from 2021 in the downloads. [Dynamic Settings](https://www.nexusmods.com/skyrimspecialedition/mods/185412) is easier to configure. Some people had trouble with [SSE FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/38438) next to [Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705). For VR there's [VR FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/31392).
 
 - **Cost:** lower settings where the FPS drops
 

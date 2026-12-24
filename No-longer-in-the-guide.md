@@ -3,8 +3,10 @@
 - **[Sky Sync](https://www.nexusmods.com/skyrimspecialedition/mods/153543), as a separate download**: now part of [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492).
 - **[Hearthfires Houses Building Fix](https://www.nexusmods.com/skyrimspecialedition/mods/27298)**: a good fix, but it has nothing to do with crashes or performance.
 - **iLoadMode in skee64.ini**: [RaceMenu](https://www.nexusmods.com/skyrimspecialedition/mods/19080) no longer has this setting.
-- **[XRAYY Vulkan](https://www.nexusmods.com/skyrimspecialedition/mods/48566) and its [frame drops knowledge base](https://www.nexusmods.com/skyrimspecialedition/mods/48420), [FSR for Skyrim Now](https://www.nexusmods.com/skyrimspecialedition/mods/57560) and [Sharpening Oversampling Shader](https://www.nexusmods.com/skyrimspecialedition/mods/45295)**: they date from 2021 to 2023, and the guide has newer mods for upscaling and draw calls.
+- **[XRAYY Vulkan](https://www.nexusmods.com/skyrimspecialedition/mods/48566)**: according to its own page, it helps on some PCs and changes nothing on others.
+- **The [frame drops knowledge base](https://www.nexusmods.com/skyrimspecialedition/mods/48420) of XRAYY**: it explains what draw calls are, and the guide now has mods that reduce them.
+- **[FSR for Skyrim Now](https://www.nexusmods.com/skyrimspecialedition/mods/57560) and [Sharpening Oversampling Shader](https://www.nexusmods.com/skyrimspecialedition/mods/45295)**: they make a lower resolution look sharper, and the upscaling mods of the guide do that too.
 - **[openvr_fsr](https://github.com/fholger/openvr_fsr)**: the project is archived.
 - **[BSA Optimization Project](https://steamcommunity.com/sharedfiles/filedetails/?id=844526290)**: it was made for the 2011 Skyrim.
 - **AMD PB2**: earlier versions of the guide confused it with Resizable BAR. It raises the CPU frequency. AMD's name for Resizable BAR is Smart Access Memory.
-- **[Simply Optimized Textures](https://www.nexusmods.com/skyrimspecialedition/mods/3858) and [Optimized SSE Textures](https://www.nexusmods.com/skyrimspecialedition/mods/18087)**: not updated since 2016 and 2018.
+- **[Simply Optimized Textures](https://www.nexusmods.com/skyrimspecialedition/mods/3858) and [Optimized SSE Textures](https://www.nexusmods.com/skyrimspecialedition/mods/18087)**: they only replace the original textures of the game. [Texture Downscaler](https://www.nexusmods.com/skyrimspecialedition/mods/187049) also works on the textures of your mods.

@@ -64,7 +64,7 @@ Records what your game reads when it starts and loads a save, and puts it in RAM
 ### [Disk Cache Enabler](https://www.nexusmods.com/skyrimspecialedition/mods/100975)
 *established*
 
-Makes the game read the disk less often. [NextGen Disk Cache](https://www.nexusmods.com/skyrimspecialedition/mods/185563) is newer and still updated, so take that one if your game is on an SSD. On a hard disk, [NextGen Disk Cache](https://www.nexusmods.com/skyrimspecialedition/mods/185563) does nothing, so try this one. Use only one of the two.
+Makes the game read the disk less often. If your game is on an SSD, take [NextGen Disk Cache](https://www.nexusmods.com/skyrimspecialedition/mods/185563), which learns what your game reads and loads it ahead of time. On a hard disk, [NextGen Disk Cache](https://www.nexusmods.com/skyrimspecialedition/mods/185563) does nothing, so try this one. Use only one of the two.
 
 
 <a id="primocache"></a>

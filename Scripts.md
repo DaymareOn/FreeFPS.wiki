@@ -49,7 +49,7 @@ When Papyrus has too much to do, scripts run late or don't run at all. Mods buil
 ### [FallrimTools](https://www.nexusmods.com/skyrimspecialedition/mods/5031)
 *established*
 
-Its [ReSaver](https://www.nexusmods.com/skyrimspecialedition/mods/5031) tool cleans the leftover scripts out of your save, as they can slow things down. Work on a copy of the save. [ReSaver++](https://www.nexusmods.com/skyrimspecialedition/mods/196293) is a newer alternative.
+Its [ReSaver](https://www.nexusmods.com/skyrimspecialedition/mods/5031) tool cleans the leftover scripts out of your save, as they can slow things down. Work on a copy of the save. [ReSaver++](https://www.nexusmods.com/skyrimspecialedition/mods/196293) is an alternative that opens big saves faster.
 
 - **Cost:** it can break a save if you clean the wrong thing
 
