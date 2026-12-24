@@ -11,7 +11,7 @@ Writes a log when the game crashes, which helps to find the cause. It has to be 
 
 <a id="dump-diver"></a>
 ### [Dump Diver](https://www.nexusmods.com/skyrimspecialedition/mods/199309)
-*Easy to undo* · *November 2026*
+*Easy to undo* · *November 2026* · *5.7% endorsed*
 
 For when the game freezes or a loading screen never ends, and there's no crash log. It writes a report, and tries to name the mod that caused the problem.
 
@@ -26,9 +26,9 @@ Fixes many bugs of the game, its quests and its items. Many mods require it.
 
 <a id="usmp"></a>
 ### [Unofficial Skyrim Modder's Patch (USMP)](https://www.nexusmods.com/skyrimspecialedition/mods/49616)
-*Baked in saves* · *May 2021*
+*Baked in saves* · *Breaks a feature* · *May 2021*
 
-More fixes, gathered by the community. It already has [SCROTE](https://www.nexusmods.com/skyrimspecialedition/mods/97155) in it, and [UOSC](https://www.nexusmods.com/skyrimspecialedition/mods/122999) goes before it in your load order. Its author recommends a new game. If you update it mid-playthrough, go inside a house or an inn first.
+More fixes, gathered by the community. It already has [SCROTE](https://www.nexusmods.com/skyrimspecialedition/mods/97155) in it, and [UOSC](https://www.nexusmods.com/skyrimspecialedition/mods/122999) goes before it in your load order. Its author recommends a new game. If you update it mid-playthrough, go inside a house or an inn first. Together with [Scrambled Bugs](https://www.nexusmods.com/skyrimspecialedition/mods/43532) and [Bug Fixes SSE](https://www.nexusmods.com/skyrimspecialedition/mods/33261), some players have to press the sprint key several times. [Sprint Trigger Fix](https://www.nexusmods.com/skyrimspecialedition/mods/184548) is made for this.
 
 - **Versions:** you need [BEES](https://www.nexusmods.com/skyrimspecialedition/mods/106441) on older versions of the game
 
@@ -64,21 +64,21 @@ The game can only keep track of about a million objects, and above that it crash
 
 <a id="scrambled-bugs"></a>
 ### [Scrambled Bugs](https://www.nexusmods.com/skyrimspecialedition/mods/43532)
-*Removal not documented* · *March 2021*
+*Removal not documented* · *Crashes reported* · *Breaks a feature* · *March 2021*
 
-Fixes and patches for the engine, which you can turn on or off one by one in its settings.
+Fixes and patches for the engine, which you can turn on or off one by one in its settings. Some players report crashes that stopped when they set modArmorWeightPerkEntryPoint to false. Some of its patches can also break a feature, like the sprint key or your carry weight.
 
 
 <a id="crash-compendium"></a>
 ### [Crash Fix Compendium](https://www.nexusmods.com/skyrimspecialedition/mods/198155)
-*Easy to undo* · *November 2026*
+*Easy to undo* · *November 2026* · *2.7% endorsed*
 
 Many crash fixes in a single plugin. Its page shows what each crash looks like in your log, so you can check if yours is there. It replaces the single fixes that its author released before.
 
 
 <a id="chicken-soup"></a>
 ### [Chicken Soup](https://www.nexusmods.com/skyrimspecialedition/mods/198862)
-*Removal not documented* · *November 2026*
+*Removal not documented* · *November 2026* · *4.0% endorsed*
 
 More crash fixes, for crashes that no other mod covered according to its author. Its page lists the address that each crash leaves in your log, so you can check if yours is there.
 
@@ -129,17 +129,17 @@ For the crashes that come with big fights and lots of ragdolls. Two people on Re
 
 <a id="shadow-scene"></a>
 ### [Shadow Scene Node Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/193863)
-*Easy to undo* · *October 2026*
+*Easy to undo* · *Crashes reported* · *October 2026*
 
-For crashes when you change cells, with ShadowSceneNode in the crash log.
+For crashes when you change cells, with ShadowSceneNode in the crash log. For two players, their saves crashed while loading after an update, and going back to version 1.0.1 fixed it.
 
 - **Versions:** tested on 1.6.1170
 
 <a id="portal-strict"></a>
 ### [Portal Strict Lights Patcher Framework](https://www.nexusmods.com/skyrimspecialedition/mods/190892)
-*Easy to undo* · *September 2026*
+*Easy to undo* · *Crashes reported* · *Breaks a feature* · *September 2026* · *2.8% endorsed*
 
-Keeps each light inside its room, so it no longer shines through the walls. According to its author, this prevents most of the crashes with ShadowSceneNode in the crash log.
+Keeps each light inside its room, so it no longer shines through the walls. According to its author, this prevents most of the crashes with ShadowSceneNode in the crash log. Two players report a freeze or a crash, one of them together with [ShadowLimitFix](https://www.nexusmods.com/skyrimspecialedition/mods/191374). In Dragonsreach, the light from [Window Shadows Ultimate](https://www.nexusmods.com/skyrimspecialedition/mods/150494) can also disappear from the floor.
 
 
 <a id="water-collision"></a>
@@ -151,9 +151,9 @@ For crashes caused by the collisions of water. It's open source, and it fixes th
 
 <a id="collision-sentinel"></a>
 ### [Collision Sentinel](https://www.nexusmods.com/skyrimspecialedition/mods/181445)
-*Easy to undo* · *June 2026*
+*Easy to undo* · *Crashes reported* · *June 2026*
 
-Prevents one kind of crash caused by a broken collision mesh, and tells you which file it was.
+Prevents one kind of crash caused by a broken collision mesh, and tells you which file it was. Two players report freezes or crashes that stopped when they removed it.
 
 
 <a id="lod-refresh"></a>
@@ -173,9 +173,9 @@ The game crashes when a script puts more than 255 things in a leveled list. This
 
 <a id="waccf"></a>
 ### [Weapons Armor Clothing and Clutter Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/18994)
-*Baked in saves* · *August 2018*
+*Baked in saves* · *Breaks a feature* · *August 2018*
 
-Fixes the game's weapons, armors, clothes and clutter, and makes their values more consistent.
+Fixes the game's weapons, armors, clothes and clutter, and makes their values more consistent. If you play in another language, its SkyPatcher option replaces the translated names of the items.
 
 - **Cost:** it changes values and balance too
 - **Versions:** 1.6.1170 or newer, or 1.5.97 with [Best of Both Worlds](https://www.nexusmods.com/skyrimspecialedition/mods/169962)
@@ -196,8 +196,8 @@ Fixes for two crashes, [one near dragon mounds](https://www.nexusmods.com/skyrim
 
 <a id="papyrusutil"></a>
 ### [PapyrusUtil SE, if you have Campfire or Simply Knock](https://www.nexusmods.com/skyrimspecialedition/mods/13048)
-*Removal not documented* · *October 2017*
+*Removal not documented* · *Crashes reported* · *October 2017*
 
-[Campfire](https://www.nexusmods.com/skyrimspecialedition/mods/667) and [Simply Knock](https://www.nexusmods.com/skyrimspecialedition/mods/14098) come with their own copy of [PapyrusUtil](https://www.nexusmods.com/skyrimspecialedition/mods/13048). If you use one of them, install [PapyrusUtil SE](https://www.nexusmods.com/skyrimspecialedition/mods/13048) and let its files win, so that you have the latest version.
+[Campfire](https://www.nexusmods.com/skyrimspecialedition/mods/667) and [Simply Knock](https://www.nexusmods.com/skyrimspecialedition/mods/14098) come with their own copy of [PapyrusUtil](https://www.nexusmods.com/skyrimspecialedition/mods/13048). If you use one of them, install [PapyrusUtil SE](https://www.nexusmods.com/skyrimspecialedition/mods/13048) and let its files win, so that you have the latest version. In VR, some players report crashes with mods that use its ScanCellNPCs function.
 
 

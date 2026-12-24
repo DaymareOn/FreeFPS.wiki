@@ -36,4 +36,4 @@ The numbers come from the authors of the mods, unless another source is given. Y
 - *Breaks a feature*: Something in the game or in another mod can stop working, and its entry says what.
 - *Changes your files*: Removing it doesn't always put your files back. Its entry says what to copy first.
 
-The month is when the mod came out on Nexus. Rare, occasional or frequent is an estimate, only for mods of less than a year. People don't endorse a mod that crashes or breaks their saves, so it compares the endorsements of the mod with those of other new mods with similar downloads.
+The month is when the mod came out on Nexus. The percentage is how many of the players who downloaded the mod endorsed it. Half of the new mods here are above 4.2%. People don't endorse a mod that crashes or breaks their saves, so a low percentage can be a warning. Compare mods with similar downloads, because it's usually lower for the most downloaded ones. Mods of more than a year don't show it, because people who get them in a modlist rarely endorse them. Fixes for a single bug don't show it either.

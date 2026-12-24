@@ -22,14 +22,14 @@ If you already have [Display Tweaks](https://www.nexusmods.com/skyrimspecialedit
 
 <a id="lag-goggles"></a>
 ### [LagGoggles](https://www.nexusmods.com/skyrimspecialedition/mods/201829)
-*Removal not documented* · *December 2026*
+*Removal not documented* · *December 2026* · *5.2% endorsed*
 
 Colors the objects around you from green to red, depending on how heavy they are, and shows their triangles, draw calls and textures. It can also hide the heaviest models one after the other, and measure how many milliseconds you gain with each. Shift + F2 opens it.
 
 
 <a id="nif-bench"></a>
 ### [NIF Bench](https://www.nexusmods.com/skyrimspecialedition/mods/198489)
-*Easy to undo* · *November 2026*
+*Easy to undo* · *November 2026* · *7.5% endorsed*
 
 A plugin for Mod Organizer 2.5. Lists your heaviest models, textures, mods and places on the map, archives included, without changing your files. Use its numbers to compare mods, not to predict your FPS. [NIF Performance Analyzer](https://www.nexusmods.com/skyrimspecialedition/mods/169590), by the same author, also finds missing textures, and the models that use a texture. It only reads loose files, but one version works without [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194).
 
@@ -43,14 +43,14 @@ Lists how much VRAM the textures of each mod need, archives included. Its page c
 
 <a id="load-profiler"></a>
 ### [Load Time Profiler](https://www.nexusmods.com/skyrimspecialedition/mods/173928)
-*Easy to undo* · *March 2026*
+*Easy to undo* · *March 2026* · *4.0% endorsed*
 
 Shows how long each plugin and each [SKSE](https://skse.silverlock.org/) mod takes when the game starts, and also where the time goes when you load a save. When the main menu opens, you find the report of the start in the LoadTimeProfiler folder, next to the [SKSE](https://skse.silverlock.org/) plugins. If you have [SKSE Menu Framework](https://www.nexusmods.com/skyrimspecialedition/mods/120352), you can also watch it in the game. You can install or remove it at any time.
 
 
 <a id="open-papyrus-profiler"></a>
 ### [Open Papyrus Profiler](https://www.nexusmods.com/skyrimspecialedition/mods/203327)
-*Removal not documented* · *December 2026*
+*Removal not documented* · *December 2026* · *4.5% endorsed*
 
 Shows which scripts take the most time, if you use [Open Papyrus](https://www.nexusmods.com/skyrimspecialedition/mods/202134).
 

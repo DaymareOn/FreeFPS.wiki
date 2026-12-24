@@ -2,24 +2,24 @@ Give the game less to draw.
 
 <a id="spo"></a>
 ### [Skyrim Project Optimization SE](https://www.nexusmods.com/skyrimspecialedition/mods/14084)
-*Baked in saves* · *December 2017*
+*Baked in saves* · *Crashes reported* · *Breaks a feature* · *December 2017*
 
-When you're in a house, the game also draws what's behind the walls. This prevents it in almost all interiors. If you have mods that change interiors, look for a patch.
+When you're in a house, the game also draws what's behind the walls. This prevents it in almost all interiors. If you have mods that change interiors, look for a patch. Without it, some players report crashes, or walls and objects that disappear.
 
 
 <a id="efps"></a>
 ### [eFPS - Exterior FPS boost](https://www.nexusmods.com/skyrimspecialedition/mods/54907)
-*Baked in saves* · *September 2021*
+*Baked in saves* · *Crashes reported* · *Breaks a feature* · *September 2021*
 
-Hides what's behind walls and buildings outdoors, which means fewer draw calls. [SPS](https://www.nexusmods.com/skyrimspecialedition/mods/194164) is a newer mod that also reduces them, without changing any game file, so try it first, except in VR, where it doesn't have this feature. [eFPS](https://www.nexusmods.com/skyrimspecialedition/mods/54907) is incompatible with mods that move or remove buildings, so if you choose it, you need patches for those. They're in the next entry. Its authors recommend starting a new game.
+Hides what's behind walls and buildings outdoors, which means fewer draw calls. [SPS](https://www.nexusmods.com/skyrimspecialedition/mods/194164) is a newer mod that also reduces them, without changing any game file, so try it first, except in VR, where it doesn't have this feature. [eFPS](https://www.nexusmods.com/skyrimspecialedition/mods/54907) is incompatible with mods that move or remove buildings, so if you choose it, you need patches for those. They're in the next entry. Its authors recommend starting a new game. Without the patches, buildings can disappear, and the game can crash when you open the map in a city.
 
 - **Gain:** 5 to 20 FPS in some critical areas
 
 <a id="efps-patches"></a>
 ### [eFPS - Official Patch Hub, and the other patches](https://www.nexusmods.com/skyrimspecialedition/mods/54998)
-*Baked in saves* · *October 2021*
+*Baked in saves* · *Crashes reported* · *Breaks a feature* · *October 2021*
 
-What to add to [eFPS](https://www.nexusmods.com/skyrimspecialedition/mods/54907). If objects disappear when you turn around in a place that a mod changes, a patch is missing. Look in this order: this page, then [Unofficial eFPS patches](https://www.nexusmods.com/skyrimspecialedition/mods/70176), then [eFPS - Miscellaneous Patches](https://www.nexusmods.com/skyrimspecialedition/mods/64421), which is for several smaller towns. [eFPS - Anniversary Edition](https://www.nexusmods.com/skyrimspecialedition/mods/58727) has one file if you bought the Anniversary Edition, and another if you only have the free Creation Club content. [eFPS - Falkreath Wilderness hotfix](https://www.nexusmods.com/skyrimspecialedition/mods/91585) is for a landscape that disappears near Falkreath. There are also separate patches for [The Great Town of Ivarstead](https://www.nexusmods.com/skyrimspecialedition/mods/136804), [JK's Riverwood](https://www.nexusmods.com/skyrimspecialedition/mods/170553), [JK's Nightgate Inn](https://www.nexusmods.com/skyrimspecialedition/mods/163901) and [Grand Solitude](https://www.nexusmods.com/skyrimspecialedition/mods/162597), and two corrections of official patches, for [Capital Whiterun Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/134346), where opening the map could crash the game, and for [Cities of the North - Falkreath](https://www.nexusmods.com/skyrimspecialedition/mods/117094).
+What to add to [eFPS](https://www.nexusmods.com/skyrimspecialedition/mods/54907). If objects disappear when you turn around in a place that a mod changes, a patch is missing. Look in this order: this page, then [Unofficial eFPS patches](https://www.nexusmods.com/skyrimspecialedition/mods/70176), then [eFPS - Miscellaneous Patches](https://www.nexusmods.com/skyrimspecialedition/mods/64421), which is for several smaller towns. [eFPS - Anniversary Edition](https://www.nexusmods.com/skyrimspecialedition/mods/58727) has one file if you bought the Anniversary Edition, and another if you only have the free Creation Club content. [eFPS - Falkreath Wilderness hotfix](https://www.nexusmods.com/skyrimspecialedition/mods/91585) is for a landscape that disappears near Falkreath. There are also separate patches for [The Great Town of Ivarstead](https://www.nexusmods.com/skyrimspecialedition/mods/136804), [JK's Riverwood](https://www.nexusmods.com/skyrimspecialedition/mods/170553), [JK's Nightgate Inn](https://www.nexusmods.com/skyrimspecialedition/mods/163901) and [Grand Solitude](https://www.nexusmods.com/skyrimspecialedition/mods/162597), and two corrections of official patches, for [Capital Whiterun Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/134346), where opening the map could crash the game, and for [Cities of the North - Falkreath](https://www.nexusmods.com/skyrimspecialedition/mods/117094). Some players report crashes with a few of these patches, mostly when they open the map.
 
 
 <a id="quest-occlusion"></a>
@@ -91,15 +91,15 @@ Navmeshes define where NPCs can walk, and bad ones can cause crashes and slownes
 
 <a id="slawf"></a>
 ### [Skyrim Landscape and Water Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/26138)
-*Baked in saves* · *May 2019*
+*Baked in saves* · *Breaks a feature* · *May 2019*
 
-Fixes for the landscape and the water. It also removes some duplicate and buried objects. [Snowy Surfaces Sound Collision and Aesthetics](https://www.nexusmods.com/skyrimspecialedition/mods/76257) is a similar collection.
+Fixes for the landscape and the water. It also removes some duplicate and buried objects. [Snowy Surfaces Sound Collision and Aesthetics](https://www.nexusmods.com/skyrimspecialedition/mods/76257) is a similar collection. With some mods that change the same places, like [Grand Solitude](https://www.nexusmods.com/skyrimspecialedition/mods/157506) or [Blackthorn](https://www.nexusmods.com/skyrimspecialedition/mods/2242), a building can float or an entrance can be blocked.
 
 - **Gain:** slight, in several areas
 
 <a id="texture-downscaler"></a>
 ### [Texture Downscaler](https://www.nexusmods.com/skyrimspecialedition/mods/187049)
-*Easy to undo* · *August 2026*
+*Easy to undo* · *August 2026* · *4.5% endorsed*
 
 Loads your textures in a smaller size to free VRAM, and your files stay as they are. There are four presets, from a small reduction to a strong one. Don't combine it with the texture streaming of [SPS](https://www.nexusmods.com/skyrimspecialedition/mods/194164).
 
@@ -107,9 +107,9 @@ Loads your textures in a smaller size to free VRAM, and your files stay as they 
 
 <a id="vramr"></a>
 ### [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557)
-*Easy to undo* · *May 2023*
+*Easy to undo* · *Breaks a feature* · *May 2023*
 
-Makes smaller copies of most of the textures in your load order, and leaves the originals alone. You have to run it again when your textures change. [Texture Downscaler](https://www.nexusmods.com/skyrimspecialedition/mods/187049) works while the game loads them, so it has nothing to run again. If you also use [PGPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/120946), which makes parallax and PBR textures work, run it first, and leave its output enabled when you run [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557).
+Makes smaller copies of most of the textures in your load order, and leaves the originals alone. You have to run it again when your textures change. [Texture Downscaler](https://www.nexusmods.com/skyrimspecialedition/mods/187049) works while the game loads them, so it has nothing to run again. If you also use [PGPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/120946), which makes parallax and PBR textures work, run it first, and leave its output enabled when you run [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557). Some players get flickering water with [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) and water mods, or textures that turn red. For one of them, removing the copies of the water textures was enough.
 
 - **Cost:** some texture detail
 
@@ -123,9 +123,9 @@ Some authors only offer very large textures. With this, you can shrink and optim
 
 <a id="cleaned-textures"></a>
 ### [Cleaned Skyrim SE Textures](https://www.nexusmods.com/skyrimspecialedition/mods/38775)
-*Easy to undo* · *July 2020*
+*Easy to undo* · *Breaks a feature* · *July 2020*
 
-The original textures without their compression artifacts, in a more modern format. For low-end PCs there's [UPOT](https://www.nexusmods.com/skyrimspecialedition/mods/21166), which loses a little quality. [Base Coat](https://www.nexusmods.com/skyrimspecialedition/mods/46850) cleans the textures too, but it also enlarges most of them, so it needs more VRAM. It replaces the game's archives, so back those up first. [Valzryk](https://www.nexusmods.com/skyrimspecialedition/users/54003512?tab=user+files) cleaned the textures of some mods. The sticky post of [Cleaned Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/38775) helps you choose.
+All the original textures, without their compression artifacts and in a more modern format, so they look cleaner and need less VRAM. For low-end PCs there's [UPOT](https://www.nexusmods.com/skyrimspecialedition/mods/21166), which loses a little quality. [Base Coat](https://www.nexusmods.com/skyrimspecialedition/mods/46850) cleans the textures too, but it also enlarges most of them, so it needs more VRAM. It replaces the game's archives, so back those up first. [Valzryk](https://www.nexusmods.com/skyrimspecialedition/users/54003512?tab=user+files) cleaned the textures of some mods. The sticky post of [Cleaned Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/38775) helps you choose. With mods that replace the children, some faces can turn dark, because of its loose facetint files.
 
 - **Gain:** about 490 MB less VRAM than with the original textures, in a test by its author with an [ENB](http://enbdev.com/news.html)
 
@@ -161,9 +161,9 @@ Can make grass cost less FPS. A higher iMinGrassSize in its ini file gives more 
 
 <a id="ngio"></a>
 ### [No Grass In Objects](https://www.nexusmods.com/skyrimspecialedition/mods/42161)
-*Easy to undo* · *November 2020*
+*Easy to undo* · *Crashes reported* · *November 2020*
 
-Keeps grass from growing through objects, and saves it in a cache. You need it if you want grass in your [DynDOLOD](https://www.nexusmods.com/skyrimspecialedition/mods/68518) LODs. Take [Grass Cache Helper NG](https://www.nexusmods.com/skyrimspecialedition/mods/101095) with it so you don't have to rename files, and [Faster NGIO Grass Cache](https://www.nexusmods.com/skyrimspecialedition/mods/194151) to build the cache in seconds instead of hours. If you build the cache without it, [this script](https://www.nexusmods.com/skyrimspecialedition/mods/55152) at least finds which worldspaces have grass.
+Keeps grass from growing through objects, and saves it in a cache. You need it if you want grass in your [DynDOLOD](https://www.nexusmods.com/skyrimspecialedition/mods/68518) LODs. Take [Grass Cache Helper NG](https://www.nexusmods.com/skyrimspecialedition/mods/101095) with it so you don't have to rename files, and [Faster NGIO Grass Cache](https://www.nexusmods.com/skyrimspecialedition/mods/194151) to build the cache in seconds instead of hours. If you build the cache without it, [this script](https://www.nexusmods.com/skyrimspecialedition/mods/55152) at least finds which worldspaces have grass. With [Lux](https://www.nexusmods.com/skyrimspecialedition/mods/43158), the game freezes on a black screen for some players when they enter Bleak Falls Barrow.
 
 
 <a id="grass-landscape"></a>

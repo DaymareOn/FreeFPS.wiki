@@ -34,9 +34,9 @@ A modified Windows that runs fewer things in the background, to leave more of th
 
 <a id="priority"></a>
 ### [Skyrim Priority SE AE](https://www.nexusmods.com/skyrimspecialedition/mods/50129)
-*Easy to undo* · *May 2021*
+*Easy to undo* · *Crashes reported* · *May 2021*
 
-Gives Skyrim a higher CPU priority than your other programs. It helps when they use the CPU while you play, and changes little when they don't. On Windows 10 and older, it also has an optimization for hyper-threading.
+Gives Skyrim a higher CPU priority than your other programs. It helps when they use the CPU while you play, and changes little when they don't. On Windows 10 and older, it also has an optimization for hyper-threading. Some players report an unstable game, or a PC that freezes after a save.
 
 
 <a id="affinity"></a>
@@ -56,16 +56,16 @@ Your antivirus checks the files that the game opens, and a modded game opens a l
 
 <a id="nextgen-disk-cache"></a>
 ### [NextGen Disk Cache](https://www.nexusmods.com/skyrimspecialedition/mods/185563)
-*Easy to undo* · *July 2026*
+*Easy to undo* · *July 2026* · *3.8% endorsed*
 
 Records what your game reads when it starts and loads a save, and puts it in RAM ahead of time at the next launch. The first launch only records, so compare from the second one. It does nothing for hard disks. If you have [Disk Cache Enabler](https://www.nexusmods.com/skyrimspecialedition/mods/100975), remove it, because this one replaces it. Its author recommends the Safe profile. Someone on Reddit read the code of an earlier version, and found that the Experimental profile didn't help.
 
 
 <a id="disk-cache-enabler"></a>
 ### [Disk Cache Enabler](https://www.nexusmods.com/skyrimspecialedition/mods/100975)
-*Removal not documented* · *September 2023*
+*Removal not documented* · *Crashes reported* · *September 2023*
 
-Lets Windows keep in RAM the files that the game has already read, so the game reads the disk less often. The first time, each file still comes from the disk. [NextGen Disk Cache](https://www.nexusmods.com/skyrimspecialedition/mods/185563) loads the files of the startup and of your first save before the game asks for them, so take it if your game is on an SSD. On a hard disk, it does nothing, so try this one. Use only one of the two.
+Lets Windows keep in RAM the files that the game has already read, so the game reads the disk less often. The first time, each file still comes from the disk. [NextGen Disk Cache](https://www.nexusmods.com/skyrimspecialedition/mods/185563) loads the files of the startup and of your first save before the game asks for them, so take it if your game is on an SSD. On a hard disk, it does nothing, so try this one. Use only one of the two. Some players got freezes or endless loading screens, which stopped when they removed it.
 
 
 <a id="primocache"></a>

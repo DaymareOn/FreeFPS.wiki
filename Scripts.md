@@ -4,7 +4,7 @@ Papyrus is the script engine of the game. When it has too much to do, scripts ru
 
 <a id="open-papyrus"></a>
 ### [Open Papyrus](https://www.nexusmods.com/skyrimspecialedition/mods/202134)
-*Easy to undo* · *Crashes reported (rare)* · *Breaks a feature (rare)* · *December 2026*
+*Easy to undo* · *Crashes reported* · *Breaks a feature* · *December 2026* · *7.7% endorsed*
 
 Replaces the whole script engine of the game, and removes most of the old limit that tied scripts to your frame rate. Many players say that their scripts are much faster. Some players report crashes, and some scripts can break, for example some that wait for a menu to open. According to its page, you can install or remove it at any time, and it changes nothing in your save. Read its list of incompatible mods. It replaces [Papyrus Tweaks NG](https://www.nexusmods.com/skyrimspecialedition/mods/77779) and [Recursion Monitor](https://www.nexusmods.com/skyrimspecialedition/mods/76867), so uninstall them first. Don't use it with [Script Latency Fix NG](https://www.nexusmods.com/skyrimspecialedition/mods/202617), or with [Seamless Saving](https://www.nexusmods.com/skyrimspecialedition/mods/173161), because your saves would be missing data.
 
@@ -49,15 +49,15 @@ When Papyrus has too much to do, scripts run late or don't run at all. Mods buil
 ### [FallrimTools](https://www.nexusmods.com/skyrimspecialedition/mods/5031)
 *Can damage saves* · *November 2016*
 
-Its [ReSaver](https://www.nexusmods.com/skyrimspecialedition/mods/5031) tool cleans the leftover scripts out of your save, as they can slow things down. Work on a copy of the save. [ReSaver++](https://www.nexusmods.com/skyrimspecialedition/mods/196293) does the same, and also shows which mods the scripts come from.
+Its [ReSaver](https://www.nexusmods.com/skyrimspecialedition/mods/5031) tool cleans the leftover scripts out of your save, as they can slow things down. Work on a copy of the save. [ReSaver++](https://www.nexusmods.com/skyrimspecialedition/mods/196293) does the same and helps you more to find what is wrong.
 
 - **Cost:** it can break a save if you clean the wrong thing
 
 <a id="resaver-plus-plus"></a>
 ### [ReSaver++](https://www.nexusmods.com/skyrimspecialedition/mods/196293)
-*Can damage saves* · *October 2026*
+*Can damage saves* · *October 2026* · *7.6% endorsed*
 
-An alternative to [ReSaver](https://www.nexusmods.com/skyrimspecialedition/mods/5031), made with AI by another author. According to its page, it cleans your save by the same rules. It also shows how many scripts each of your mods has in the save, and which ones are running, so you can see which mods keep Papyrus busy. It can take the data of one mod out of your save, after checking that no other mod needs it. That writes a new save and leaves the original alone. Work on a copy of the save here too. It doesn't need Java.
+[ReSaver](https://www.nexusmods.com/skyrimspecialedition/mods/5031), rewritten with AI by another author. According to its page, it does everything that [ReSaver](https://www.nexusmods.com/skyrimspecialedition/mods/5031) does and cleans by the same rules. What it adds is help. One list shows how many scripts each of your mods has in the save and which ones are running now, so you see which mod keeps Papyrus busy. It explains the problems it finds, such as a script that never stops. [ReSaver](https://www.nexusmods.com/skyrimspecialedition/mods/5031) can remove the data of a mod too, but this one first checks if another mod needs it. Work on a copy of the save here too.
 
 - **Cost:** it can break a save if you clean the wrong thing
 
