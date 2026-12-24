@@ -2,7 +2,7 @@ What's bothering you?
 
 ## Start with these, whatever your problem
 
-[SSE Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/10547) is only for 1.5.97 and VR. [Goat's FPS Helper](https://www.nexusmods.com/skyrimspecialedition/mods/199063) is for [RaceMenu](https://www.nexusmods.com/skyrimspecialedition/mods/19080). [Skyrim CPU Optimizations](https://www.nexusmods.com/skyrimspecialedition/mods/203289) is experimental, so back up your saves first.
+[SSE Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/10547) is only for 1.5.97 and VR. [Goat's FPS Helper](https://www.nexusmods.com/skyrimspecialedition/mods/199063) is for [RaceMenu](https://www.nexusmods.com/skyrimspecialedition/mods/19080). [Skyrim CPU Optimizations](https://www.nexusmods.com/skyrimspecialedition/mods/203289) hasn't been fully tested with [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) yet.
 
 - [SKSE](https://github.com/DaymareOn/FreeFPS/wiki/Engine#skse)
 - [Address Library for SKSE Plugins](https://github.com/DaymareOn/FreeFPS/wiki/Engine#address-library)

@@ -28,6 +28,12 @@ The numbers come from the authors of the mods, unless another source is given. Y
 
 ## What the labels mean
 
-- *established*: Released before 2026, or a normal setting of your PC.
-- *recent*: Released in 2026, so read its bug reports first.
-- *experimental*: Replaces or rewrites a big part of the game or of Windows, or was released in December 2026. Make a backup first.
+- *Easy to undo*: You can remove it in the middle of a playthrough. Its page says so, or it adds nothing that a save could keep, like a program or a texture.
+- *Baked in saves*: It adds a plugin or scripts, and your saves keep traces of them. Removing it can damage a save, so load one from before you installed it.
+- *Removal not documented*: Its page doesn't say what happens to your saves if you remove it. Keep a save from before you installed it.
+- *Can damage saves*: Saves can break or lose data with it, and its entry says when. Copy your saves first.
+- *Crashes reported*: Some players report crashes with it.
+- *Breaks a feature*: Something in the game or in another mod can stop working, and its entry says what.
+- *Changes your files*: Removing it doesn't always put your files back. Its entry says what to copy first.
+
+The month is when the mod came out on Nexus. Rare, occasional or frequent is an estimate, only for mods of less than a year. People don't endorse a mod that crashes or breaks their saves, so it compares the endorsements of the mod with those of other new mods with similar downloads.

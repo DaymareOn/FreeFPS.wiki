@@ -16,28 +16,28 @@ If the game feels slow to react, try the low latency mode of your driver (Ultra 
 
 <a id="community-shaders"></a>
 ### [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492)
-*established*
+*Removal not documented* · *March 2023*
 
 The open-source alternative to [ENB](http://enbdev.com/news.html). It works on 1.5.97, 1.6.1170 and the latest version, but not on 1.6.640. Older add-ons like [Sky Sync](https://www.nexusmods.com/skyrimspecialedition/mods/153543) are now built in, so only add the features listed on its page.
 
 
 <a id="open-shaders"></a>
 ### [Open Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/180419)
-*recent*
+*Removal not documented* · *June 2026*
 
 A version of [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) made by another author, which replaces it. All the add-ons are in one download, [Grass Optimizations](https://www.nexusmods.com/skyrimspecialedition/mods/188628) and upscaling included. It also has FSR 4 for AMD cards since the RX 6000, DLSS frame generation and multi frame generation, upscaling for VR, and grass collisions that cost less FPS than those of [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), according to its author. It adds many visual effects too, and each one you turn on can cost FPS. It's updated very often, so keep the version that works for you.
 
 
 <a id="bottled-shaders"></a>
 ### [Bottled Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/192816)
-*recent*
+*Removal not documented* · *September 2026*
 
 Another version of [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) that replaces it. Choose it for its extra visual effects. Its [Effects 11](https://www.nexusmods.com/skyrimspecialedition/mods/192760) feature runs [ENB](http://enbdev.com/news.html) presets without [ENB](http://enbdev.com/news.html), and it adds seasons, snow you can leave footprints in, and a fix for distant objects that flicker. [Grass Optimizations](https://www.nexusmods.com/skyrimspecialedition/mods/188628) is included. For help, go to its own Discord and not to the one of [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492).
 
 
 <a id="cs-upscaling"></a>
 ### [Upscaling - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/156952)
-*established*
+*Removal not documented* · *September 2025*
 
 DLSS 4, FSR 3.1, anti-aliasing and FSR frame generation for [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492). For frame generation, you need a screen of 120 Hz or more, windowed or borderless mode, and [SSE Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705). [Open Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/180419) and [Bottled Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/192816) already include upscaling, so don't add this to them.
 
@@ -46,21 +46,21 @@ DLSS 4, FSR 3.1, anti-aliasing and FSR frame generation for [Community Shaders](
 
 <a id="cs-grass"></a>
 ### [Grass Optimizations - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/188628)
-*recent*
+*Removal not documented* · *September 2026*
 
 Makes grass cost less FPS, above all when it's dense or visible from far away. You need [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492). [Open Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/180419) and [Bottled Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/192816) already include it.
 
 
 <a id="enb"></a>
 ### [ENB](http://enbdev.com/news.html)
-*established*
+*Removal not documented*
 
 The other choice, if you don't use [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492). Its author says that future updates will be released on a "highly restricted, minimal schedule".
 
 
 <a id="trp"></a>
 ### [Theo's Render Pipeline](https://www.nexusmods.com/skyrimspecialedition/mods/192113)
-*recent*
+*Removal not documented* · *September 2026*
 
 DLSS upscaling and DLSS frame generation, made for NVIDIA RTX cards. It works with [ENB](http://enbdev.com/news.html), with [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), or with neither. The download contains the files it needs from NVIDIA. Frame generation adds one frame on an RTX 40 card, and several on an RTX 50. To get several on an RTX 40 too, or if you have an RTX 20 or 30, add [Theo's Render Pipeline - DLSS - Frame Gen - Neural Rendering](https://www.nexusmods.com/skyrimspecialedition/mods/191382), the next entry. FSR and XeSS are there for AMD and Intel cards, but they're experimental too. Turn off every other upscaler first, except the one of [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492). Don't force DLSS or frame generation for Skyrim in the NVIDIA App either, because the mod would stop working. If you use [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), leave its upscaling on, and turn off its frame generation and its Reflex. You need windowed or borderless mode, and hardware-accelerated GPU scheduling enabled in Windows.
 
@@ -69,7 +69,7 @@ DLSS upscaling and DLSS frame generation, made for NVIDIA RTX cards. It works wi
 
 <a id="trp-universal"></a>
 ### [Theo's Render Pipeline - DLSS - Frame Gen - Neural Rendering](https://www.nexusmods.com/skyrimspecialedition/mods/191382)
-*experimental*
+*Removal not documented* · *September 2026*
 
 The Universal version of [Theo's Render Pipeline](https://www.nexusmods.com/skyrimspecialedition/mods/192113). It's free, and it unlocks multi frame generation on the RTX 40. Its page also names the RTX 20 and 30, but its author tested it on an RTX 4080 SUPER. Install [Theo's Render Pipeline](https://www.nexusmods.com/skyrimspecialedition/mods/192113) first, then this one over it, in the same version. The neural rendering is optional. It changes the look of the game and costs a lot of FPS, so skip it if you want FPS. The author calls this mod an early test release, and recommends turning off depth of field. For the rest, follow the entry of [Theo's Render Pipeline](https://www.nexusmods.com/skyrimspecialedition/mods/192113).
 
@@ -77,7 +77,7 @@ The Universal version of [Theo's Render Pipeline](https://www.nexusmods.com/skyr
 
 <a id="enb-framegen"></a>
 ### [ENB Frame Generation](https://www.nexusmods.com/skyrimspecialedition/mods/144507)
-*established*
+*Removal not documented* · *March 2025*
 
 Frame generation (AMD FSR 3.1) for [ENB](http://enbdev.com/news.html) users. The author advises against using [Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705) with it, even if it's supported. Its GitHub was taken down in September 2026 after a complaint, so there may be no more updates.
 
@@ -87,14 +87,14 @@ Frame generation (AMD FSR 3.1) for [ENB](http://enbdev.com/news.html) users. The
 
 <a id="enb-aa"></a>
 ### [ENB Anti-Aliasing - AMD FSR 3.1 - NVIDIA DLAA](https://www.nexusmods.com/skyrimspecialedition/mods/130669)
-*established*
+*Removal not documented* · *October 2024*
 
 Replaces the game's anti-aliasing with DLAA or FSR. For [ENB](http://enbdev.com/news.html) users only.
 
 
 <a id="puredark"></a>
 ### [Skyrim Upscaler - DLSS FSR2 XeSS](https://www.nexusmods.com/skyrimspecialedition/mods/80343)
-*established*
+*Removal not documented* · *December 2022*
 
 The free version hasn't been updated since 2024, so take it only if you're on one of these two game versions and the newer mods above don't work for you. You also need the [Upscaler Base Plugin](https://www.nexusmods.com/site/mods/502) and the DLL of the upscaler you want, as its page explains. With [ENB](http://enbdev.com/news.html), only DLAA works. [Skyrim Upscaler VR](https://www.nexusmods.com/skyrimspecialedition/mods/82179) hasn't been updated since 2024 either, but it works with [ENB](http://enbdev.com/news.html). To gain more FPS, it can also apply DLSS to the center of the view only. There's also [a paid version](https://www.patreon.com/posts/skyrim-upscaler-136676671) on Patreon, which is still updated. It adds neural rendering and frame generation, and since [its Build 14](https://www.patreon.com/PureDark/posts/skyrim-upscaler-168290208) it can add several frames instead of one on RTX 40 cards too (multi frame generation). The Universal version of [Theo's Render Pipeline](https://www.nexusmods.com/skyrimspecialedition/mods/192113) has multi frame generation on these cards for free, but it's experimental. On an RTX 40 card, multi frame generation works with [ENB](http://enbdev.com/news.html) on the game version 1.6.1170. If you have another version of the game, or [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492), read PureDark's posts before you pay.
 
@@ -103,21 +103,23 @@ The free version hasn't been updated since 2024, so take it only if you're on on
 
 <a id="optiscaler"></a>
 ### [OptiScaler](https://github.com/optiscaler/OptiScaler/wiki/Skyrim-SE)
-*established*
+*Changes your files*
 
 Replaces the DLSS of another mod with FSR 4, for AMD cards. It needs [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) or [PureDark's upscaler](https://www.nexusmods.com/skyrimspecialedition/mods/80343), and you have to copy files into the game folder by hand. [Open Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/180419) has FSR 4 built in, so it's simpler if you can use it.
 
+- **Backup:** Copy each file of the game folder that you replace, and note the ones you add, so you can delete them.
 
 <a id="rhi"></a>
 ### [RHI](https://github.com/RankFTW/RHI)
-*recent*
+*Changes your files*
 
 A Windows program that installs ReShade, HDR mods, [OptiScaler](https://github.com/optiscaler/OptiScaler/wiki/Skyrim-SE), frame generation and neural rendering in your PC games, and removes them. It can also change the version of DLSS and the settings of the NVIDIA driver. It finds Skyrim, but its guide has no instructions for it. It writes in the game folder, so your mod manager doesn't see its files, and it asks before it replaces the file of [ENB](http://enbdev.com/news.html). For upscaling and frame generation, take a mod made for Skyrim first, like [Theo's Render Pipeline](https://www.nexusmods.com/skyrimspecialedition/mods/192113) or the upscaling of [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492).
 
+- **Backup:** It can remove what it installed. If you use [ENB](http://enbdev.com/news.html), copy its files first.
 
 <a id="lossless"></a>
 ### [Lossless Scaling](https://store.steampowered.com/app/993090/Lossless_Scaling/)
-*established*
+*Easy to undo*
 
 Upscales any game running in a window, and can generate frames too. It uses your GPU, and people whose GPU was already at 100% got worse results. [Magpie](https://github.com/Blinue/Magpie) and [IntegerScaler](https://tanalin.com/en/projects/integer-scaler/) are similar tools.
 
@@ -125,7 +127,7 @@ Upscales any game running in a window, and can generate frames too. It uses your
 
 <a id="nis"></a>
 ### [NVIDIA Image Scaling](https://www.gpumag.com/nvidia-image-scaling/)
-*established*
+*Easy to undo*
 
 Upscaling and sharpening in the NVIDIA driver. There's [a guide for Skyrim](https://www.reddit.com/r/skyrimmods/comments/tabv3u/nvidia_image_scaling_tutorial_and_ini_settings/) on Reddit.
 
@@ -133,7 +135,7 @@ Upscaling and sharpening in the NVIDIA driver. There's [a guide for Skyrim](http
 
 <a id="faster-lighting"></a>
 ### [Faster Lighting](https://www.nexusmods.com/skyrimspecialedition/mods/202415)
-*experimental*
+*Easy to undo* · *December 2026*
 
 Makes volumetric lighting and ambient occlusion faster, and skips the lights that are off. Only a part of it works with [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492).
 
@@ -141,7 +143,7 @@ Makes volumetric lighting and ambient occlusion faster, and skips the lights tha
 
 <a id="faster-shadows"></a>
 ### [Faster Shadows](https://www.nexusmods.com/skyrimspecialedition/mods/200708)
-*recent*
+*Easy to undo* · *November 2026*
 
 Reuses the shadows of the previous frames when they haven't changed, instead of drawing them again. It also draws the shadows of lamps in a smaller size.
 
@@ -150,15 +152,15 @@ Reuses the shadows of the previous frames when they haven't changed, instead of 
 
 <a id="fps-stabilizer"></a>
 ### [SSE FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/38438)
-*established*
+*Easy to undo* · *July 2020*
 
-Changes your ini settings while you play, to stay close to the FPS you ask for. You get lighter settings where the FPS drops, and your normal ones elsewhere. You need to know the ini settings to configure it. There's an example file from 2021 in the downloads. [Dynamic Settings](https://www.nexusmods.com/skyrimspecialedition/mods/185412) is easier to configure. Some people had trouble with [SSE FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/38438) next to [Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705). For VR there's [VR FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/31392).
+Changes your ini settings while you play, to stay close to the FPS you ask for. You get lighter settings where the FPS drops, and your normal ones elsewhere. You write the settings of up to ten levels in its ini file, from the lightest to the best looking, so you decide exactly what changes. Its page calls it an advanced mod, for people who know the ini settings. There's an example file from 2021 in the downloads. With [Dynamic Settings](https://www.nexusmods.com/skyrimspecialedition/mods/185412), you move sliders in the game instead and see the effect of each one. Some people had trouble with [SSE FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/38438) next to [Display Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/34705). For VR there's [VR FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/31392).
 
 - **Cost:** lower settings where the FPS drops
 
 <a id="dynamic-settings"></a>
 ### [Dynamic Settings](https://www.nexusmods.com/skyrimspecialedition/mods/185412)
-*recent*
+*Removal not documented* · *July 2026*
 
 Move a slider for shadows, grass, trees or objects while you play, and see what each setting costs on your computer. It can also lower settings by itself when the FPS drops, like [SSE FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/38438), so use only one of the two. You need [SKSE Menu Framework](https://www.nexusmods.com/skyrimspecialedition/mods/120352).
 
@@ -166,14 +168,15 @@ Move a slider for shadows, grass, trees or objects while you play, and see what 
 
 <a id="bethini"></a>
 ### [Bethini Pie](https://www.nexusmods.com/site/mods/631)
-*established*
+*Changes your files* · *September 2023*
 
 Changes your graphics settings, so you don't have to edit ini files yourself. It has ready-made quality levels, from Poor to Ultra. Shadows are among the settings that cost the most FPS. In [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194), [Skyrim INI Configurator Pro](https://www.nexusmods.com/skyrimspecialedition/mods/171539) shows how much each setting affects the FPS and the stability, according to its author, but its page mentions no ready-made levels. To gain FPS setting by setting, start with the resolution and the distance of the shadows, then the god rays, the screen space reflections and the lens flares.
 
+- **Backup:** It copies your ini files by itself. To go back, use Restore Backup in its File menu.
 
 <a id="evlas"></a>
 ### [Enhanced Volumetric Lighting and Shadows (EVLaS)](https://www.nexusmods.com/skyrimspecialedition/mods/63725)
-*established*
+*Baked in saves* · *March 2022*
 
 This one doesn't add FPS. It makes the shadows follow the sun during the day. It's for [ENB](http://enbdev.com/news.html) users, since [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) already does it. [AELAS](https://kitsuune.pages.dev/projects/aelas/), by the same author, is its successor.
 

@@ -4,66 +4,66 @@ Papyrus is the script engine of the game. When it has too much to do, scripts ru
 
 <a id="open-papyrus"></a>
 ### [Open Papyrus](https://www.nexusmods.com/skyrimspecialedition/mods/202134)
-*experimental*
+*Easy to undo* · *Crashes reported (rare)* · *Breaks a feature (rare)* · *December 2026*
 
-Replaces the whole script engine of the game, and removes most of the old limit that tied scripts to your frame rate. Many players say that their scripts are much faster. A few others crash more often, and some scripts can break, for example some that wait for a menu to open. It came out on 14 December 2026, so new problems may still turn up. Back up your saves, and read its list of incompatible mods. It replaces [Papyrus Tweaks NG](https://www.nexusmods.com/skyrimspecialedition/mods/77779) and [Recursion Monitor](https://www.nexusmods.com/skyrimspecialedition/mods/76867), so uninstall them first. Don't use it with [Script Latency Fix NG](https://www.nexusmods.com/skyrimspecialedition/mods/202617), or with [Seamless Saving](https://www.nexusmods.com/skyrimspecialedition/mods/173161), because your saves would be missing data.
+Replaces the whole script engine of the game, and removes most of the old limit that tied scripts to your frame rate. Many players say that their scripts are much faster. Some players report crashes, and some scripts can break, for example some that wait for a menu to open. According to its page, you can install or remove it at any time, and it changes nothing in your save. Read its list of incompatible mods. It replaces [Papyrus Tweaks NG](https://www.nexusmods.com/skyrimspecialedition/mods/77779) and [Recursion Monitor](https://www.nexusmods.com/skyrimspecialedition/mods/76867), so uninstall them first. Don't use it with [Script Latency Fix NG](https://www.nexusmods.com/skyrimspecialedition/mods/202617), or with [Seamless Saving](https://www.nexusmods.com/skyrimspecialedition/mods/173161), because your saves would be missing data.
 
 - **Gain:** hundreds of times more script calls per frame in a test, but it all depends on your scripts and CPU
 
 <a id="uosc"></a>
 ### [Ultimate Optimized Scripts Compilation](https://www.nexusmods.com/skyrimspecialedition/mods/122999)
-*established*
+*Baked in saves* · *June 2024*
 
 Optimized and fixed scripts from many mods, all in one. It already has [Vanilla Script (micro)Optimizations](https://www.nexusmods.com/skyrimspecialedition/mods/54061), [Vanilla Scripting Enhancements](https://www.nexusmods.com/skyrimspecialedition/mods/68139) and [CritterSpawn Congestion Fix](https://www.nexusmods.com/skyrimspecialedition/mods/67276), so you can remove those. Load it after [USSEP](https://www.nexusmods.com/skyrimspecialedition/mods/266). If you're in the middle of a playthrough, read the installation steps of [CritterSpawn Congestion Fix](https://www.nexusmods.com/skyrimspecialedition/mods/67276) first.
 
 
 <a id="scrote"></a>
 ### [SCROTE - Simply Optimized Scripts AIO](https://www.nexusmods.com/skyrimspecialedition/mods/97155)
-*established*
+*Baked in saves* · *July 2023*
 
 Many of the game's own scripts, rewritten to run faster. If you also have [UOSC](https://www.nexusmods.com/skyrimspecialedition/mods/122999), load SimplyOptimizedScripts.esl after UOSC.esl. If you have [USMP](https://www.nexusmods.com/skyrimspecialedition/mods/49616), you already have it.
 
 
 <a id="critter-master"></a>
 ### [Critter Master](https://www.nexusmods.com/skyrimspecialedition/mods/141745)
-*established*
+*Baked in saves* · *February 2025*
 
 Butterflies and other critters cost this game a lot of script time. This runs all the critters with a single script. Its critter scripts have to win over all the others, including [UOSC](https://www.nexusmods.com/skyrimspecialedition/mods/122999)'s. If another of your mods changes critters, keep [UOSC](https://www.nexusmods.com/skyrimspecialedition/mods/122999) instead.
 
 
 <a id="valdr"></a>
 ### [Optimized USSEP Valdr Quest](https://www.nexusmods.com/skyrimspecialedition/mods/69346)
-*established*
+*Easy to undo* · *June 2022*
 
-[USSEP](https://www.nexusmods.com/skyrimspecialedition/mods/266) added a script to Valdr's quest that keeps running after the quest is over. This fixes it.
+[USSEP](https://www.nexusmods.com/skyrimspecialedition/mods/266) added a script to Valdr's quest that keeps running after the quest is over. This fixes it. If you install or remove it in the middle of a playthrough, go into a house without Valdr first.
 
 
 <a id="frameworks"></a>
 ### [Mods built on SKSE frameworks](https://www.nexusmods.com/skyrimspecialedition/mods/36869)
-*established*
+*Removal not documented* · *June 2020*
 
 When Papyrus has too much to do, scripts run late or don't run at all. Mods built on [SPID](https://www.nexusmods.com/skyrimspecialedition/mods/36869), [KID](https://www.nexusmods.com/skyrimspecialedition/mods/55728), [Base Object Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/60805) or [Skyrim Platform](https://www.nexusmods.com/skyrimspecialedition/mods/54909) do the same work with fewer Papyrus scripts, or none. The Nexus pages of these four list the mods that require them, so you can look there for replacements of your mods with many scripts.
 
 
 <a id="fallrimtools"></a>
 ### [FallrimTools](https://www.nexusmods.com/skyrimspecialedition/mods/5031)
-*established*
+*Can damage saves* · *November 2016*
 
-Its [ReSaver](https://www.nexusmods.com/skyrimspecialedition/mods/5031) tool cleans the leftover scripts out of your save, as they can slow things down. Work on a copy of the save. [ReSaver++](https://www.nexusmods.com/skyrimspecialedition/mods/196293) is an alternative that opens big saves faster.
+Its [ReSaver](https://www.nexusmods.com/skyrimspecialedition/mods/5031) tool cleans the leftover scripts out of your save, as they can slow things down. Work on a copy of the save. [ReSaver++](https://www.nexusmods.com/skyrimspecialedition/mods/196293) does the same, and also shows which mods the scripts come from.
 
 - **Cost:** it can break a save if you clean the wrong thing
 
 <a id="resaver-plus-plus"></a>
 ### [ReSaver++](https://www.nexusmods.com/skyrimspecialedition/mods/196293)
-*recent*
+*Can damage saves* · *October 2026*
 
-An alternative to [ReSaver](https://www.nexusmods.com/skyrimspecialedition/mods/5031), made with AI by another author. According to its page, it cleans your save by the same rules, opens big saves faster and doesn't need Java. It also shows how many scripts each of your mods has in the save, and which ones are running, so you can see which mods keep Papyrus busy. Work on a copy of the save here too.
+An alternative to [ReSaver](https://www.nexusmods.com/skyrimspecialedition/mods/5031), made with AI by another author. According to its page, it cleans your save by the same rules. It also shows how many scripts each of your mods has in the save, and which ones are running, so you can see which mods keep Papyrus busy. It can take the data of one mod out of your save, after checking that no other mod needs it. That writes a new save and leaves the original alone. Work on a copy of the save here too. It doesn't need Java.
 
 - **Cost:** it can break a save if you clean the wrong thing
 
 <a id="sexlab-p"></a>
 ### [SexLab P+ (adult)](https://www.loverslab.com/files/file/25318-sexlab-p/)
-*established*
+*Baked in saves*
 
 A complete rewrite of [SexLab](https://github.com/eeveelo/SexLab), which replaces it. Scenes start faster, and the animations no longer have to be registered in each save. Install [SexLab](https://github.com/eeveelo/SexLab) first, then [SexLab P+](https://www.loverslab.com/files/file/25318-sexlab-p/) over it. Your SLAL animation packs each need a conversion, and [its list of incompatible mods](https://slp-community.github.io/SexLab-Wiki/slp/incompatible-mods/) tells you what to remove. Try it on a new save first. If you need one of the incompatible mods, keep the original [SexLab](https://github.com/eeveelo/SexLab), and add [SLAS](https://www.loverslab.com/files/file/25350-slas-sexlab-anim-searcher/) to speed up its animation search.
 
