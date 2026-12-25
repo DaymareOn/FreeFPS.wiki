@@ -61,9 +61,9 @@ USVFS is the part of [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6
 ### [Parallel USVFS](https://www.nexusmods.com/site/mods/2690)
 *Changes your files* · *December 2026* · *4.3% endorsed*
 
-[Faster USVFS](https://www.nexusmods.com/site/mods/2530) with more speedups, for very big modlists. With Nolvus, its author saves 24 to 35 seconds more than with [Faster USVFS](https://www.nexusmods.com/site/mods/2530). It replaces the same files, so take only one of the two. Close [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194), then put the four files of the archive in their place.
+[Faster USVFS](https://www.nexusmods.com/site/mods/2530) with more speedups, for very big modlists. With Nolvus, its author saves 24 to 35 seconds more than with [Faster USVFS](https://www.nexusmods.com/site/mods/2530). It replaces the same files, so take only one of the two. Close [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194), then put the four files of the archive in their place. My times below go from the click on Run in [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194) until I'm in the game, with [Start On Save](https://www.nexusmods.com/skyrimspecialedition/mods/50054) loading my last save.
 
-- **Gain:** from 82 to 55 seconds to start for its author, with the LoreRim modlist
+- **Gain:** my save is loaded in 1 min 56 s instead of 4 min 17 s, with 3,454 mods
 - **Backup:** Copy the usvfs files of [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194) first. To go back, close [MO2](https://www.nexusmods.com/skyrimspecialedition/mods/6194) and put them back.
 - **Versions:** only with [Mod Organizer 2](https://www.nexusmods.com/skyrimspecialedition/mods/6194), and some of its speedups need version 2.5.2
 
